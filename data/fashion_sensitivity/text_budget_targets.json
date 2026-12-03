@@ -1,0 +1,23 @@
+{
+  "archived_50": {
+    "completed_epoch": 50,
+    "validation_macro_f1": 0.7072559372163415
+  },
+  "fresh_50": {
+    "completed_epoch": 48,
+    "validation_macro_f1": 0.6927034869073034
+  },
+  "fresh_65": {
+    "completed_epoch": 65,
+    "validation_macro_f1": 0.7138892015512759
+  },
+  "fresh_75": {
+    "completed_epoch": 72,
+    "validation_macro_f1": 0.7198436712519134
+  },
+  "equal_17500_updates_endpoint_delta": -0.015169203956574284,
+  "equal_17500_updates_selected_delta": -0.014552450309038067,
+  "gain_after_50": 0.027140184344609963,
+  "gain_after_65": 0.00595446970063751,
+  "first_epoch_above_archived_peak": 60
+}

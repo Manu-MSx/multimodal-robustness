@@ -1,0 +1,16 @@
+{
+  "selected_scope": {
+    "dataset": "fashion",
+    "model": "adaptive_full",
+    "regime": "modality_dropout",
+    "seed": 101,
+    "condition": "wrong_image"
+  },
+  "sample_count": 3555,
+  "supported_class_count": 120,
+  "clean_accuracy_recomputed": 0.7879043600562587,
+  "wrong_image_accuracy_recomputed": 0.012376933895921238,
+  "overall_prediction_flip_count": 3492,
+  "overall_clean_correct_lost": 2763,
+  "overall_stress_correct_gained": 6
+}

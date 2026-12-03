@@ -1,0 +1,29 @@
+{
+  "epochs": 39,
+  "updates": 3900,
+  "selected_epoch": 34,
+  "selected": 0.31815697632439954,
+  "last": 0.31763221358884736,
+  "historical_best20": 0.26868218268508337,
+  "historical_fixed20": 0.26863599392416104,
+  "best20": 0.29963322789773245,
+  "fixed20": 0.29963322789773245,
+  "best40": null,
+  "fixed40": null,
+  "equal_budget": 0.030951045212649075,
+  "extra_budget": null,
+  "combined": null,
+  "fixed_equal": 0.030997233973571403,
+  "fixed_extra": null,
+  "fixed_combined": null,
+  "late_gain": null,
+  "deterioration": 0.0005247627355521867,
+  "flags": {
+    "gain_after30_gt_005": null,
+    "gain_over_epoch0_nonpositive": false,
+    "no_training_ce_reduction": false,
+    "not_above_frequency_baseline": false,
+    "selected_first_max_at_epoch40": false,
+    "weak_prediction_class_coverage": true
+  }
+}

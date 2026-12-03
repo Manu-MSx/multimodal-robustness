@@ -1,0 +1,16 @@
+family,family_size,comparison_id,raw_p,holm_adjusted_p,reject_at_alpha_0_05
+H1,6,h1_mitigation::fashion::early_fusion,9.732439099976644e-05,0.00038929756399906575,true
+H1,6,h1_mitigation::fashion::late_fusion,0.004001078121642878,0.012003234364928634,true
+H1,6,h1_mitigation::mmimdb::early_fusion,0.16933203445518072,0.33866406891036144,false
+H1,6,h1_mitigation::mmimdb::late_fusion,0.20215563825788924,0.33866406891036144,false
+H1,6,h1_mitigation::n24news::early_fusion,7.67623698480334e-06,4.605742190882004e-05,true
+H1,6,h1_mitigation::n24news::late_fusion,4.213171370560715e-05,0.00021065856852803573,true
+H3,6,h3_delta_u::fashion::early_fusion,0.09589053039158865,0.4794526519579433,false
+H3,6,h3_delta_u::fashion::gmu,0.8130496009171119,1.0,false
+H3,6,h3_delta_u::mmimdb::early_fusion,0.5676004631677123,1.0,false
+H3,6,h3_delta_u::mmimdb::gmu,0.008692690567126212,0.052156143402757274,false
+H3,6,h3_delta_u::n24news::early_fusion,0.9999998666464383,1.0,false
+H3,6,h3_delta_u::n24news::gmu,0.9999988085058533,1.0,false
+H4,3,h4_retention::fashion,0.4935618453726953,0.9871236907453906,false
+H4,3,h4_retention::mmimdb,0.00031594625292926943,0.0009478387587878083,true
+H4,3,h4_retention::n24news,0.7627039544247013,0.9871236907453906,false

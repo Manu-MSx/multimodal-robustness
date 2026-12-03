@@ -1,0 +1,19 @@
+# Adaptive Fusion from frozen branch outputs
+
+The [synthetic example](../scientific/src/robust_mm/adaptive_example.py) varies one supplied temperature while holding the branch logits, projections and learned tensors fixed. It prints the two weights for a both-present row and the output shape for Fashion (142 classes), N24News (24 classes) and MM-IMDb (23 genres). Follow the [CPU installation instructions](scientific-interfaces.md#install-and-try-the-example), including the external source copy. With the optional Windows CPU wheels installed, run:
+
+```text
+../science-env/Scripts/python -I -B -m robust_mm.adaptive_example
+../science-env/Scripts/python -I -B -m unittest discover -s ../science-src/tests -p test_adaptive_cpu.py -v
+```
+
+Construct `robust_mm.models.adaptive_cpu.AdaptiveDownstream(dataset, label_space_identity=...)` with the registered ordered-label identity. Supply two CPU FP32 matrices of post-mask projections [B,256], followed by native image and text auxiliary logits [B,C], a Boolean `availability_mask` [B,2] in image/text order, and named `image_temperature` and `text_temperature` scalars. Each observation needs at least one branch. All supplied tensors must be finite. An absent projection must already be zero. Its auxiliary bias can produce finite nonzero logits. The scoring boundary also checks that division by the positive temperatures stays finite in float64.
+
+**How the weights arise.** Each branch divides its logits by its temperature in float64. For multiclass tasks it applies softmax and computes one minus entropy divided by log(C). For MM-IMDb it applies sigmoid and uses mean binary entropy divided by log(2). The multiclass entropy floors the logarithm argument at 10⁻¹⁵. Binary entropy uses probabilities bounded to [10⁻¹⁵,1−10⁻¹⁵] in its coefficients and logarithms. Absent branches contribute zero probabilities and reliability. The five FP32 inputs to the gate are image reliability, text reliability, mean absolute probability disagreement, image availability and text availability. Disagreement is zero on single-branch rows.
+
+The gate excludes an absent branch before softmax, then masks and normalizes again. A sole available branch receives unit weight. The classifier receives the concatenated, separately weighted image and text projections and returns native logits. The trace exposes the probabilities, evidence, weights and contributions. The example uses explicit invented weights. More decisive branch probabilities can accompany confidently wrong predictions. Learning a large gate weight does not establish a causal contribution.
+
+In Mritunjay Singh’s *Multimodal representations in deep learning*, the branch temperatures were fitted on a disjoint training-only role. MM-IMDb decision thresholds were selected on outer validation. Neither operation is part of this example. Zhang et al., *Provable Dynamic Fusion for Low-Quality Multimodal Data* (ICML 2023), provide background on quality-aware weighting. Their theoretical guarantee does not transfer to this learned classifier.
+
+The implementation follows the original full-feature Adaptive classifier, feature builder and scalar-temperature application at scientific revision `214e6e6c89f2c33782a8a7dc5056752be596dd2b`. This interface starts after both frozen projections and auxiliary heads. Historical use requires matching producer states, label order, observation order and temperature artifacts. Scalar and shape checks cannot establish those identities. The replacement-encoder Fashion implementation and the availability/reliability ablation fits have separate source and state. Extreme learned affine values may overflow CPU FP32; check returned logits for finiteness before making a decision. Synthetic boundary examples do not establish the frequency of overflow in fitted models.
+

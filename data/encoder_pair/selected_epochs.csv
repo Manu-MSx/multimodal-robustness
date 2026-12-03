@@ -1,0 +1,7 @@
+arm,schedule,epoch,updates,validation_macro_f1,last_epoch,last_updates
+early_clean,Original,20,7000,0.45664518099586726,20,7000
+early_clean,Stretched,34,11900,0.6393863140570387,40,14000
+early_robust,Original,20,7000,0.44639626380471775,20,7000
+early_robust,Stretched,36,12600,0.6242953567377687,40,14000
+adaptive_dropout,Original,19,1900,0.26868218268508337,20,2000
+adaptive_dropout,Stretched,34,3400,0.31815697632439954,39,3900

@@ -1,0 +1,4 @@
+seed,alignment_lambda,split,sample_count,label_count,mean_prediction_cardinality,mean_target_cardinality
+17,1.0,test,7799,23,22.15514809590973,2.4836517502243876
+23,1.0,test,7799,23,22.77535581484806,2.4836517502243876
+42,1.0,test,7799,23,22.835491729708938,2.4836517502243876

@@ -1,0 +1,1 @@
+"""Training-role assignment interfaces."""

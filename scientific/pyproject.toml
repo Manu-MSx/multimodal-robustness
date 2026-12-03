@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools==81.0.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "robust-mm-cpu-interfaces"
+version = "0.1.0+local.cpu"
+description = "CPU metrics, fitting roles and raw-text perturbations for multimodal classification"
+authors = [{name = "Mritunjay Singh"}]
+requires-python = ">=3.12,<3.13"
+dependencies = ["numpy==2.5.4", "scikit-learn==1.9.1", "scipy==1.18.1", "PyYAML==6.0.3"]
+
+[project.optional-dependencies]
+late-fusion = ["torch==2.11.0; sys_platform == 'win32' and platform_machine == 'AMD64'"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"robust_mm.data" = ["text.yaml"]
+
+"robust_mm.models" = ["early_fusion.yaml", "gmu.yaml"]

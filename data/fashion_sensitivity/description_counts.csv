@@ -1,0 +1,7 @@
+split,dictionary,visibility,flag,count,all_records,fraction_all
+test,alias_only,full,own,681,3555,0.19156118143459916
+test,alias_only,visible,own,680,3555,0.19127988748241911
+test,canonical,full,own,811,3555,0.22812939521800282
+test,canonical,visible,own,811,3555,0.22812939521800282
+test,canonical_plus_aliases,full,own,1492,3555,0.41969057665260195
+test,canonical_plus_aliases,visible,own,1491,3555,0.41940928270042194
