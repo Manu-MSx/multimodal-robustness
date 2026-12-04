@@ -1,6 +1,10 @@
 # Multimodal representations in deep learning
 
-*Reprezentacje multimodalne w uczeniu głębokim* · Mritunjay Singh · Warsaw University of Technology
+*Reprezentacje multimodalne w uczeniu głębokim*
+
+- **Author** — Mritunjay Singh
+- **Thesis supervisor** — Anna Wróblewska, PhD
+- **Affiliation** — Warsaw University of Technology, Faculty of Mathematics and Information Science
 
 How well can an image–text classifier predict when an input is missing, damaged or paired with the wrong example? This thesis studies that question across Fashion product classification, MM-IMDb genre prediction and N24News news classification.
 
