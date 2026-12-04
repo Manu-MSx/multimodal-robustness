@@ -14,3 +14,6 @@ Raw observations, product identifiers, split memberships, donor assignments, che
 
 The study and its associated scientific summaries are attributed to Mritunjay Singh. The author has not granted an additional reuse license for this repository. Upstream dataset, software and pretrained-model notices remain applicable. The original software and later study used additional libraries; the aggregate replay distributed here requires only Python’s standard library.
 
+## Access to additional experimental materials
+
+Please contact me, Mritunjay Singh, at [mritunjay.239991@gmail.com](mailto:mritunjay.239991@gmail.com) to request available manifests, selected checkpoints or other materials for a specific study. Sharing is subject to applicable data restrictions and artifact availability. Known historical gaps are documented in the [reproduction guide](reproduction.md#resource-and-source-boundaries).

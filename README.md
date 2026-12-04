@@ -54,6 +54,6 @@ The readers recompute statistics from saved measurements. The model examples use
 
 ## Data access and citation
 
-For historical prediction or training, see the [required assets and software](docs/reproduction.md#resource-and-source-boundaries). Data acquisition, model provenance and third-party attributions are documented in the [data guide](docs/data-and-attribution.md). Access to the thesis PDF and model checkpoints is separate.
+For historical prediction or training, see the [required assets and software](docs/reproduction.md#resource-and-source-boundaries). Data acquisition, model provenance and third-party attributions are documented in the [data guide](docs/data-and-attribution.md). Access to the thesis PDF and model checkpoints is separate. [Request experimental materials](docs/data-and-attribution.md#access-to-additional-experimental-materials).
 
 Mritunjay Singh, *Multimodal representations in deep learning*, master’s thesis, Warsaw University of Technology.
