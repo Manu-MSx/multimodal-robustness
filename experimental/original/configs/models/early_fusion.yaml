@@ -1,0 +1,55 @@
+schema:
+  name: robust_mm.early_fusion_model_config
+  version: 1
+
+model:
+  family: early_feature_concatenation
+
+# Both frozen-backbone feature streams receive independent learned linear
+# projections into the shared 256-dimensional space.
+projection:
+  dimension: 256
+  implementation: torch.nn.Linear
+  activation: none
+
+# The authoritative mask is image-first, text-second and is appended after
+# exact availability zeroing of the two projected representations.
+fusion:
+  concatenation_order:
+    - z_image
+    - z_text
+    - m_image
+    - m_text
+  availability_mask_order:
+    - image
+    - text
+  input_dimension: 514
+
+# Minimal static MLP: 514 -> 256 -> task output. No adaptive or
+# reliability-dependent weighting is present in this baseline.
+classifier:
+  hidden_dimension: 256
+  hidden_implementation: torch.nn.Linear
+  activation: torch.nn.ReLU
+  output_implementation: torch.nn.Linear
+  dropout: none
+
+modalities:
+  image:
+    input_dimension: 2048
+  text:
+    input_dimension: 768
+
+datasets:
+  fashion:
+    target_kind: multiclass
+    output_dimension: 142
+    label_space_identity: c1b66a2e6fa14732213acc31c8dcccaaadd43cfd58d5896764c801ce3e4bdf0c
+  mmimdb:
+    target_kind: multilabel
+    output_dimension: 23
+    label_space_identity: 400c1215146944d412fd5999f9b259788318dcdef3a462afdf6cc0dbbae024ec
+  n24news:
+    target_kind: multiclass
+    output_dimension: 24
+    label_space_identity: e86a42f8f2a371a3f629ccc15d1e00732ab59821ce2af55b583d2ec836401ea8

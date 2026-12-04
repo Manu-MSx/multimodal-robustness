@@ -1,0 +1,1306 @@
+{
+  "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+  "author": "Mritunjay Singh, Warsaw University of Technology",
+  "sources": [
+    {
+      "study": "H2",
+      "historical": "src/robust_mm/losses/__init__.py",
+      "path": "src/robust_mm/losses/__init__.py",
+      "blob": "a8672b85f269aa51b364eb31ac30c5567c3ad069",
+      "source_sha256": "3f506dc5ea3368bb6c2dc9d0dc3ab134c835f3d694256ef8fde726c5980fb636",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "3f506dc5ea3368bb6c2dc9d0dc3ab134c835f3d694256ef8fde726c5980fb636",
+      "bytes": "56"
+    },
+    {
+      "study": "H2",
+      "historical": "src/robust_mm/losses/contrastive.py",
+      "path": "src/robust_mm/losses/contrastive.py",
+      "blob": "f2c09d2f356f599a294da578f66e738fb3861075",
+      "source_sha256": "fab0f3f6d9f9e42e788157b5561e419537e87b75051ec8bd379cf75a4023a7de",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "fab0f3f6d9f9e42e788157b5561e419537e87b75051ec8bd379cf75a4023a7de",
+      "bytes": "5780"
+    },
+    {
+      "study": "H2",
+      "historical": "src/robust_mm/evaluation/alignment.py",
+      "path": "src/robust_mm/evaluation/alignment.py",
+      "blob": "e77c8b08edbf84c95055bca0a794782ccfdf9d58",
+      "source_sha256": "0dcd5dba9f27db64971e4d9fc205c45ec29302d2465c434e071e0d2bb8c615fb",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "0dcd5dba9f27db64971e4d9fc205c45ec29302d2465c434e071e0d2bb8c615fb",
+      "bytes": "23094"
+    },
+    {
+      "study": "H2",
+      "historical": "results/alignment_sweep/packet054_production.py",
+      "path": "results/alignment_sweep/packet054_production.py",
+      "blob": "4d13312a79aa0a1c8ead7ea8eccb33b90793a08c",
+      "source_sha256": "a5180f460da2b84be44db063acf06bbd34a2c672e234465516815126e4e995c4",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "require explicit project root",
+      "candidate_sha256": "3bc6d26042a32ce0eb7a765c7f726680f500d29f8e6ef67fe963ab16d7b94156",
+      "bytes": "35907"
+    },
+    {
+      "study": "H2",
+      "historical": "colab/08_alignment_sweep.ipynb",
+      "path": "notebooks/alignment_training_helpers.py",
+      "blob": "e940181e5fc5136ffa02cc93b00acaa5b72713e4",
+      "source_sha256": "fea1ef3987a451e6551095eece4c0bcac7a156b5926e5d7e2e3d0173a002d8bf",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "notebook definition extraction",
+      "candidate_sha256": "ad547dd7f40d44decc2893d36d21c50989d18f0046f6c31d5eefd9d41b86a656",
+      "bytes": "8260"
+    },
+    {
+      "study": "H2",
+      "historical": "results/alignment_bridge/packet055a_bridge.py",
+      "path": "results/alignment_bridge/packet055a_bridge.py",
+      "blob": "6a0e3a552f650cf6db872227d40df7b41cb8e221",
+      "source_sha256": "153b1760021ae24d36cf0e24ab6c1be953857a86fd276df4b059e58aeed00b95",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "153b1760021ae24d36cf0e24ab6c1be953857a86fd276df4b059e58aeed00b95",
+      "bytes": "11860"
+    },
+    {
+      "study": "H2",
+      "historical": "results/alignment_bridge/packet055a_production.py",
+      "path": "results/alignment_bridge/packet055a_production.py",
+      "blob": "cf9d474787d0c999f050d2f543f7e148a29ccbdd",
+      "source_sha256": "b051eac23cd853eeac478063ad677d1f02c6865bb4ad7cd6ae0fecd25c8a0ffe",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "b051eac23cd853eeac478063ad677d1f02c6865bb4ad7cd6ae0fecd25c8a0ffe",
+      "bytes": "44275"
+    },
+    {
+      "study": "H2",
+      "historical": "configs/experiments/alignment_sweep_fashion_seed-17_lambda-0.yaml",
+      "path": "configs/experiments/alignment_sweep_fashion_seed-17_lambda-0.yaml",
+      "blob": "9ea756fed1259633677b71bae33cf1643076510d",
+      "source_sha256": "daf52aabad13cf7f6426a4a773d387794b217eb6e4ebc83a80968fa22234825b",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "daf52aabad13cf7f6426a4a773d387794b217eb6e4ebc83a80968fa22234825b",
+      "bytes": "578"
+    },
+    {
+      "study": "H2",
+      "historical": "configs/experiments/alignment_sweep_fashion_seed-17_lambda-0p01.yaml",
+      "path": "configs/experiments/alignment_sweep_fashion_seed-17_lambda-0p01.yaml",
+      "blob": "415bb23aeb72db8882cfc669714bdabe0faceec7",
+      "source_sha256": "8b5288f34d05961fe63c87b97611a6f244eb4496c623a45594ccfa560366a07b",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "8b5288f34d05961fe63c87b97611a6f244eb4496c623a45594ccfa560366a07b",
+      "bytes": "581"
+    },
+    {
+      "study": "H2",
+      "historical": "configs/experiments/alignment_sweep_fashion_seed-17_lambda-0p1.yaml",
+      "path": "configs/experiments/alignment_sweep_fashion_seed-17_lambda-0p1.yaml",
+      "blob": "bb5d08eb84be974cabd7df999157006c6a373652",
+      "source_sha256": "f80325c7f852c180b8c56128d3eecb9b62774ab9bf3c1c8645cbaaf068fba4b6",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "f80325c7f852c180b8c56128d3eecb9b62774ab9bf3c1c8645cbaaf068fba4b6",
+      "bytes": "580"
+    },
+    {
+      "study": "H2",
+      "historical": "configs/experiments/alignment_sweep_fashion_seed-17_lambda-0p3.yaml",
+      "path": "configs/experiments/alignment_sweep_fashion_seed-17_lambda-0p3.yaml",
+      "blob": "cde6060634da51e52e96ffe8faf380aaaf2361de",
+      "source_sha256": "42cdde144db106c9cdda50deec415bed0290edb8e85e8e912086fffa91781d17",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "42cdde144db106c9cdda50deec415bed0290edb8e85e8e912086fffa91781d17",
+      "bytes": "580"
+    },
+    {
+      "study": "H2",
+      "historical": "configs/experiments/alignment_sweep_fashion_seed-17_lambda-1.yaml",
+      "path": "configs/experiments/alignment_sweep_fashion_seed-17_lambda-1.yaml",
+      "blob": "5c5ad152ed7242bd31926ff2d3d1b2dc0f8ef2f3",
+      "source_sha256": "150097b365f337a38eebc5dfa854e3c4ec229eefb9abbeefa2b53d9b89a92099",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "150097b365f337a38eebc5dfa854e3c4ec229eefb9abbeefa2b53d9b89a92099",
+      "bytes": "578"
+    },
+    {
+      "study": "H2",
+      "historical": "configs/experiments/alignment_sweep_fashion_seed-23_lambda-0.yaml",
+      "path": "configs/experiments/alignment_sweep_fashion_seed-23_lambda-0.yaml",
+      "blob": "8d52beccef878c4cc6f7809c432bbd5f67931d71",
+      "source_sha256": "c2f1d31dfab79fdb7a9a14b0786fcf5412da53967b783cb8dd39cbddaa1d253c",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "c2f1d31dfab79fdb7a9a14b0786fcf5412da53967b783cb8dd39cbddaa1d253c",
+      "bytes": "578"
+    },
+    {
+      "study": "H2",
+      "historical": "configs/experiments/alignment_sweep_fashion_seed-23_lambda-0p01.yaml",
+      "path": "configs/experiments/alignment_sweep_fashion_seed-23_lambda-0p01.yaml",
+      "blob": "f6999b20ce202db64dcc8d28eb826ec10f6c3012",
+      "source_sha256": "6c1b8c7d5bd667c4c2fa8657e32558db7ea3e09cb90494c9568cf316471fdafd",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "6c1b8c7d5bd667c4c2fa8657e32558db7ea3e09cb90494c9568cf316471fdafd",
+      "bytes": "581"
+    },
+    {
+      "study": "H2",
+      "historical": "configs/experiments/alignment_sweep_fashion_seed-23_lambda-0p1.yaml",
+      "path": "configs/experiments/alignment_sweep_fashion_seed-23_lambda-0p1.yaml",
+      "blob": "4ff234ef0fe7467f8629cd9539f1986b6e3c5569",
+      "source_sha256": "63b315f76f7c6cdbc78f855c8730fb63332a5d5302d6c6f8428b1692a894e5d3",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "63b315f76f7c6cdbc78f855c8730fb63332a5d5302d6c6f8428b1692a894e5d3",
+      "bytes": "580"
+    },
+    {
+      "study": "H2",
+      "historical": "configs/experiments/alignment_sweep_fashion_seed-23_lambda-0p3.yaml",
+      "path": "configs/experiments/alignment_sweep_fashion_seed-23_lambda-0p3.yaml",
+      "blob": "473b58b9fec8a8d656df286a04694b30c5e8cc72",
+      "source_sha256": "87351548ff650a6575ffe8e5b9e0d659e8b826cdf2f9d65202d187de49cad7cf",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "87351548ff650a6575ffe8e5b9e0d659e8b826cdf2f9d65202d187de49cad7cf",
+      "bytes": "580"
+    },
+    {
+      "study": "H2",
+      "historical": "configs/experiments/alignment_sweep_fashion_seed-23_lambda-1.yaml",
+      "path": "configs/experiments/alignment_sweep_fashion_seed-23_lambda-1.yaml",
+      "blob": "1612d50ad89356dbf448d108512923416cfb4984",
+      "source_sha256": "9da77fc545cd04d464d06836b594bda3d31834b39b899757752e82fe8b894915",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "9da77fc545cd04d464d06836b594bda3d31834b39b899757752e82fe8b894915",
+      "bytes": "578"
+    },
+    {
+      "study": "H2",
+      "historical": "configs/experiments/alignment_sweep_fashion_seed-42_lambda-0.yaml",
+      "path": "configs/experiments/alignment_sweep_fashion_seed-42_lambda-0.yaml",
+      "blob": "ec8c9591a020e813a8c536c6d755ee80ef9b147c",
+      "source_sha256": "cf4df3c5d7b7b758027c59b9c6649ba075444746d96504f966d272c34daffc22",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "cf4df3c5d7b7b758027c59b9c6649ba075444746d96504f966d272c34daffc22",
+      "bytes": "578"
+    },
+    {
+      "study": "H2",
+      "historical": "configs/experiments/alignment_sweep_fashion_seed-42_lambda-0p01.yaml",
+      "path": "configs/experiments/alignment_sweep_fashion_seed-42_lambda-0p01.yaml",
+      "blob": "659d54297080159ca3a97f2be1d35b4de8bada87",
+      "source_sha256": "515d81f6f480057c22c3e54b277dcb273dd9384facb99703b0d870999eafa692",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "515d81f6f480057c22c3e54b277dcb273dd9384facb99703b0d870999eafa692",
+      "bytes": "581"
+    },
+    {
+      "study": "H2",
+      "historical": "configs/experiments/alignment_sweep_fashion_seed-42_lambda-0p1.yaml",
+      "path": "configs/experiments/alignment_sweep_fashion_seed-42_lambda-0p1.yaml",
+      "blob": "52ca98ded2d1e84465fa05d0f0b1c2c996936aea",
+      "source_sha256": "6364da8313b2242d4eb3cd7ce0718f843d65fa41e72ba1b13ae8c31df9e639de",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "6364da8313b2242d4eb3cd7ce0718f843d65fa41e72ba1b13ae8c31df9e639de",
+      "bytes": "580"
+    },
+    {
+      "study": "H2",
+      "historical": "configs/experiments/alignment_sweep_fashion_seed-42_lambda-0p3.yaml",
+      "path": "configs/experiments/alignment_sweep_fashion_seed-42_lambda-0p3.yaml",
+      "blob": "ba14abbcf61efe70e5820b5c3aec19c591edde06",
+      "source_sha256": "6aa75b1fad1b196fb0916c72a8228d979d0b24b7d4d28bbcabf5a55ad4e6c9bd",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "6aa75b1fad1b196fb0916c72a8228d979d0b24b7d4d28bbcabf5a55ad4e6c9bd",
+      "bytes": "580"
+    },
+    {
+      "study": "H2",
+      "historical": "configs/experiments/alignment_sweep_fashion_seed-42_lambda-1.yaml",
+      "path": "configs/experiments/alignment_sweep_fashion_seed-42_lambda-1.yaml",
+      "blob": "fc58dddec4e2d2528d77d55b212c4cb4b81d2e7f",
+      "source_sha256": "bd1d029700f328c4bd36ef47866538e1eb94c664e0330803310b2cd279c86f8d",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "bd1d029700f328c4bd36ef47866538e1eb94c664e0330803310b2cd279c86f8d",
+      "bytes": "578"
+    },
+    {
+      "study": "H2",
+      "historical": "configs/experiments/alignment_sweep_mmimdb_seed-17_lambda-0.yaml",
+      "path": "configs/experiments/alignment_sweep_mmimdb_seed-17_lambda-0.yaml",
+      "blob": "d59e8054b37be1dc5a09cb20df49e6a5eb766fc8",
+      "source_sha256": "9ef2ed4c3fb84264f4ad88b3e4aa172d3f4b1805235d919e2acaed69807d9a43",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "9ef2ed4c3fb84264f4ad88b3e4aa172d3f4b1805235d919e2acaed69807d9a43",
+      "bytes": "575"
+    },
+    {
+      "study": "H2",
+      "historical": "configs/experiments/alignment_sweep_mmimdb_seed-17_lambda-0p01.yaml",
+      "path": "configs/experiments/alignment_sweep_mmimdb_seed-17_lambda-0p01.yaml",
+      "blob": "82f3e4ef9a4119d8c894e6d4c0db92378ec4dc66",
+      "source_sha256": "2e05110a0733c5697860d917352a63ff9697d1c022fcb26e535c1885b3a60e84",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "2e05110a0733c5697860d917352a63ff9697d1c022fcb26e535c1885b3a60e84",
+      "bytes": "578"
+    },
+    {
+      "study": "H2",
+      "historical": "configs/experiments/alignment_sweep_mmimdb_seed-17_lambda-0p1.yaml",
+      "path": "configs/experiments/alignment_sweep_mmimdb_seed-17_lambda-0p1.yaml",
+      "blob": "4be16bf43229869fdccb1ae3187270b9213bc3c2",
+      "source_sha256": "01b9ccfefbb642e22b55ce0c04f3da08f3584e34356c0915d64a156ab9e33210",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "01b9ccfefbb642e22b55ce0c04f3da08f3584e34356c0915d64a156ab9e33210",
+      "bytes": "577"
+    },
+    {
+      "study": "H2",
+      "historical": "configs/experiments/alignment_sweep_mmimdb_seed-17_lambda-0p3.yaml",
+      "path": "configs/experiments/alignment_sweep_mmimdb_seed-17_lambda-0p3.yaml",
+      "blob": "76a65612995853ce9ae1858450e5ae9980918443",
+      "source_sha256": "6d307f93ef97be7fad4b2f07a6a919c6831cef8f2d66d80e3025cb31a52fba82",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "6d307f93ef97be7fad4b2f07a6a919c6831cef8f2d66d80e3025cb31a52fba82",
+      "bytes": "577"
+    },
+    {
+      "study": "H2",
+      "historical": "configs/experiments/alignment_sweep_mmimdb_seed-17_lambda-1.yaml",
+      "path": "configs/experiments/alignment_sweep_mmimdb_seed-17_lambda-1.yaml",
+      "blob": "f8475203883aa28f49e01cd2388fac80eb68ab75",
+      "source_sha256": "aef023aafbb485639b162ba3db47f6f5d9502e8ebb4e89a0a5016b28a0a2ba44",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "aef023aafbb485639b162ba3db47f6f5d9502e8ebb4e89a0a5016b28a0a2ba44",
+      "bytes": "575"
+    },
+    {
+      "study": "H2",
+      "historical": "configs/experiments/alignment_sweep_mmimdb_seed-23_lambda-0.yaml",
+      "path": "configs/experiments/alignment_sweep_mmimdb_seed-23_lambda-0.yaml",
+      "blob": "2166bfc23621f1aa8636b36096a6c54e4e7d3a2f",
+      "source_sha256": "3715f5bd03b122414de1bab4d3cd11e01f083a44f64c1e273f9584241eb6e2ca",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "3715f5bd03b122414de1bab4d3cd11e01f083a44f64c1e273f9584241eb6e2ca",
+      "bytes": "575"
+    },
+    {
+      "study": "H2",
+      "historical": "configs/experiments/alignment_sweep_mmimdb_seed-23_lambda-0p01.yaml",
+      "path": "configs/experiments/alignment_sweep_mmimdb_seed-23_lambda-0p01.yaml",
+      "blob": "1a03fad983eb5c32a0ef4861803c7ed0cbb8ce61",
+      "source_sha256": "e739859d5612e83284f374d262a174d63bfacab57096bee8e0f9833f77c2534b",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "e739859d5612e83284f374d262a174d63bfacab57096bee8e0f9833f77c2534b",
+      "bytes": "578"
+    },
+    {
+      "study": "H2",
+      "historical": "configs/experiments/alignment_sweep_mmimdb_seed-23_lambda-0p1.yaml",
+      "path": "configs/experiments/alignment_sweep_mmimdb_seed-23_lambda-0p1.yaml",
+      "blob": "ffa017df4cfc717f66a154bf2b96441060067e69",
+      "source_sha256": "654677678f3f8ac52079ca3fba3e9c571d608caccfb1280b9b3d2d4f691ad1a2",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "654677678f3f8ac52079ca3fba3e9c571d608caccfb1280b9b3d2d4f691ad1a2",
+      "bytes": "577"
+    },
+    {
+      "study": "H2",
+      "historical": "configs/experiments/alignment_sweep_mmimdb_seed-23_lambda-0p3.yaml",
+      "path": "configs/experiments/alignment_sweep_mmimdb_seed-23_lambda-0p3.yaml",
+      "blob": "69ea226d1296ebd1a42f348312a9d03f7ccbc33e",
+      "source_sha256": "72b41051f24a203e5d41e2a50e02b334497fb87eedc48ca2a7b25e3a7a8b62de",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "72b41051f24a203e5d41e2a50e02b334497fb87eedc48ca2a7b25e3a7a8b62de",
+      "bytes": "577"
+    },
+    {
+      "study": "H2",
+      "historical": "configs/experiments/alignment_sweep_mmimdb_seed-23_lambda-1.yaml",
+      "path": "configs/experiments/alignment_sweep_mmimdb_seed-23_lambda-1.yaml",
+      "blob": "c6c4e1a4cede0b237de9c0799ac3e4f6fd7dc6c8",
+      "source_sha256": "d1eeaa252247d88fa2bcc5c66b3f9354e9d7bcd6ca3e0fde62da64ef26bd374d",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "d1eeaa252247d88fa2bcc5c66b3f9354e9d7bcd6ca3e0fde62da64ef26bd374d",
+      "bytes": "575"
+    },
+    {
+      "study": "H2",
+      "historical": "configs/experiments/alignment_sweep_mmimdb_seed-42_lambda-0.yaml",
+      "path": "configs/experiments/alignment_sweep_mmimdb_seed-42_lambda-0.yaml",
+      "blob": "a044c681871e2b046372b5ae9d6b550eb337e490",
+      "source_sha256": "c5c9573a519d08be9cabc9efc5ff9fcf520818c0ab576cafe1340f50fd1dd0fd",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "c5c9573a519d08be9cabc9efc5ff9fcf520818c0ab576cafe1340f50fd1dd0fd",
+      "bytes": "575"
+    },
+    {
+      "study": "H2",
+      "historical": "configs/experiments/alignment_sweep_mmimdb_seed-42_lambda-0p01.yaml",
+      "path": "configs/experiments/alignment_sweep_mmimdb_seed-42_lambda-0p01.yaml",
+      "blob": "51eeff3c070ee1090a9f6ba2d02f51d384101cc1",
+      "source_sha256": "6c6e98fcda12f04cca9ea85eba737c828e5c0a447875d8b91b80bfaf34b3ab1f",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "6c6e98fcda12f04cca9ea85eba737c828e5c0a447875d8b91b80bfaf34b3ab1f",
+      "bytes": "578"
+    },
+    {
+      "study": "H2",
+      "historical": "configs/experiments/alignment_sweep_mmimdb_seed-42_lambda-0p1.yaml",
+      "path": "configs/experiments/alignment_sweep_mmimdb_seed-42_lambda-0p1.yaml",
+      "blob": "a956b83c6a1472755ae44ffb61786f7a83acdcc9",
+      "source_sha256": "24bb967e0ed72bd2e8712e170b12ad71978254545a3b4701d78a3777235dffe5",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "24bb967e0ed72bd2e8712e170b12ad71978254545a3b4701d78a3777235dffe5",
+      "bytes": "577"
+    },
+    {
+      "study": "H2",
+      "historical": "configs/experiments/alignment_sweep_mmimdb_seed-42_lambda-0p3.yaml",
+      "path": "configs/experiments/alignment_sweep_mmimdb_seed-42_lambda-0p3.yaml",
+      "blob": "de42bddaa431f2f2541c44f70d92960da89779bb",
+      "source_sha256": "31991731d4352d766d04fc76304eded0857aa814992a6f80bccd2a1200994cbc",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "31991731d4352d766d04fc76304eded0857aa814992a6f80bccd2a1200994cbc",
+      "bytes": "577"
+    },
+    {
+      "study": "H2",
+      "historical": "configs/experiments/alignment_sweep_mmimdb_seed-42_lambda-1.yaml",
+      "path": "configs/experiments/alignment_sweep_mmimdb_seed-42_lambda-1.yaml",
+      "blob": "6ed94fff0f3d34e995cd63297d42170e3a6b562e",
+      "source_sha256": "92b62274b431006e42cb62f7698677f171999b1b7c8a6e72a295d00c86de32f2",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "92b62274b431006e42cb62f7698677f171999b1b7c8a6e72a295d00c86de32f2",
+      "bytes": "575"
+    },
+    {
+      "study": "H2",
+      "historical": "configs/experiments/alignment_sweep_n24news_seed-17_lambda-0.yaml",
+      "path": "configs/experiments/alignment_sweep_n24news_seed-17_lambda-0.yaml",
+      "blob": "73251f660b5b20fc8e114e45f017b49e9ea87435",
+      "source_sha256": "17e8347b2b2d93ed0421b6e64925872ff6e2ee4f4749cbc2abe834ca875943f9",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "17e8347b2b2d93ed0421b6e64925872ff6e2ee4f4749cbc2abe834ca875943f9",
+      "bytes": "1417"
+    },
+    {
+      "study": "H2",
+      "historical": "configs/experiments/alignment_sweep_n24news_seed-17_lambda-0p01.yaml",
+      "path": "configs/experiments/alignment_sweep_n24news_seed-17_lambda-0p01.yaml",
+      "blob": "9828b7b78e0e7dd1a1f8f4518e6a1a48f5f6c7c7",
+      "source_sha256": "fb06672191affb26561996e4985725872179b23e8ee17847be5299c7a3f8519f",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "fb06672191affb26561996e4985725872179b23e8ee17847be5299c7a3f8519f",
+      "bytes": "1420"
+    },
+    {
+      "study": "H2",
+      "historical": "configs/experiments/alignment_sweep_n24news_seed-17_lambda-0p1.yaml",
+      "path": "configs/experiments/alignment_sweep_n24news_seed-17_lambda-0p1.yaml",
+      "blob": "a496307ed2ae5c7d222025d0aee51325338b5527",
+      "source_sha256": "dab5b5c3a9060725315eb34fe42ba4e30101cfed5b94fac1195290f4ccce6259",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "dab5b5c3a9060725315eb34fe42ba4e30101cfed5b94fac1195290f4ccce6259",
+      "bytes": "1419"
+    },
+    {
+      "study": "H2",
+      "historical": "configs/experiments/alignment_sweep_n24news_seed-17_lambda-0p3.yaml",
+      "path": "configs/experiments/alignment_sweep_n24news_seed-17_lambda-0p3.yaml",
+      "blob": "0bb8f944b4c6ee866eee4a94aa5c77191f7dc891",
+      "source_sha256": "62631e9ea21c6cf7bf545f848e7a81acfe486f941fb622fc799fd8964b1037a8",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "62631e9ea21c6cf7bf545f848e7a81acfe486f941fb622fc799fd8964b1037a8",
+      "bytes": "1419"
+    },
+    {
+      "study": "H2",
+      "historical": "configs/experiments/alignment_sweep_n24news_seed-17_lambda-1.yaml",
+      "path": "configs/experiments/alignment_sweep_n24news_seed-17_lambda-1.yaml",
+      "blob": "a80a56a05f882752334ba7cb2ae642b5b40995ed",
+      "source_sha256": "7494dea801d8d1cd344c57e048c24c8a2d8a270290e39bca9271a4d7c5dd3195",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "7494dea801d8d1cd344c57e048c24c8a2d8a270290e39bca9271a4d7c5dd3195",
+      "bytes": "1417"
+    },
+    {
+      "study": "H2",
+      "historical": "configs/experiments/alignment_sweep_n24news_seed-23_lambda-0.yaml",
+      "path": "configs/experiments/alignment_sweep_n24news_seed-23_lambda-0.yaml",
+      "blob": "9631dae4742c0920664711c4616306b38221303b",
+      "source_sha256": "44a61cc04c0358bf358dfa34c2b8fb5fef002d5b5a0b92a0d986653a646ff9cd",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "44a61cc04c0358bf358dfa34c2b8fb5fef002d5b5a0b92a0d986653a646ff9cd",
+      "bytes": "1417"
+    },
+    {
+      "study": "H2",
+      "historical": "configs/experiments/alignment_sweep_n24news_seed-23_lambda-0p01.yaml",
+      "path": "configs/experiments/alignment_sweep_n24news_seed-23_lambda-0p01.yaml",
+      "blob": "004be5593653f8356b5b7a5d60fd2313c6025574",
+      "source_sha256": "12152010f1688425c2a32c6d4f9d609df0e969d0b4760da07968c5d76da544b8",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "12152010f1688425c2a32c6d4f9d609df0e969d0b4760da07968c5d76da544b8",
+      "bytes": "1420"
+    },
+    {
+      "study": "H2",
+      "historical": "configs/experiments/alignment_sweep_n24news_seed-23_lambda-0p1.yaml",
+      "path": "configs/experiments/alignment_sweep_n24news_seed-23_lambda-0p1.yaml",
+      "blob": "9417ec4b01291dfa64e185884e5d8c1d5eddc519",
+      "source_sha256": "9b2d37e409f5e8c18875d48e77e6135e85a688d9181656ca2db7a36d4691fcf5",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "9b2d37e409f5e8c18875d48e77e6135e85a688d9181656ca2db7a36d4691fcf5",
+      "bytes": "1419"
+    },
+    {
+      "study": "H2",
+      "historical": "configs/experiments/alignment_sweep_n24news_seed-23_lambda-0p3.yaml",
+      "path": "configs/experiments/alignment_sweep_n24news_seed-23_lambda-0p3.yaml",
+      "blob": "5f701f30d92286751e9a509bbc56840d6965177f",
+      "source_sha256": "1040b5207e878fb5e25e606111badcd55d1b9ee72db866054bd28286451eecd2",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "1040b5207e878fb5e25e606111badcd55d1b9ee72db866054bd28286451eecd2",
+      "bytes": "1419"
+    },
+    {
+      "study": "H2",
+      "historical": "configs/experiments/alignment_sweep_n24news_seed-23_lambda-1.yaml",
+      "path": "configs/experiments/alignment_sweep_n24news_seed-23_lambda-1.yaml",
+      "blob": "761f2aee909908abee823ac6bbbfb9ed21f2abe7",
+      "source_sha256": "e941549c3c43353ed12fea1079ac6b6aa9f530ee6a72b3415bbbf9843eae330b",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "e941549c3c43353ed12fea1079ac6b6aa9f530ee6a72b3415bbbf9843eae330b",
+      "bytes": "1417"
+    },
+    {
+      "study": "H2",
+      "historical": "configs/experiments/alignment_sweep_n24news_seed-42_lambda-0.yaml",
+      "path": "configs/experiments/alignment_sweep_n24news_seed-42_lambda-0.yaml",
+      "blob": "17eb20a78deb10031cbbc55cb6a84c18f83993db",
+      "source_sha256": "7cb7df1d62e91180952f51a2fb2e2f213b657454d0d431b68ba096a6c9a73218",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "7cb7df1d62e91180952f51a2fb2e2f213b657454d0d431b68ba096a6c9a73218",
+      "bytes": "1417"
+    },
+    {
+      "study": "H2",
+      "historical": "configs/experiments/alignment_sweep_n24news_seed-42_lambda-0p01.yaml",
+      "path": "configs/experiments/alignment_sweep_n24news_seed-42_lambda-0p01.yaml",
+      "blob": "9438eda8a69481670c8209fb2e20551aec70b6f7",
+      "source_sha256": "f7f24485b05bb9d81e869d6115b3d37f444357d5ac340c4535183983bef8d00b",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "f7f24485b05bb9d81e869d6115b3d37f444357d5ac340c4535183983bef8d00b",
+      "bytes": "1420"
+    },
+    {
+      "study": "H2",
+      "historical": "configs/experiments/alignment_sweep_n24news_seed-42_lambda-0p1.yaml",
+      "path": "configs/experiments/alignment_sweep_n24news_seed-42_lambda-0p1.yaml",
+      "blob": "23d6d1e97134005a27503dcd20dcb22e4323e8d7",
+      "source_sha256": "624454248360961048fb89210a5ee15deb572afc759f25ef94b2cfe54c1e7183",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "624454248360961048fb89210a5ee15deb572afc759f25ef94b2cfe54c1e7183",
+      "bytes": "1419"
+    },
+    {
+      "study": "H2",
+      "historical": "configs/experiments/alignment_sweep_n24news_seed-42_lambda-0p3.yaml",
+      "path": "configs/experiments/alignment_sweep_n24news_seed-42_lambda-0p3.yaml",
+      "blob": "257f053d8c4542a3ff29cb9ba205dce2db1b00c3",
+      "source_sha256": "459b5dcf329c93c5e684f9bd89232e6fa6a3c5e9435fd5f65bdd6ecb13ea353e",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "459b5dcf329c93c5e684f9bd89232e6fa6a3c5e9435fd5f65bdd6ecb13ea353e",
+      "bytes": "1419"
+    },
+    {
+      "study": "H2",
+      "historical": "configs/experiments/alignment_sweep_n24news_seed-42_lambda-1.yaml",
+      "path": "configs/experiments/alignment_sweep_n24news_seed-42_lambda-1.yaml",
+      "blob": "e7118bf20c75447e939295c1dd4675322fdcd1a3",
+      "source_sha256": "de89205ebca4b7d283397b139b9cef1e082270c7e0e68eab2cccf5d666d8289f",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "de89205ebca4b7d283397b139b9cef1e082270c7e0e68eab2cccf5d666d8289f",
+      "bytes": "1417"
+    },
+    {
+      "study": "H4",
+      "historical": "src/robust_mm/models/adaptive_fusion.py",
+      "path": "src/robust_mm/models/adaptive_fusion.py",
+      "blob": "6444b5aea4c196588d364e93400b0602493973a1",
+      "source_sha256": "f90447b1af12d0e46e620d0433b1806ab344f2260555599a09a46f0fd8327351",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "f90447b1af12d0e46e620d0433b1806ab344f2260555599a09a46f0fd8327351",
+      "bytes": "28172"
+    },
+    {
+      "study": "H4",
+      "historical": "configs/models/adaptive_fusion.yaml",
+      "path": "configs/models/adaptive_fusion.yaml",
+      "blob": "ab11fb45626ecc46ed0556cfbdd44639ff140dbb",
+      "source_sha256": "76acf7fe4875d4047db678a5dafa80569a4d7dd661cca8abd9ecb77ac29159ea",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "76acf7fe4875d4047db678a5dafa80569a4d7dd661cca8abd9ecb77ac29159ea",
+      "bytes": "1406"
+    },
+    {
+      "study": "H4",
+      "historical": "configs/experiments/adaptive_ablations_packet059.yaml",
+      "path": "configs/experiments/adaptive_ablations_packet059.yaml",
+      "blob": "4e70b88dcae0155ba7c3b6c2ef5497013645fb2d",
+      "source_sha256": "0fd10d49132919dd815c48b96c490c3d380d641f90445d65735734c7a073d818",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "0fd10d49132919dd815c48b96c490c3d380d641f90445d65735734c7a073d818",
+      "bytes": "1660"
+    },
+    {
+      "study": "H4",
+      "historical": "configs/experiments/matched_baseline_controls_packet059a.yaml",
+      "path": "configs/experiments/matched_baseline_controls_packet059a.yaml",
+      "blob": "c211086d019fe680e3ab9f90d86f9f8179a3cade",
+      "source_sha256": "f0c150b1876a574e626cdd8f739763760aa857068053c04bb6cf4256bac7fcd3",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "f0c150b1876a574e626cdd8f739763760aa857068053c04bb6cf4256bac7fcd3",
+      "bytes": "1421"
+    },
+    {
+      "study": "H4",
+      "historical": "results/adaptive_fusion/packet057_production.py",
+      "path": "results/adaptive_fusion/packet057_production.py",
+      "blob": "9c6a783953528b87da8bd2efc05e5a483fe13d09",
+      "source_sha256": "30fe31c42c38eac15f9965d7e26f785a22a9a2132fc3180831be942bf43fe80a",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "30fe31c42c38eac15f9965d7e26f785a22a9a2132fc3180831be942bf43fe80a",
+      "bytes": "87397"
+    },
+    {
+      "study": "H4",
+      "historical": "scripts/packet058_validation_diagnostics.py",
+      "path": "scripts/packet058_validation_diagnostics.py",
+      "blob": "965738b7edf5c235a855c8fb7110582212bf20ca",
+      "source_sha256": "3be5f1baa033f6534a16bc487046d8b6e65a23ea0cec5fd252a542927e735d3b",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "3be5f1baa033f6534a16bc487046d8b6e65a23ea0cec5fd252a542927e735d3b",
+      "bytes": "57658"
+    },
+    {
+      "study": "H4",
+      "historical": "results/adaptive_ablations/packet059_production.py",
+      "path": "results/adaptive_ablations/packet059_production.py",
+      "blob": "829b97d2a271feebfab527dbe077ed2abfd7c23b",
+      "source_sha256": "fbc295dce18bc39f726148527ffc76f5ff1aa67a054e63ee083b4d4ba673a709",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "fbc295dce18bc39f726148527ffc76f5ff1aa67a054e63ee083b4d4ba673a709",
+      "bytes": "48890"
+    },
+    {
+      "study": "H4",
+      "historical": "results/matched_baseline_controls/packet059a_production.py",
+      "path": "results/matched_baseline_controls/packet059a_production.py",
+      "blob": "8d26b2fdfdbacc7d26b08ea42e66114af6aa8688",
+      "source_sha256": "5657d6261803459690829f8e08cc8846434cec44429fee0eb2b27d0b241a3ccb",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "5657d6261803459690829f8e08cc8846434cec44429fee0eb2b27d0b241a3ccb",
+      "bytes": "69578"
+    },
+    {
+      "study": "H4",
+      "historical": "results/final/packet061_production.py",
+      "path": "results/final/packet061_production.py",
+      "blob": "99c21e1fc7334e68eb22b36a7421638931afc57a",
+      "source_sha256": "2c675835876563c8de0b32b41f6c8854c95bc1c9db5d4bd92a0ec3f864d0cc14",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "2c675835876563c8de0b32b41f6c8854c95bc1c9db5d4bd92a0ec3f864d0cc14",
+      "bytes": "78916"
+    },
+    {
+      "study": "H4",
+      "historical": "src/robust_mm/evaluation/gate_analysis.py",
+      "path": "src/robust_mm/evaluation/gate_analysis.py",
+      "blob": "493da11e56ba19886ecada9eaea1ae1d08cde0b0",
+      "source_sha256": "100c76d1684ec6ad208acc93e2ad332ef9138cf40a74b4740b56c2a4b99e88b0",
+      "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "treatment": "exact",
+      "candidate_sha256": "100c76d1684ec6ad208acc93e2ad332ef9138cf40a74b4740b56c2a4b99e88b0",
+      "bytes": "17217"
+    }
+  ],
+  "notebook_retained_spans": [
+    {
+      "cell": 4,
+      "start": 1,
+      "end": 1,
+      "name": "robust_mm.config.loader",
+      "sha256": "7786da9ae0a9b9b61eb70dea3ccb7a0c7e658b132486a7f5fbee87719ee15715"
+    },
+    {
+      "cell": 4,
+      "start": 2,
+      "end": 2,
+      "name": "robust_mm.config.paths",
+      "sha256": "26b1259fe1756043ac197294cb22a42c5bb17b7011dbc7f766bceb3e7181b6b7"
+    },
+    {
+      "cell": 4,
+      "start": 3,
+      "end": 7,
+      "name": "robust_mm.encoders.cache",
+      "sha256": "e591d9b10482e4550601de883522aa6cf002a42a7b69c16dc44d6cba144c7a3c"
+    },
+    {
+      "cell": 4,
+      "start": 8,
+      "end": 13,
+      "name": "robust_mm.evaluation.alignment",
+      "sha256": "32180725da8a3324fde43882ea4e3837d66c5ad23bc066246c4825fd448258fc"
+    },
+    {
+      "cell": 4,
+      "start": 14,
+      "end": 14,
+      "name": "robust_mm.evaluation.task_metrics",
+      "sha256": "359e45e4bb87518916c9efb6a71f16cc56f8e20141c8046d630ee43f82d28eec"
+    },
+    {
+      "cell": 4,
+      "start": 15,
+      "end": 15,
+      "name": "robust_mm.losses.contrastive",
+      "sha256": "720545c2fadcd5b3e0d891ecd814961bfa3e2ed09ae31ca3240946bfa37f8b30"
+    },
+    {
+      "cell": 4,
+      "start": 16,
+      "end": 16,
+      "name": "robust_mm.models.early_fusion",
+      "sha256": "f434a36ce971ce0f8a649a49ff3bbdea824c2c8b7a02e1aa6e5fd75d9fecaeb8"
+    },
+    {
+      "cell": 4,
+      "start": 17,
+      "end": 21,
+      "name": "robust_mm.training.checkpoints",
+      "sha256": "778b7c18e524c791fc6ebd4cdef7f2a3fe07d10c9031b04f5be6ed6280bced3f"
+    },
+    {
+      "cell": 4,
+      "start": 22,
+      "end": 22,
+      "name": "robust_mm.training.roles",
+      "sha256": "2459eee9fccb72608fd177f1cccbcf8743d2b6698f4c5c2bae778c1466e618eb"
+    },
+    {
+      "cell": 4,
+      "start": 23,
+      "end": 23,
+      "name": "robust_mm.training.run_registry",
+      "sha256": "c7ec2767684ea2e5a846696f8502ec7633c9b80247954b41f14a9b980404e615"
+    },
+    {
+      "cell": 4,
+      "start": 24,
+      "end": 31,
+      "name": "robust_mm.training.trainer",
+      "sha256": "e83fbb8b541861157e527f169ebfa502492ba8f3017df380a982a4da8ceeb751"
+    },
+    {
+      "cell": 4,
+      "start": 33,
+      "end": 33,
+      "name": "DATASETS",
+      "sha256": "675ff3eaeefba0b7d7cd6ff5821cbb91e55704a977d34791160f0eded9bbd850"
+    },
+    {
+      "cell": 4,
+      "start": 34,
+      "end": 34,
+      "name": "SEEDS",
+      "sha256": "dc5567fa4e6b2480f35c3a2152c40a15239d074a7705bc0a7592d4f542251d8a"
+    },
+    {
+      "cell": 4,
+      "start": 35,
+      "end": 35,
+      "name": "LAMBDAS",
+      "sha256": "6d4efe67a70c9c90627be08aa21b96beb7c319b31ebfe7bd200baf977ac1c9b7"
+    },
+    {
+      "cell": 4,
+      "start": 36,
+      "end": 36,
+      "name": "BATCH_SIZE",
+      "sha256": "d17b033c5e863813e7497d28ed50f56e259a872284d0e1dbf37f3e54bf2abe50"
+    },
+    {
+      "cell": 4,
+      "start": 37,
+      "end": 37,
+      "name": "BATCH_PROTOCOL",
+      "sha256": "eace9e2d916a13d7d44d7a83154e2d75a755b63684c2b735640d5161255c4b56"
+    },
+    {
+      "cell": 4,
+      "start": 38,
+      "end": 38,
+      "name": "PACKET052_CONTRACT_SHA256",
+      "sha256": "4dc8fc31f21ac14512fcae892e183b01b1ff08dd4a4b2f9f371e1a08345dd3d0"
+    },
+    {
+      "cell": 4,
+      "start": 39,
+      "end": 39,
+      "name": "INFONCE_SOURCE_SHA256",
+      "sha256": "cbd2bfee6ed64d8c7e1e697ba97e62ae1cc57bf34663a556acc2a13ecbfb6376"
+    },
+    {
+      "cell": 6,
+      "start": 1,
+      "end": 6,
+      "name": "sha256_file",
+      "sha256": "7b5707315fc043ead27df673784ce79d048b06652796dfd4d5e1464e4a7561f6"
+    },
+    {
+      "cell": 6,
+      "start": 8,
+      "end": 11,
+      "name": "atomic_json",
+      "sha256": "1ba4788e5c4983f786c9ced7056b297b741b288d86d019b4b5fd9c9907ca8d24"
+    },
+    {
+      "cell": 6,
+      "start": 13,
+      "end": 15,
+      "name": "canonical_digest",
+      "sha256": "5a59fe8fbd28827929ac257c60c596e340c005f3c7cf44f3c7354b8cdd46569f"
+    },
+    {
+      "cell": 6,
+      "start": 17,
+      "end": 26,
+      "name": "deterministic_epoch_order",
+      "sha256": "e6ee63f15e6dfd987806ee533a8de5cd1cef8c5188c4976fe81a51a931fc8ce9"
+    },
+    {
+      "cell": 6,
+      "start": 45,
+      "end": 54,
+      "name": "open_clean_cache",
+      "sha256": "616a020e11349532d6e8185ec2930c7778761d31aa0925882b1b420b9b2e6be2"
+    },
+    {
+      "cell": 6,
+      "start": 56,
+      "end": 68,
+      "name": "processed_target_map",
+      "sha256": "7b5861d5a75cf8c7d26e53839d239cf874ed06f7cda977aac1fd304d5fe442e0"
+    },
+    {
+      "cell": 6,
+      "start": 71,
+      "end": 93,
+      "name": "load_bundle",
+      "sha256": "45fad928e63fbf974f26e5342a3e52a8f19739e3a411b91e055cd4e2082f7af5"
+    },
+    {
+      "cell": 6,
+      "start": 95,
+      "end": 118,
+      "name": "make_batches",
+      "sha256": "6d4bd131423cd8751daaabc4bc88508d8e8b93496b7ca89e1a14278c52fd9147"
+    },
+    {
+      "cell": 6,
+      "start": 120,
+      "end": 139,
+      "name": "provider_for",
+      "sha256": "103eebfc6132c05cbe9b855a74c9d369e0ea32c5bef3bcfdc4cf0e667678da8d"
+    },
+    {
+      "cell": 6,
+      "start": 141,
+      "end": 152,
+      "name": "auxiliary_identity",
+      "sha256": "0f763721f363ca254814c54d107ebbfae3a524972bb55994c8ac3af9bc26cb49"
+    },
+    {
+      "cell": 6,
+      "start": 154,
+      "end": 158,
+      "name": "architecture_metadata",
+      "sha256": "28c2b1ea653df79ec8682e71efc7b19009c65d5c325cddc9c938833e7436e0fb"
+    },
+    {
+      "cell": 6,
+      "start": 160,
+      "end": 164,
+      "name": "config_path",
+      "sha256": "25262c70c52299ea8cab3dc43fdb12a326d1304c5233b9736711262d81c2c9cf"
+    }
+  ],
+  "derivatives": {
+    "colab/08_alignment_sweep.ipynb": "Only selected import, constant and function spans from cells 4 and 6. Added module header and annotations future. Original runtime also executes cell 2 and top-level initialization. The extracted definitions expect historical namespace values for paths, Torch, NumPy, pandas, other imports, roles and caches. No notebook outputs or top-level setup are included.",
+    "results/alignment_sweep/packet054_production.py": "Replaced the single environment lookup with private default by a required PACKET054_PROJECT_ROOT lookup. Scientific functions and all historical hash checks are unchanged."
+  },
+  "selection_projections": [
+    {
+      "file": "alignment_fit_selections.csv",
+      "rows": 45,
+      "parents": {
+        "sweep_index": "d72473d630f4a363704c6cf95285285a4ef73ac7d8ebd37358ccb40c58cfe771",
+        "validation_freeze": "e6c7ec919793a7a077d46b6916a2519e221198e231390a83e9aee58b5de2036f"
+      },
+      "sha256": "e5b6607a5233d5f24db992f82892ba558d8f0fe57554318adce5a639394bd215",
+      "columns": [
+        "dataset",
+        "seed",
+        "alignment_lambda",
+        "config_path",
+        "config_sha256",
+        "config_fingerprint",
+        "best_completed_epoch",
+        "selected_checkpoint_sha256",
+        "validation_threshold"
+      ]
+    },
+    {
+      "file": "adaptive_control_selections.csv",
+      "rows": 15,
+      "parents": {
+        "final_validation_freeze": "d877f29f329aa1367fda94b7a5f5fb295844afb0791c3733ddcc4f26aaef0152",
+        "joint_producer_manifest": "5c8313111497013fc67b238e0451ae3da93e5e701c4cb67c5a27eab410e5ee59"
+      },
+      "sha256": "c1aa21fb69d19dc14de1a0f142d7193769084f25be4e00f064b6995142743a01",
+      "columns": [
+        "dataset",
+        "seed",
+        "regime",
+        "producer_checkpoint_sha256",
+        "adaptive_checkpoint_sha256",
+        "adaptive_threshold",
+        "control",
+        "control_checkpoint_sha256",
+        "control_threshold",
+        "image_head_fingerprint",
+        "image_temperature_sha256",
+        "image_temperature",
+        "text_head_fingerprint",
+        "text_temperature_sha256",
+        "text_temperature"
+      ]
+    }
+  ],
+  "projection_authorities": [
+    "results/alignment_sweep/sweep_index.json",
+    "tables/alignment/source_packet054/packet054_validation_freeze.json",
+    "results/final_artifacts/packet064_correction_sources/packet061_validation_freeze.json",
+    "results/final_seed_producers/final_seed_adaptive_feature_producers.json"
+  ],
+  "source_attribution": {
+    "H2": "The historical production summary binds the original sweep driver, complete notebook, configuration set and validation freeze. The bridge subsequently evaluated those same selected fits.",
+    "H2_summary_sha256": "733f7b2130b3d54b3e58a21dab6d1d3e9a8ca06d046735aac3bf93bab53fc964",
+    "H2_config_set_sha256": "3d2f362062d900ed18a398bea803ab48353edd2886c03851367add6c2facd538",
+    "H4": "The Git edition is the surviving implementation. The final producer manifest binds its producer runner. The archived final validation freeze and subsequent statistical analysis bind the arm selections. These selection hashes do not authenticate every driver byte in every historical execution."
+  },
+  "imports": [
+    {
+      "path": "src/robust_mm/losses/__init__.py",
+      "historical_package_imports": {},
+      "external_import_roots": [],
+      "literal_source_and_config_references": []
+    },
+    {
+      "path": "src/robust_mm/losses/contrastive.py",
+      "historical_package_imports": {},
+      "external_import_roots": [
+        "torch"
+      ],
+      "literal_source_and_config_references": []
+    },
+    {
+      "path": "src/robust_mm/evaluation/alignment.py",
+      "historical_package_imports": {},
+      "external_import_roots": [
+        "torch"
+      ],
+      "literal_source_and_config_references": []
+    },
+    {
+      "path": "results/alignment_sweep/packet054_production.py",
+      "historical_package_imports": {},
+      "external_import_roots": [],
+      "literal_source_and_config_references": [
+        {
+          "path": "colab/08_alignment_sweep.ipynb",
+          "included": false
+        },
+        {
+          "path": "configs/models/early_fusion.yaml",
+          "included": true
+        },
+        {
+          "path": "src/robust_mm/evaluation/alignment.py",
+          "included": true
+        },
+        {
+          "path": "src/robust_mm/losses/contrastive.py",
+          "included": true
+        },
+        {
+          "path": "src/robust_mm/models/early_fusion.py",
+          "included": true
+        },
+        {
+          "path": "src/robust_mm/training/trainer.py",
+          "included": true
+        },
+        {
+          "path": "tests/training/test_trainer.py",
+          "included": false
+        }
+      ]
+    },
+    {
+      "path": "notebooks/alignment_training_helpers.py",
+      "historical_package_imports": {
+        "robust_mm.config.loader": "src/robust_mm/config/loader.py",
+        "robust_mm.config.paths": "src/robust_mm/config/paths.py",
+        "robust_mm.encoders.cache": "src/robust_mm/encoders/cache.py",
+        "robust_mm.evaluation.alignment": "src/robust_mm/evaluation/alignment.py",
+        "robust_mm.evaluation.task_metrics": "src/robust_mm/evaluation/task_metrics.py",
+        "robust_mm.losses.contrastive": "src/robust_mm/losses/contrastive.py",
+        "robust_mm.models.early_fusion": "src/robust_mm/models/early_fusion.py",
+        "robust_mm.training.checkpoints": "src/robust_mm/training/checkpoints.py",
+        "robust_mm.training.roles": "src/robust_mm/training/roles.py",
+        "robust_mm.training.run_registry": "src/robust_mm/training/run_registry.py",
+        "robust_mm.training.trainer": "src/robust_mm/training/trainer.py"
+      },
+      "external_import_roots": [],
+      "literal_source_and_config_references": [
+        {
+          "path": "src/robust_mm/losses/contrastive.py",
+          "included": true
+        }
+      ]
+    },
+    {
+      "path": "results/alignment_bridge/packet055a_bridge.py",
+      "historical_package_imports": {},
+      "external_import_roots": [],
+      "literal_source_and_config_references": []
+    },
+    {
+      "path": "results/alignment_bridge/packet055a_production.py",
+      "historical_package_imports": {
+        "robust_mm.data.schema": "src/robust_mm/data/schema.py",
+        "robust_mm.evaluation": "src/robust_mm/evaluation/__init__.py",
+        "robust_mm.evaluation.contribution": "src/robust_mm/evaluation/contribution.py",
+        "robust_mm.evaluation.robustness": "src/robust_mm/evaluation/robustness.py"
+      },
+      "external_import_roots": [
+        "numpy",
+        "pandas",
+        "torch"
+      ],
+      "literal_source_and_config_references": [
+        {
+          "path": "results/stress_tests/packet049_validation_driver.py",
+          "included": true
+        },
+        {
+          "path": "src/robust_mm/evaluation/contribution.py",
+          "included": true
+        }
+      ]
+    },
+    {
+      "path": "src/robust_mm/models/adaptive_fusion.py",
+      "historical_package_imports": {
+        "robust_mm.evaluation.calibration": "src/robust_mm/evaluation/calibration.py",
+        "robust_mm.evaluation.task_metrics": "src/robust_mm/evaluation/task_metrics.py",
+        "robust_mm.models.adaptive_features": "src/robust_mm/models/adaptive_features.py",
+        "robust_mm.models.unimodal": "src/robust_mm/models/unimodal.py"
+      },
+      "external_import_roots": [
+        "numpy",
+        "torch",
+        "yaml"
+      ],
+      "literal_source_and_config_references": []
+    },
+    {
+      "path": "results/adaptive_fusion/packet057_production.py",
+      "historical_package_imports": {
+        "robust_mm.data.schema": "src/robust_mm/data/schema.py",
+        "robust_mm.encoders.cache": "src/robust_mm/encoders/cache.py",
+        "robust_mm.evaluation.calibration": "src/robust_mm/evaluation/calibration.py",
+        "robust_mm.evaluation.task_metrics": "src/robust_mm/evaluation/task_metrics.py",
+        "robust_mm.models.adaptive_features": "src/robust_mm/models/adaptive_features.py",
+        "robust_mm.models.adaptive_fusion": "src/robust_mm/models/adaptive_fusion.py",
+        "robust_mm.models.unimodal": "src/robust_mm/models/unimodal.py",
+        "robust_mm.training.regimes": "src/robust_mm/training/regimes.py",
+        "robust_mm.training.roles": "src/robust_mm/training/roles.py"
+      },
+      "external_import_roots": [
+        "numpy",
+        "pandas",
+        "pyarrow",
+        "torch"
+      ],
+      "literal_source_and_config_references": [
+        {
+          "path": "configs/models/adaptive_fusion.yaml",
+          "included": true
+        },
+        {
+          "path": "results/adaptive_fusion/packet057_production.py",
+          "included": true
+        },
+        {
+          "path": "src/robust_mm/models/adaptive_features.py",
+          "included": true
+        },
+        {
+          "path": "src/robust_mm/models/adaptive_fusion.py",
+          "included": true
+        }
+      ]
+    },
+    {
+      "path": "scripts/packet058_validation_diagnostics.py",
+      "historical_package_imports": {
+        "robust_mm.evaluation.gate_analysis": "src/robust_mm/evaluation/gate_analysis.py",
+        "robust_mm.training.roles": "src/robust_mm/training/roles.py"
+      },
+      "external_import_roots": [
+        "matplotlib",
+        "numpy",
+        "pandas",
+        "torch"
+      ],
+      "literal_source_and_config_references": [
+        {
+          "path": "results/adaptive_fusion/packet057_production.py",
+          "included": true
+        },
+        {
+          "path": "results/stress_tests/packet049_validation_driver.py",
+          "included": true
+        }
+      ]
+    },
+    {
+      "path": "results/adaptive_ablations/packet059_production.py",
+      "historical_package_imports": {
+        "robust_mm.models.adaptive_features": "src/robust_mm/models/adaptive_features.py",
+        "robust_mm.training.roles": "src/robust_mm/training/roles.py"
+      },
+      "external_import_roots": [
+        "pandas",
+        "torch"
+      ],
+      "literal_source_and_config_references": [
+        {
+          "path": "configs/models/adaptive_fusion.yaml",
+          "included": true
+        },
+        {
+          "path": "results/adaptive_fusion/packet057_production.py",
+          "included": true
+        },
+        {
+          "path": "results/stress_tests/packet049_validation_driver.py",
+          "included": true
+        },
+        {
+          "path": "scripts/packet058_validation_diagnostics.py",
+          "included": true
+        },
+        {
+          "path": "src/robust_mm/models/adaptive_features.py",
+          "included": true
+        },
+        {
+          "path": "src/robust_mm/models/adaptive_fusion.py",
+          "included": true
+        }
+      ]
+    },
+    {
+      "path": "results/matched_baseline_controls/packet059a_production.py",
+      "historical_package_imports": {
+        "robust_mm.data.schema": "src/robust_mm/data/schema.py",
+        "robust_mm.models.entropy_weighted": "src/robust_mm/models/entropy_weighted.py"
+      },
+      "external_import_roots": [
+        "torch"
+      ],
+      "literal_source_and_config_references": [
+        {
+          "path": "configs/models/adaptive_fusion.yaml",
+          "included": true
+        },
+        {
+          "path": "results/adaptive_fusion/packet057_production.py",
+          "included": true
+        },
+        {
+          "path": "results/stress_tests/packet049_validation_driver.py",
+          "included": true
+        }
+      ]
+    },
+    {
+      "path": "results/final/packet061_production.py",
+      "historical_package_imports": {
+        "robust_mm.models.adaptive_features": "src/robust_mm/models/adaptive_features.py",
+        "robust_mm.models.adaptive_fusion": "src/robust_mm/models/adaptive_fusion.py"
+      },
+      "external_import_roots": [
+        "torch"
+      ],
+      "literal_source_and_config_references": [
+        {
+          "path": "configs/experiments/final_matrix.yaml",
+          "included": true
+        },
+        {
+          "path": "results/adaptive_fusion/packet057_production.py",
+          "included": true
+        },
+        {
+          "path": "results/matched_baseline_controls/packet059a_production.py",
+          "included": true
+        },
+        {
+          "path": "results/stress_tests/packet049_validation_driver.py",
+          "included": true
+        }
+      ]
+    },
+    {
+      "path": "src/robust_mm/evaluation/gate_analysis.py",
+      "historical_package_imports": {},
+      "external_import_roots": [
+        "numpy",
+        "pandas",
+        "torch"
+      ],
+      "literal_source_and_config_references": []
+    }
+  ],
+  "dynamic_or_adjacent_code": {
+    "results/alignment_sweep/packet054_production.py": [
+      "colab/08_alignment_sweep.ipynb"
+    ],
+    "results/alignment_bridge/packet055a_production.py": [
+      "results/alignment_bridge/packet055a_bridge.py",
+      "results/stress_tests/packet049_validation_driver.py"
+    ],
+    "scripts/packet058_validation_diagnostics.py": [
+      "results/adaptive_fusion/packet057_production.py",
+      "results/stress_tests/packet049_validation_driver.py"
+    ],
+    "results/adaptive_ablations/packet059_production.py": [
+      "results/adaptive_fusion/packet057_production.py",
+      "results/stress_tests/packet049_validation_driver.py"
+    ],
+    "results/matched_baseline_controls/packet059a_production.py": [
+      "results/adaptive_fusion/packet057_production.py",
+      "results/stress_tests/packet049_validation_driver.py"
+    ],
+    "results/final/packet061_production.py": [
+      "results/adaptive_fusion/packet057_production.py",
+      "results/matched_baseline_controls/packet059a_production.py",
+      "results/stress_tests/packet049_validation_driver.py"
+    ]
+  },
+  "final_condition_order": [
+    "clean",
+    "missing_image",
+    "missing_text",
+    "gaussian_noise_mild",
+    "gaussian_noise_medium",
+    "gaussian_noise_severe",
+    "gaussian_blur_mild",
+    "gaussian_blur_medium",
+    "gaussian_blur_severe",
+    "jpeg_mild",
+    "jpeg_medium",
+    "jpeg_severe",
+    "token_deletion_mild",
+    "token_deletion_medium",
+    "token_deletion_severe",
+    "truncation_mild",
+    "truncation_medium",
+    "truncation_severe",
+    "wrong_image",
+    "wrong_text",
+    "combined_medium"
+  ],
+  "controlled_requirements": [
+    "Frozen ordered populations, label and role records",
+    "Feature caches and manifest-bound perturbations and donors",
+    "Model states, temperature artifacts and source/execution freezes",
+    "Hash-sensitive preflight also requires original notebook, ancillary tests and private resource records"
+  ]
+}

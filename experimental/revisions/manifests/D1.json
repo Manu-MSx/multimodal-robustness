@@ -1,0 +1,211 @@
+{
+  "derivation": "Selected checkpoint identities joined by family, seed, learning rate and cap to the validation selection. The lexical policy and independent budget protocol are field projections.",
+  "parents": [
+    {
+      "source": "2026-11-20/d1_c4_evaluation_v1/evaluation_freeze.json",
+      "sha256": "f4a617eb09a73a653dc128f153038306896f7214d18eaf23d8f2650b56366c88",
+      "authority": "2026-11-20/d1_c4_evaluation_v1/artifact_manifest.json",
+      "authority_sha256": "58e7d6152aa237434b126f9e4150c4b3460620f1186b0b47825a30f598e2b909"
+    },
+    {
+      "source": "2026-11-18/priority4/d1_validation_training/selected_recipes.json",
+      "sha256": "b6ada16d27a9af19b0ad88d88078b28f25db5d5616cf7d06fa77adc37e8d5284",
+      "authority": "scientific supplement v2",
+      "authority_sha256": "7fee108e9e8cd4cccd4c6a31cb75d21c5182bb7dec958c2ac05cd5c5c4a3706d"
+    },
+    {
+      "source": "2026-11-20/d1_c4_evaluation_v1/lexical/rule_freeze.json",
+      "sha256": "8981c751ff19a20de3ee68633107c8ad9e63200140f4c7e64c54d07668d4c5ed",
+      "authority": "2026-11-20/d1_c4_evaluation_v1/artifact_manifest.json",
+      "authority_sha256": "58e7d6152aa237434b126f9e4150c4b3460620f1186b0b47825a30f598e2b909"
+    },
+    {
+      "source": "2026-11-20/d1_text_budget_diagnostic_v1/contract.json",
+      "sha256": "fe05272e4203f9825f678d0c4acaa39614729a09048de9f14da1edda7a161ff4",
+      "authority": "source inventory",
+      "authority_sha256": "e62f3e7f5971a94bf3795fdf3e76aeee5138ff5139e70b893b842a24522da414"
+    },
+    {
+      "source": "data/fashion_sensitivity/selected_validation.csv",
+      "sha256": "bb966cc0ccb3af7cccda0f70fd5fd35094c65cc93971a02132172eb70f2c9c6c",
+      "authority": "predecessor reader checksum list",
+      "authority_sha256": "3323d141d233d2f46bae2f3e63ac9a1e7525a66c0a9bd2a7c9e5d86deab9ef03"
+    },
+    {
+      "source": "data/fashion_sensitivity/search_runs.csv",
+      "sha256": "80f057bf37724f6c76811060608b42f3903293a55693f545c435ed412e4d86a3",
+      "authority": "predecessor reader checksum list",
+      "authority_sha256": "3323d141d233d2f46bae2f3e63ac9a1e7525a66c0a9bd2a7c9e5d86deab9ef03"
+    },
+    {
+      "source": "data/fashion_sensitivity/test_cells.csv",
+      "sha256": "e187cbb807649950c9f89316211e295f1ccc97c3b3cf173c0666b2779ee54b29",
+      "authority": "predecessor reader checksum list",
+      "authority_sha256": "3323d141d233d2f46bae2f3e63ac9a1e7525a66c0a9bd2a7c9e5d86deab9ef03"
+    }
+  ],
+  "records": {
+    "fits": [
+      {
+        "dataset": "fashion",
+        "family": "adaptive_fusion",
+        "seed": 17,
+        "learning_rate": 0.001,
+        "epoch_cap": 50,
+        "selected_epoch": 40,
+        "checkpoint_sha256": "10b61513d8ae8ec64407a31541342cb09096f23d48ee8b02b520965032f72d37"
+      },
+      {
+        "dataset": "fashion",
+        "family": "early_fusion",
+        "seed": 17,
+        "learning_rate": 0.0003,
+        "epoch_cap": 50,
+        "selected_epoch": 45,
+        "checkpoint_sha256": "7b90aa5ed3bf2018caa82ce394436f1a1bf5936549c2dbb7f57988884153b757"
+      },
+      {
+        "dataset": "fashion",
+        "family": "image_unimodal",
+        "seed": 17,
+        "learning_rate": 0.001,
+        "epoch_cap": 50,
+        "selected_epoch": 48,
+        "checkpoint_sha256": "fc2a2d5ca289f6899bd63b8f172a0bfdf93c7edd8ef10d926517d67e63e480f8"
+      },
+      {
+        "dataset": "fashion",
+        "family": "text_unimodal",
+        "seed": 17,
+        "learning_rate": 0.001,
+        "epoch_cap": 50,
+        "selected_epoch": 50,
+        "checkpoint_sha256": "6eb2f938b8526dc1a41ea38ef6ceab2da17cce163a42cec70d3cd56940226020"
+      },
+      {
+        "dataset": "fashion",
+        "family": "adaptive_fusion",
+        "seed": 23,
+        "learning_rate": 0.001,
+        "epoch_cap": 50,
+        "selected_epoch": 41,
+        "checkpoint_sha256": "a54700de2670937a56c8f76b807178d4fa94fa0f11fcabb95b90ae9a36064041"
+      },
+      {
+        "dataset": "fashion",
+        "family": "early_fusion",
+        "seed": 23,
+        "learning_rate": 0.0003,
+        "epoch_cap": 50,
+        "selected_epoch": 46,
+        "checkpoint_sha256": "a485e775ddd825c381e9fdf2675b27f81103e5d6a7db11e36dc12e097b45ae11"
+      },
+      {
+        "dataset": "fashion",
+        "family": "image_unimodal",
+        "seed": 23,
+        "learning_rate": 0.001,
+        "epoch_cap": 50,
+        "selected_epoch": 35,
+        "checkpoint_sha256": "e0bb426cc68e4b28a2cfd506df293eda656446ce75339a3f87a3620057052afa"
+      },
+      {
+        "dataset": "fashion",
+        "family": "text_unimodal",
+        "seed": 23,
+        "learning_rate": 0.001,
+        "epoch_cap": 50,
+        "selected_epoch": 49,
+        "checkpoint_sha256": "c26a063b8b7c875225d7e34b7fea4c0bc1df9f7f88e748942fb95ce6bd90ec20"
+      },
+      {
+        "dataset": "fashion",
+        "family": "adaptive_fusion",
+        "seed": 42,
+        "learning_rate": 0.001,
+        "epoch_cap": 50,
+        "selected_epoch": 35,
+        "checkpoint_sha256": "c94a0830f686694ae8d016269cd1f30d99497176c8b878ecd39ad99f44e56318"
+      },
+      {
+        "dataset": "fashion",
+        "family": "early_fusion",
+        "seed": 42,
+        "learning_rate": 0.0003,
+        "epoch_cap": 50,
+        "selected_epoch": 40,
+        "checkpoint_sha256": "4ff564efbb54418412c5d14d020988edff9f293338031adf99cd1d843da35eb1"
+      },
+      {
+        "dataset": "fashion",
+        "family": "image_unimodal",
+        "seed": 42,
+        "learning_rate": 0.001,
+        "epoch_cap": 50,
+        "selected_epoch": 40,
+        "checkpoint_sha256": "9ed2a2c9b2b7024d276ca3af33491f4fa8ca33b39ecac30ad4b4e1c79b3b41e0"
+      },
+      {
+        "dataset": "fashion",
+        "family": "text_unimodal",
+        "seed": 42,
+        "learning_rate": 0.001,
+        "epoch_cap": 50,
+        "selected_epoch": 50,
+        "checkpoint_sha256": "480a10e0133a4aaf78319c83565f04ade11a5d90b7f66de13d72033241c292dc"
+      }
+    ],
+    "basis": {
+      "output_width": 142,
+      "represented_primary_label_count": 120
+    },
+    "lexical": {
+      "primary": "142 canonical label phrases only",
+      "supplementary_aliases_by_canonical_label": {
+        "Tshirts": [
+          "tshirt",
+          "t shirt",
+          "t shirts"
+        ],
+        "Shirts": [
+          "shirt"
+        ],
+        "Dresses": [
+          "dress"
+        ],
+        "Trousers": [
+          "trouser"
+        ]
+      },
+      "tokenization": "Apply Python Unicode str.casefold() then collect maximal contiguous str.isalnum() runs. All other characters delimit tokens. Use the same procedure on phrases and text. No stemming, accent stripping or general singular/plural expansion.",
+      "match": "Exact contiguous complete token sequence. Keep all overlapping category matches. Record own-label, any-label, other-label and multiple-distinct-label flags. Count each record once per flag.",
+      "visibility": "Repeat flags for text wholly within retained tokenizer offsets at max_length 512 including special tokens; track own hits only outside the visible span. Ignore special/padding offsets, use actual last retained character offset on the original normalized text; exclude truncated partial lexical tokens.",
+      "limits": "Synonyms, inflections, compounds and paraphrases can escape literal matching. Shared or ambiguous category words can describe a different item. Term presence may be legitimate predictive content. Prevalence cannot explain model behavior causally."
+    },
+    "budget_validation_only": {
+      "amsgrad": false,
+      "batch_size": 64,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "cosine_horizon": 75,
+      "drop_last": false,
+      "epochs": 75,
+      "eps": 1e-08,
+      "eta_min": 0,
+      "evaluation": "original Fashion fixed-label Macro-F1",
+      "initial_lr": 0.001,
+      "max_updates": 26250,
+      "objective": "cross_entropy",
+      "optimizer": "AdamW",
+      "runs": 1,
+      "selection": "earliest strict maximum over outer validation epochs 1 through 75",
+      "shuffle": false,
+      "tail_size": 62,
+      "updates_per_epoch": 350,
+      "validation_batch_size": 256,
+      "weight_decay": 0.01
+    }
+  }
+}

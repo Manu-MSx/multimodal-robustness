@@ -1,0 +1,18 @@
+dataset: mmimdb
+split_manifest: manifests/splits/mmimdb_split.csv
+model_name: early_fusion
+projection_dim: 256
+seed: 17
+optimizer: adamw
+scheduler: cosine
+epochs: 20
+batch_size: 64
+learning_rate: 0.0001
+training_regime: robust_mixed_quality
+alignment_intervention: false
+alignment_lambda: 0
+corruption_manifest: results/runs/packet047b_cache_plans/mmimdb/seed-17/cache_plan.json
+checkpoint_policy:
+  last_every_epochs: 1
+  save_best: true
+  periodic_every_epochs: 5

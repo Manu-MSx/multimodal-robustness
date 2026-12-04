@@ -1,0 +1,30 @@
+schema:
+  name: robust_mm.text_encoder_config
+  version: 1
+encoder:
+  architecture: distilbert
+  implementation: transformers.DistilBertModel
+  model_id: distilbert/distilbert-base-uncased
+  revision: 12040accade4e8a0f71eabdb258fecc2e7e948be
+  library: transformers
+  library_version: runtime_resolved_and_fingerprinted
+  pretrained: true
+  frozen: true
+  default_mode: eval
+tokenizer:
+  implementation: transformers.DistilBertTokenizerFast
+  model_id: distilbert/distilbert-base-uncased
+  revision: 12040accade4e8a0f71eabdb258fecc2e7e948be
+  use_fast: true
+  add_special_tokens: true
+  padding: longest
+  truncation: true
+  max_length: 512
+  return_attention_mask: true
+  raw_corruption_order: before_tokenization
+representation:
+  kind: first_token_last_hidden_state
+  dimension: 768
+  attention_mask_contract: first_token_must_be_available
+  learned_projection_inside_encoder: false
+  downstream_projection_dimension: 256

@@ -1,0 +1,70 @@
+schema:
+  name: training_regimes
+  version: 1
+protocol_id: training-regime-sampling-v1
+protocol_version: 1.0.0
+owner: PACKET_047
+scope: training_only
+datasets: [fashion, mmimdb, n24news]
+determinism:
+  digest: SHA-256
+  canonical_serialization: sorted_compact_ascii_json
+  components:
+    - protocol_identity_sha256
+    - dataset_id
+    - regime
+    - run_seed
+    - sample_id
+    - epoch
+    - decision_domain
+  invariant_to:
+    - batch_size
+    - worker_count
+    - sample_order
+    - hardware
+authorization:
+  caller_supplies_role_membership: true
+  outer_split: train
+  validation_and_test_rejected: true
+application_stages:
+  image: decoded_raw_rgb_before_resnet_preprocessing
+  text: raw_text_before_distilbert_tokenization
+  missingness: representation_mask_before_learned_fusion
+source_protocols:
+  gaussian_noise: image_corruptions_v1
+  token_deletion: text_corruptions_v1
+  missingness: packet029_representation_availability_contract
+regimes:
+  clean:
+    components:
+      clean: 1.0
+    availability: [true, true]
+  modality_dropout:
+    components:
+      both_present: 0.70
+      image_only: 0.15
+      text_only: 0.15
+    both_missing: prohibited
+  robust_mixed_quality:
+    outer_components:
+      clean: 0.25
+      modality_dropout: 0.25
+      gaussian_noise: 0.25
+      token_deletion: 0.25
+    modality_dropout_inner:
+      both_present: 0.70
+      image_only: 0.15
+      text_only: 0.15
+    severity_names: [mild, medium, severe]
+    severity_sampling: uniform
+    gaussian_noise_values:
+      mild: 0.05
+      medium: 0.10
+      severe: 0.20
+    token_deletion_values:
+      mild: 0.15
+      medium: 0.30
+      severe: 0.50
+    mutual_exclusivity: exactly_one_outer_component_per_sample_epoch
+sampling_interpretation: probabilities_not_fixed_epoch_quotas
+

@@ -1,0 +1,20 @@
+schema:
+  name: robust_mm.image_encoder_config
+  version: 1
+encoder:
+  architecture: resnet50
+  implementation: torchvision.models.resnet50
+  weights: torchvision.models.ResNet50_Weights.IMAGENET1K_V2
+  library: torchvision
+  library_version: runtime_resolved_and_fingerprinted
+  pretrained: true
+  frozen: true
+  default_mode: eval
+representation:
+  kind: penultimate_avgpool
+  dimension: 2048
+  learned_projection_inside_encoder: false
+  downstream_projection_dimension: 256
+preprocessing:
+  protocol_id: resnet50_imagenet1k_v2_shared_recipe_v1
+  raw_corruption_order: before_preprocessing

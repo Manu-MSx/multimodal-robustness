@@ -1,0 +1,101 @@
+{
+  "derivation": "The frozen arms are joined to all evaluation rows by seed, arm and selected block. The fitting contract supplies the shared producer digest, allocation counts and schedule.",
+  "parents": [
+    {
+      "source": "2026-11-20/d3_fashion_size_evaluation_v1/contract.json",
+      "sha256": "63cb545d96b9f9601ba3d88532396bf1778ee754ac1ed579d7bbb6a6f8b806a3",
+      "authority": "source inventory",
+      "authority_sha256": "e62f3e7f5971a94bf3795fdf3e76aeee5138ff5139e70b893b842a24522da414"
+    },
+    {
+      "source": "2026-11-20/d3_fashion_size_comparison_v1/contract.json",
+      "sha256": "b6cc109ba698c9e041dc9e6539611691ab7ad2655aa4ef41a15dcf1760f08620",
+      "authority": "source inventory",
+      "authority_sha256": "e62f3e7f5971a94bf3795fdf3e76aeee5138ff5139e70b893b842a24522da414"
+    },
+    {
+      "source": "data/fashion_allocation/test_cells.csv",
+      "sha256": "530b7505545ca71f6b19e5bc638b517425acdf43c4c4b3ceddc74e1fce846eb3",
+      "authority": "predecessor reader checksum list",
+      "authority_sha256": "3323d141d233d2f46bae2f3e63ac9a1e7525a66c0a9bd2a7c9e5d86deab9ef03"
+    }
+  ],
+  "records": {
+    "arms": {
+      "large": {
+        "checkpoint_sha256": "b7cccf65a1164da890a30dbf73a7d5d263cbba045a52e5961bbbc752eecef8d2",
+        "selected_block": 38
+      },
+      "late": {
+        "checkpoint_sha256": "60d284d789f9e149769f8b9227bea280f2a2227c224e41db1e2fae8de1ea500a",
+        "selected_block": 20
+      },
+      "small": {
+        "checkpoint_sha256": "8566e00d37353e0ed018055a839678e395e52c409982ff361d689fd6064b1a62",
+        "selected_block": 31
+      }
+    },
+    "seed": 101,
+    "primary_classes": 120,
+    "test_count": 3555,
+    "output_dimension": 142,
+    "condition_realization_seed": 42,
+    "condition_weighting": "equal means over the 20 stressed conditions",
+    "temperature_sha256": {
+      "image": "82113bef84983b36039c0e00acf89b21b84d8a1205b88421cf46851912f722ef",
+      "text": "fb662f5bba8bc0d9b5f1779ff565d53ca5ffbed8d227be2e79d0c9ffd4b9f102"
+    },
+    "source_runtime_versions": {
+      "PyYAML": "6.0.3",
+      "numpy": "2.5.4",
+      "pyarrow": "23.0.1",
+      "scikit-learn": "1.6.1",
+      "scipy": "1.16.3",
+      "tokenizers": "0.22.2",
+      "torch": "2.11.0+cu128",
+      "torchvision": "0.26.0+cu128",
+      "transformers": "5.13.1"
+    },
+    "allocation": {
+      "small": {
+        "members": 6399,
+        "classes": 128
+      },
+      "large": {
+        "members": 9599,
+        "classes": 136
+      }
+    },
+    "schedule": {
+      "T_max": 40,
+      "availability": [
+        0.7,
+        0.15,
+        0.15
+      ],
+      "batch_size": 64,
+      "blocks": 40,
+      "eta_min": 0,
+      "members": 9599,
+      "occurrences_per_member": 40,
+      "presentations": 383960,
+      "seed": 101,
+      "slots_per_block": 9599,
+      "tail": 63,
+      "type": "CosineAnnealingLR",
+      "updates": 6000,
+      "updates_per_block": 150
+    },
+    "adamw": {
+      "amsgrad": false,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "initial_state": "empty",
+      "lr": 0.001,
+      "weight_decay": 0.01
+    }
+  }
+}

@@ -1,0 +1,52 @@
+schema:
+  name: text_corruptions
+  version: 1
+protocol_id: text_corruptions_v1
+protocol_version: 1.0.0
+stage: raw_text_before_distilbert_tokenization
+input_contract:
+  type: python_str
+  tokenizer_execution: false
+  input_mutation: false
+token_contract:
+  unit: python_str_split_whitespace
+  output_separator: single_ascii_space
+  preserve_order: true
+  empty_output: empty_string
+  nonempty_minimum_tokens: 1
+data_quality_contract:
+  empty_or_whitespace_only: emit_EmptyTextDataQualityWarning
+  invented_content: prohibited
+severity_order: [mild, medium, severe]
+seed_contract:
+  owner: PACKET_031
+  description: >-
+    The caller supplies the deterministic per-sample seed derived by the
+    corruption manifest from the frozen sample identity, corruption family,
+    severity and global corruption seed.
+  components: [sample_id, corruption_family, severity, global_seed]
+corruptions:
+  clean:
+    severity: clean
+    operation: exact_string_return
+  token_deletion:
+    parameter: deletion_probability
+    rng: numpy.PCG64
+    operation: independent_uniform_draw_per_token
+    retain_rule: draw_greater_than_or_equal_to_deletion_probability
+    all_deleted_fallback: retain_first_maximum_draw_token
+    training_exposure: seen_in_robust_mixed_quality
+    values:
+      mild: 0.15
+      medium: 0.30
+      severe: 0.50
+  truncation:
+    parameter: retained_fraction
+    operation: prefix
+    rounding: floor
+    retained_count: max_one_for_nonempty
+    training_exposure: unseen_evaluation_family
+    values:
+      mild: 0.75
+      medium: 0.50
+      severe: 0.25

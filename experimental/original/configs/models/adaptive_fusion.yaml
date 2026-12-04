@@ -1,0 +1,62 @@
+schema:
+  name: packet057_adaptive_fusion
+  version: 1
+architecture:
+  feature_width: 5
+  gate_hidden: 32
+  gate_output: 2
+  projection_width: 256
+  fused_width: 512
+  classifier_hidden: 256
+  activation: relu
+  bias: true
+  dropout: 0.0
+  normalization: none
+training:
+  role: gate_fit
+  regimes:
+    - clean
+    - modality_dropout
+    - robust_mixed_quality
+  seeds:
+    - 17
+    - 23
+    - 42
+  batch_size: 64
+  validation_batch_size: 256
+  optimizer:
+    name: AdamW
+    learning_rate: 0.0001
+    weight_decay: 0.01
+    betas:
+      - 0.9
+      - 0.999
+    eps: 1.0e-8
+    amsgrad: false
+  scheduler:
+    name: CosineAnnealingLR
+    t_max: 20
+    eta_min: 0.0
+  max_epochs: 20
+  patience: 5
+  min_delta: 0.0
+  mixed_precision: false
+  gradient_clipping: null
+  drop_last: false
+mmimdb:
+  threshold_grid:
+    - 0.3
+    - 0.4
+    - 0.5
+    - 0.6
+    - 0.7
+  selection_split: validation
+  selection_metric: macro_f1
+  tie_rule: earliest_grid_value
+  checkpoint_metric: threshold_selected_validation_macro_f1
+identity:
+  packet056_authority_sha256: 2af9a634750467367825ba203fdbda24827dfed0faf9da63ab26827aab737fac
+  producer_manifest_sha256: 6525e06406e33cfd2cfa64d0856d5150b6fb1cb922b9ad0685e548f2f61111f0
+  feature_schema_sha256: a8a560d0b21ea4990ae8843fa5dd4b336cd96739618673e529483919976a569f
+  missing_semantics: zero-with-authoritative-availability-v1
+  batch_protocol: packet057-gate-fit-batches-v1

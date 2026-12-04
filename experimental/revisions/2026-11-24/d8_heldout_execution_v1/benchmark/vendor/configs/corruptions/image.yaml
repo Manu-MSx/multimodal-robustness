@@ -1,0 +1,56 @@
+schema:
+  name: image_corruptions
+  version: 1
+protocol_id: image_corruptions_v1
+protocol_version: 1.0.0
+stage: decoded_raw_rgb_before_resnet_preprocessing
+input_contract:
+  pil_mode: RGB
+  tensor_layout: CHW
+  tensor_dtype: floating
+  pixel_range: [0.0, 1.0]
+output_contract:
+  type: same_as_input
+  tensor_quantization: uint8_equivalent
+severity_order: [mild, medium, severe]
+seed_contract:
+  owner: PACKET_031
+  description: >-
+    The caller supplies the deterministic per-sample seed derived by the
+    corruption manifest from the frozen sample identity, corruption family,
+    severity and global corruption seed.
+  components: [sample_id, corruption_family, severity, global_seed]
+corruptions:
+  clean:
+    severity: clean
+    operation: independent_copy
+  gaussian_noise:
+    parameter: sigma
+    pixel_scale: [0.0, 1.0]
+    rng: numpy.PCG64
+    clipping: [0.0, 1.0]
+    training_exposure: seen_in_robust_mixed_quality
+    values:
+      mild: 0.05
+      medium: 0.10
+      severe: 0.20
+  gaussian_blur:
+    parameter: sigma
+    implementation: Pillow.ImageFilter.GaussianBlur
+    training_exposure: unseen_evaluation_family
+    values:
+      mild: 1.0
+      medium: 2.0
+      severe: 4.0
+  jpeg:
+    parameter: quality
+    implementation: Pillow.JPEG
+    encoder:
+      subsampling: 2
+      optimize: false
+      progressive: false
+    training_exposure: unseen_evaluation_family
+    values:
+      mild: 75
+      medium: 50
+      severe: 25

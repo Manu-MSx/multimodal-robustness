@@ -1,0 +1,123 @@
+{
+  "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+  "files": [
+    {
+      "path": "results/final_h1_h3/packet062b/packet062b_training.py",
+      "sha256": "af18b39da66c7d9472ae39a3f197e1ae26dbae25641876c98c727df811278f8e",
+      "git_blob": "13c0494e87ca5ab3a565c567b4f0cbce2e8ec0fb"
+    },
+    {
+      "path": "results/final_h1_h3/packet062b/packet062b_validation.py",
+      "sha256": "c0911c70d93a15b23f1bc5b19a58aa1bf6a65b9bc89809ec1b80ab87ee60c528",
+      "git_blob": "83f827fb1db4344af170efd65e2b182d04bf2aa2"
+    },
+    {
+      "path": "results/final_h1_h3/packet062b/packet062b_heldout.py",
+      "sha256": "b2a8c3b522c8046194098a5a08699e3764ccfb0614a8576b3e8441d5f73bc353",
+      "git_blob": "a432ad4d1d5b67d1e79ee90c781feb8fa911aefb"
+    },
+    {
+      "path": "results/final_h1_h3/packet062b/packet062b_cache_production.py",
+      "sha256": "94372f9dead6ff542d41e5c75f7bb1652a3d40f8e780b34c48de9de550593339",
+      "git_blob": "81752b453107bb88d49e16b4cf49e008af0b6614"
+    },
+    {
+      "path": "src/robust_mm/training/trainer.py",
+      "sha256": "8a0967104aa8f27fe1e75b9ae06f505f6f83b6aabfe64ec5add3479c06d6ed24",
+      "git_blob": "ca9b454ae47edc728c88da2b08d5a14f976d136f"
+    },
+    {
+      "path": "src/robust_mm/training/checkpoints.py",
+      "sha256": "3d88d0f7401d18d8f742e6d5e604b3ea08763948b58478c761540c849c3a681b",
+      "git_blob": "3c1ae2aab380ad1533d088a01acb771db6f4fe42"
+    },
+    {
+      "path": "src/robust_mm/training/roles.py",
+      "sha256": "6dbf0dc9a34f6920911b574f4374dde94aa6dbbd2a465f941b52c7b674eeeba4",
+      "git_blob": "454f61c0f5f4afd1c21aa4c3b5d0aab66a2b594c"
+    },
+    {
+      "path": "src/robust_mm/training/regimes.py",
+      "sha256": "492d9a280906554e9d09b40fbe718b7de782f56e8abe2981f898813d426e4545",
+      "git_blob": "9dcb24afa4a1786cd0d7b1322183f3de7b93bec6"
+    },
+    {
+      "path": "src/robust_mm/evaluation/task_metrics.py",
+      "sha256": "e94c4b0e837fef4121cdaa13d44420c2f3c1d6fdd0082fa34853cac9d3a5186b",
+      "git_blob": "4c8801f3caa6e55be79fd0597ca6349d4bafcded"
+    },
+    {
+      "path": "configs/experiments/final_matrix.yaml",
+      "sha256": "c69bc3bdd4e429fce21a8ee9230a2ed90fbd8b342257d42f271816b1a91ba03d",
+      "git_blob": "cd23fc353ad68ea41e09a460ad6f2e3f296cbb07"
+    }
+  ],
+  "training_editions": {
+    "pilot": {
+      "context_count": 1,
+      "source_bundle_identity": "5b7a59f3e63ee0d733889663207ad795c6550fd7e9daf444cda8666dc292255d",
+      "source_record_sha256": "cc9e53febf17e85b8ac71453666c54b072c57a2b13b6d03543482df5d9cdd8b9",
+      "trainer_module_sha256": "dbe47a9f96123cbc246476df0f8e74ac9ea856a1bfa898eff72254dd2e71be71",
+      "context": "p062b.train.v1::fashion::seed-101::early_fusion::clean",
+      "module_available": false
+    },
+    "production": {
+      "context_count": 59,
+      "source_bundle_identity": "b220947910119012bdeb5ccf874c3e1b9dcaf52f8c15c32a60f4aea4b523db4d",
+      "source_record_sha256": "325734fb47d1ffd3faba6f6b2037e82af9053b8abb5eedb0f2c66fcb2a5272ed",
+      "trainer_module_sha256": "af18b39da66c7d9472ae39a3f197e1ae26dbae25641876c98c727df811278f8e",
+      "context": "remaining new fits",
+      "module_available": true
+    }
+  },
+  "evidence": {
+    "training_completion": {
+      "path": "results/final_h1_h3/packet062b/reports/packet062b_training_only_completion_report_2026-11-12.md",
+      "sha256": "08678e97633819480617438212802200549ab5ba2ee7e747868732b50f349cf0"
+    },
+    "validation_freeze": {
+      "path": "results/final_h1_h3/packet062b/reports/packet062b_validation_freeze_report_2026-11-12.md",
+      "sha256": "46f3832c0491d5589c38337a331a5051f1b7ce83da727751af6865437906cf36"
+    },
+    "cache_source_record": {
+      "path": "results/final_h1_h3/packet062b/training/packet062b_training_source_record.json",
+      "sha256": "cc9e53febf17e85b8ac71453666c54b072c57a2b13b6d03543482df5d9cdd8b9"
+    },
+    "later_h3_dependency": {
+      "path": "results/supervisor_revisions/2026-11-18/priority3/priority3_output_manifest.json",
+      "sha256": "add6955c8615ee280046288245b1101ecfae4c8bf42563db62b93fb883797d97"
+    }
+  },
+  "projection": {
+    "parent_path": "results/final_h1_h3/packet062b/training/packet062b_context_inventory.json",
+    "parent_sha256": "273829387d545a2a9fca32d1acf6079f2cd66e6d92a54a5f238fcab07660b0f4",
+    "file": "final_fit_design.csv",
+    "sha256": "9a8a5a1b3b213ff271e58b2ab342b5648271b8837f2173cb495f89663dbd095d",
+    "columns": [
+      "binding_kind",
+      "dataset",
+      "seed",
+      "architecture",
+      "regime",
+      "hypotheses",
+      "fitting_role",
+      "label_space_identity"
+    ],
+    "groups": {
+      "new": "new_training_contexts",
+      "reuse": "exact_reuse_bindings"
+    },
+    "join": "dataset to LABEL_IDENTITIES and ROLE_CONTRACTS in packet062b_training.py; all 75 source rows already carry the verified fitting role and label-space identity",
+    "order": [
+      "dataset",
+      "seed (integer)",
+      "architecture",
+      "regime"
+    ]
+  },
+  "evaluation_roles": {
+    "selection": "validation",
+    "frozen_evaluation": "test"
+  },
+  "heldout_source_scope": "Pinned scientific edition; the later H3 analysis identifies this module as an input. Original production use for every evaluation is unverified."
+}

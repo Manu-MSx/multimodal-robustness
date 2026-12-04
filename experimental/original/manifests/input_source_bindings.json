@@ -1,0 +1,1612 @@
+{
+  "scientific_revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+  "scope": "Original input, stress and feature source. Byte identity establishes a source edition; historical execution requires separate evidence.",
+  "files": [
+    {
+      "path": "src/robust_mm/__init__.py",
+      "edition": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "original_path": "src/robust_mm/__init__.py",
+      "parent_sha256": "afc820e16220f018c26d7b040eab2ba6ccf1a8ef3defda69401adae38bd3b0ae",
+      "sha256": "afc820e16220f018c26d7b040eab2ba6ccf1a8ef3defda69401adae38bd3b0ae",
+      "kind": "exact Git bytes",
+      "transformation": "unchanged",
+      "git_blob": "292bdb4a782d41d3036c9485df30f31bac21ca4d",
+      "included_modules": [],
+      "unpackaged_modules": [],
+      "external_imports": [],
+      "standard_library_imports": []
+    },
+    {
+      "path": "src/robust_mm/config/__init__.py",
+      "edition": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "original_path": "src/robust_mm/config/__init__.py",
+      "parent_sha256": "05903dee7bd7a8b9eb6e8ef1f98ddf595674711a73f4c08e9ce8cf4686a38604",
+      "sha256": "05903dee7bd7a8b9eb6e8ef1f98ddf595674711a73f4c08e9ce8cf4686a38604",
+      "kind": "exact Git bytes",
+      "transformation": "unchanged",
+      "git_blob": "60b47b1c9c48a424223e987b44ae312a6c8a79ea",
+      "included_modules": [],
+      "unpackaged_modules": [],
+      "external_imports": [],
+      "standard_library_imports": []
+    },
+    {
+      "path": "src/robust_mm/config/paths.py",
+      "edition": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "original_path": "src/robust_mm/config/paths.py",
+      "parent_sha256": "4ec2e81b6e5a5924dd1a7101c3b4cddb94d0e569b30d636a4d1e82217b4979f7",
+      "sha256": "2ac6698454bfbce2222990668cb858bf3516fd34dd87366465305b67c9f78cb3",
+      "kind": "path derivative",
+      "transformation": "Remove automatic mounted personal-drive discovery and its constants/helper. Keep explicit root, environment root, repository fallback and layout.",
+      "git_blob": "469e2ff1c37cdd56f3d3b37534b9dd4e71108adc",
+      "included_modules": [],
+      "unpackaged_modules": [],
+      "external_imports": [],
+      "standard_library_imports": [
+        "dataclasses",
+        "os",
+        "pathlib"
+      ]
+    },
+    {
+      "path": "src/robust_mm/config/loader.py",
+      "edition": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "original_path": "src/robust_mm/config/loader.py",
+      "parent_sha256": "8b0fdef288b6825d5dad6f6a34b45681457c15628725a4ece48fc4863251bab9",
+      "sha256": "8b0fdef288b6825d5dad6f6a34b45681457c15628725a4ece48fc4863251bab9",
+      "kind": "exact Git bytes",
+      "transformation": "unchanged",
+      "git_blob": "66c2009be28e0cbdacedbc3b1087456ae8a10bde",
+      "included_modules": [
+        "robust_mm.config.schema"
+      ],
+      "unpackaged_modules": [],
+      "external_imports": [
+        "yaml"
+      ],
+      "standard_library_imports": [
+        "copy",
+        "dataclasses",
+        "hashlib",
+        "json",
+        "pathlib",
+        "typing"
+      ]
+    },
+    {
+      "path": "src/robust_mm/config/schema.py",
+      "edition": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "original_path": "src/robust_mm/config/schema.py",
+      "parent_sha256": "256579aa7128e151f3acadfc65be2097733b48c1b03ba74b47e5da30d3e58bff",
+      "sha256": "256579aa7128e151f3acadfc65be2097733b48c1b03ba74b47e5da30d3e58bff",
+      "kind": "exact Git bytes",
+      "transformation": "unchanged",
+      "git_blob": "e7c7c1338dafd7f8b66f6deb3320a291b0498a29",
+      "included_modules": [],
+      "unpackaged_modules": [],
+      "external_imports": [],
+      "standard_library_imports": [
+        "dataclasses",
+        "math",
+        "pathlib",
+        "re"
+      ]
+    },
+    {
+      "path": "src/robust_mm/data/__init__.py",
+      "edition": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "original_path": "src/robust_mm/data/__init__.py",
+      "parent_sha256": "aee248e2054e86e8ad4d536fbfb7f1fa699c04c00e200c8a2102e8ae9119278c",
+      "sha256": "aee248e2054e86e8ad4d536fbfb7f1fa699c04c00e200c8a2102e8ae9119278c",
+      "kind": "exact Git bytes",
+      "transformation": "unchanged",
+      "git_blob": "e8077288e7fee08069aae85752424153aeaf1d16",
+      "included_modules": [],
+      "unpackaged_modules": [],
+      "external_imports": [],
+      "standard_library_imports": []
+    },
+    {
+      "path": "src/robust_mm/data/schema.py",
+      "edition": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "original_path": "src/robust_mm/data/schema.py",
+      "parent_sha256": "833608134eb6a2897581b6f5b54c907ac01ab2d1fca9daad2c616b141949ace0",
+      "sha256": "833608134eb6a2897581b6f5b54c907ac01ab2d1fca9daad2c616b141949ace0",
+      "kind": "exact Git bytes",
+      "transformation": "unchanged",
+      "git_blob": "c7044ac9a9799890f7c51fa970d879d884b3a369",
+      "included_modules": [],
+      "unpackaged_modules": [],
+      "external_imports": [
+        "torch"
+      ],
+      "standard_library_imports": [
+        "__future__",
+        "collections.abc",
+        "dataclasses",
+        "enum",
+        "pathlib",
+        "typing"
+      ]
+    },
+    {
+      "path": "src/robust_mm/data/registry.py",
+      "edition": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "original_path": "src/robust_mm/data/registry.py",
+      "parent_sha256": "454abff0da8755e660463de5ca2a9372d4557a5425ae7b68027e95c569e0cff7",
+      "sha256": "454abff0da8755e660463de5ca2a9372d4557a5425ae7b68027e95c569e0cff7",
+      "kind": "exact Git bytes",
+      "transformation": "unchanged",
+      "git_blob": "b1255a989786b31452d80ce22a27813491df70fd",
+      "included_modules": [
+        "robust_mm.data.schema"
+      ],
+      "unpackaged_modules": [],
+      "external_imports": [],
+      "standard_library_imports": [
+        "__future__",
+        "dataclasses",
+        "types",
+        "typing"
+      ]
+    },
+    {
+      "path": "src/robust_mm/data/transforms.py",
+      "edition": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "original_path": "src/robust_mm/data/transforms.py",
+      "parent_sha256": "e0accb33ae468a47bbb7d1e47d4a26441fe79d4086e6d49029b43bcde98a603a",
+      "sha256": "e0accb33ae468a47bbb7d1e47d4a26441fe79d4086e6d49029b43bcde98a603a",
+      "kind": "exact Git bytes",
+      "transformation": "unchanged",
+      "git_blob": "606f9ba752532dff29f904f77affa17215906115",
+      "included_modules": [],
+      "unpackaged_modules": [],
+      "external_imports": [
+        "PIL",
+        "torchvision",
+        "torchvision.transforms"
+      ],
+      "standard_library_imports": [
+        "__future__",
+        "copy",
+        "pathlib",
+        "types"
+      ]
+    },
+    {
+      "path": "src/robust_mm/data/fashion.py",
+      "edition": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "original_path": "src/robust_mm/data/fashion.py",
+      "parent_sha256": "ae252a39bfc98cb85cd3ad45d7b047302df9b26bb85dd6c3c62e731033ad53d0",
+      "sha256": "ae252a39bfc98cb85cd3ad45d7b047302df9b26bb85dd6c3c62e731033ad53d0",
+      "kind": "exact Git bytes",
+      "transformation": "unchanged",
+      "git_blob": "425dabde407191100bed2a272755070b5a1c1b5b",
+      "included_modules": [
+        "robust_mm.config.paths",
+        "robust_mm.data.schema",
+        "robust_mm.data.transforms"
+      ],
+      "unpackaged_modules": [],
+      "external_imports": [
+        "PIL",
+        "pyarrow",
+        "pyarrow.parquet"
+      ],
+      "standard_library_imports": [
+        "__future__",
+        "collections.abc",
+        "concurrent.futures",
+        "csv",
+        "dataclasses",
+        "hashlib",
+        "json",
+        "os",
+        "pathlib",
+        "re",
+        "tempfile",
+        "typing"
+      ]
+    },
+    {
+      "path": "src/robust_mm/data/mmimdb.py",
+      "edition": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "original_path": "src/robust_mm/data/mmimdb.py",
+      "parent_sha256": "18d3750c5a3e0c0714d2dfb6f506cdd538e462e1c61eafdfc061f92c60e59a90",
+      "sha256": "18d3750c5a3e0c0714d2dfb6f506cdd538e462e1c61eafdfc061f92c60e59a90",
+      "kind": "exact Git bytes",
+      "transformation": "unchanged",
+      "git_blob": "bf2a49a8aa0aab7332f34a6419295b0e41bfe654",
+      "included_modules": [
+        "robust_mm.config.paths",
+        "robust_mm.data.schema",
+        "robust_mm.data.transforms"
+      ],
+      "unpackaged_modules": [],
+      "external_imports": [
+        "PIL",
+        "pyarrow",
+        "pyarrow.parquet"
+      ],
+      "standard_library_imports": [
+        "__future__",
+        "collections",
+        "collections.abc",
+        "concurrent.futures",
+        "csv",
+        "dataclasses",
+        "hashlib",
+        "json",
+        "os",
+        "pathlib",
+        "re",
+        "tempfile",
+        "typing"
+      ]
+    },
+    {
+      "path": "src/robust_mm/data/n24news.py",
+      "edition": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "original_path": "src/robust_mm/data/n24news.py",
+      "parent_sha256": "4c73f394c05ad9f2819b924c4409716ff8c3a415afa94f5444b52d7e74adbc98",
+      "sha256": "4c73f394c05ad9f2819b924c4409716ff8c3a415afa94f5444b52d7e74adbc98",
+      "kind": "exact Git bytes",
+      "transformation": "unchanged",
+      "git_blob": "9881766ed38755d4c3032084f2575888dc123396",
+      "included_modules": [
+        "robust_mm.config.paths",
+        "robust_mm.data.schema",
+        "robust_mm.data.transforms"
+      ],
+      "unpackaged_modules": [],
+      "external_imports": [
+        "PIL",
+        "pyarrow",
+        "pyarrow.parquet"
+      ],
+      "standard_library_imports": [
+        "__future__",
+        "collections",
+        "collections.abc",
+        "csv",
+        "dataclasses",
+        "hashlib",
+        "json",
+        "os",
+        "pathlib",
+        "re",
+        "tempfile",
+        "typing"
+      ]
+    },
+    {
+      "path": "src/robust_mm/data/conflict.py",
+      "edition": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "original_path": "src/robust_mm/data/conflict.py",
+      "parent_sha256": "c68106bd94e8d33b7fe3e1ff4b665338e2e48d0875d0fb8abc2d5f6f7c5b4ed2",
+      "sha256": "c68106bd94e8d33b7fe3e1ff4b665338e2e48d0875d0fb8abc2d5f6f7c5b4ed2",
+      "kind": "exact Git bytes",
+      "transformation": "unchanged",
+      "git_blob": "cb3b700dcf9c0458a3b742fbddae09119b8bdcf5",
+      "included_modules": [
+        "robust_mm.data.schema"
+      ],
+      "unpackaged_modules": [],
+      "external_imports": [],
+      "standard_library_imports": [
+        "__future__",
+        "collections.abc",
+        "dataclasses",
+        "fractions",
+        "hashlib",
+        "json",
+        "re",
+        "typing"
+      ]
+    },
+    {
+      "path": "src/robust_mm/data/missingness.py",
+      "edition": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "original_path": "src/robust_mm/data/missingness.py",
+      "parent_sha256": "6c4eac926d97acdbf27b5bdaee1ddefe62f34133ba01390db14f78f58ca0f1fa",
+      "sha256": "6c4eac926d97acdbf27b5bdaee1ddefe62f34133ba01390db14f78f58ca0f1fa",
+      "kind": "exact Git bytes",
+      "transformation": "unchanged",
+      "git_blob": "b4a0d3601dfb14b0290e482785b8edca0465fdc9",
+      "included_modules": [],
+      "unpackaged_modules": [],
+      "external_imports": [
+        "torch"
+      ],
+      "standard_library_imports": [
+        "__future__"
+      ]
+    },
+    {
+      "path": "src/robust_mm/data/image_corruptions.py",
+      "edition": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "original_path": "src/robust_mm/data/image_corruptions.py",
+      "parent_sha256": "1265c89b89c7d2f10790dc959d9b80ef3c9090004c2c80ae67dcb8c2706ca4ae",
+      "sha256": "1265c89b89c7d2f10790dc959d9b80ef3c9090004c2c80ae67dcb8c2706ca4ae",
+      "kind": "exact Git bytes",
+      "transformation": "unchanged",
+      "git_blob": "208c60443b907330ebd415f32782cf25244dd525",
+      "included_modules": [
+        "robust_mm.config.paths"
+      ],
+      "unpackaged_modules": [],
+      "external_imports": [
+        "PIL",
+        "numpy",
+        "torch",
+        "yaml"
+      ],
+      "standard_library_imports": [
+        "__future__",
+        "copy",
+        "functools",
+        "io",
+        "pathlib",
+        "typing"
+      ]
+    },
+    {
+      "path": "src/robust_mm/data/text_corruptions.py",
+      "edition": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "original_path": "src/robust_mm/data/text_corruptions.py",
+      "parent_sha256": "2cd43980709afafebf02472715c095e3a9606935101fe6a199423707c00be5ab",
+      "sha256": "2cd43980709afafebf02472715c095e3a9606935101fe6a199423707c00be5ab",
+      "kind": "exact Git bytes",
+      "transformation": "unchanged",
+      "git_blob": "3f72fad69e71c2a8e4420e9bfd8eab40a793b277",
+      "included_modules": [
+        "robust_mm.config.paths"
+      ],
+      "unpackaged_modules": [],
+      "external_imports": [
+        "numpy",
+        "yaml"
+      ],
+      "standard_library_imports": [
+        "__future__",
+        "copy",
+        "functools",
+        "pathlib",
+        "typing",
+        "warnings"
+      ]
+    },
+    {
+      "path": "src/robust_mm/data/corruption_manifest.py",
+      "edition": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "original_path": "src/robust_mm/data/corruption_manifest.py",
+      "parent_sha256": "dd643658c388afef561cc47e6df992dc4b3f66f6e7985ec581d4b2549554698e",
+      "sha256": "dd643658c388afef561cc47e6df992dc4b3f66f6e7985ec581d4b2549554698e",
+      "kind": "exact Git bytes",
+      "transformation": "unchanged",
+      "git_blob": "25e59c2d8e2cc69bf80de4b0eb99448cb73d0b7e",
+      "included_modules": [
+        "robust_mm.data.conflict",
+        "robust_mm.data.image_corruptions",
+        "robust_mm.data.text_corruptions"
+      ],
+      "unpackaged_modules": [],
+      "external_imports": [],
+      "standard_library_imports": [
+        "__future__",
+        "collections.abc",
+        "dataclasses",
+        "fractions",
+        "hashlib",
+        "json",
+        "math",
+        "os",
+        "pathlib",
+        "re",
+        "socket",
+        "tempfile",
+        "time",
+        "typing"
+      ]
+    },
+    {
+      "path": "src/robust_mm/encoders/__init__.py",
+      "edition": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "original_path": "src/robust_mm/encoders/__init__.py",
+      "parent_sha256": "8970aff5d7c658557c1a5baffe5539271ad7db13c0f6c185bb2222a27229631e",
+      "sha256": "8970aff5d7c658557c1a5baffe5539271ad7db13c0f6c185bb2222a27229631e",
+      "kind": "exact Git bytes",
+      "transformation": "unchanged",
+      "git_blob": "f88249927bddf028387ccd6763477dda300433c3",
+      "included_modules": [],
+      "unpackaged_modules": [],
+      "external_imports": [],
+      "standard_library_imports": []
+    },
+    {
+      "path": "src/robust_mm/encoders/cache.py",
+      "edition": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "original_path": "src/robust_mm/encoders/cache.py",
+      "parent_sha256": "b093cdbb89b8139f08bf6535ca3ae60817168186f5ca51816968bdd169381fb8",
+      "sha256": "b093cdbb89b8139f08bf6535ca3ae60817168186f5ca51816968bdd169381fb8",
+      "kind": "exact Git bytes",
+      "transformation": "unchanged",
+      "git_blob": "81ab3fb26ff7a828f329a4aa5cc627448f80f264",
+      "included_modules": [
+        "robust_mm.config.paths"
+      ],
+      "unpackaged_modules": [],
+      "external_imports": [
+        "torch"
+      ],
+      "standard_library_imports": [
+        "__future__",
+        "collections.abc",
+        "contextlib",
+        "dataclasses",
+        "fcntl",
+        "hashlib",
+        "json",
+        "msvcrt",
+        "os",
+        "pathlib",
+        "re",
+        "shutil",
+        "time",
+        "unicodedata",
+        "uuid"
+      ]
+    },
+    {
+      "path": "src/robust_mm/encoders/extract.py",
+      "edition": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "original_path": "src/robust_mm/encoders/extract.py",
+      "parent_sha256": "6cad9d376b56e3fba9c9e8e1fbe0151e7596e047fc073cdfecac455a06da2394",
+      "sha256": "6cad9d376b56e3fba9c9e8e1fbe0151e7596e047fc073cdfecac455a06da2394",
+      "kind": "exact Git bytes",
+      "transformation": "unchanged",
+      "git_blob": "fa4c586e5f9c989cc1945759edd2a366811dd7e9",
+      "included_modules": [
+        "robust_mm.config.paths",
+        "robust_mm.data.corruption_manifest",
+        "robust_mm.data.image_corruptions",
+        "robust_mm.data.schema",
+        "robust_mm.data.text_corruptions",
+        "robust_mm.data.transforms",
+        "robust_mm.encoders.cache"
+      ],
+      "unpackaged_modules": [],
+      "external_imports": [
+        "PIL",
+        "torch"
+      ],
+      "standard_library_imports": [
+        "__future__",
+        "collections.abc",
+        "dataclasses",
+        "hashlib",
+        "json",
+        "os",
+        "pathlib",
+        "typing",
+        "uuid"
+      ]
+    },
+    {
+      "path": "src/robust_mm/encoders/image_encoder.py",
+      "edition": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "original_path": "src/robust_mm/encoders/image_encoder.py",
+      "parent_sha256": "fdb57c07c1bae2bd70ddd6634a50f9d035d22517c9e7cdf8ef885837f1cdad69",
+      "sha256": "fdb57c07c1bae2bd70ddd6634a50f9d035d22517c9e7cdf8ef885837f1cdad69",
+      "kind": "exact Git bytes",
+      "transformation": "unchanged",
+      "git_blob": "2ed636a766f123131e143c38e735ab85adaa8fa5",
+      "included_modules": [
+        "robust_mm.data.transforms"
+      ],
+      "unpackaged_modules": [],
+      "external_imports": [
+        "torch",
+        "torchvision",
+        "torchvision.models"
+      ],
+      "standard_library_imports": [
+        "__future__",
+        "collections.abc",
+        "hashlib",
+        "json"
+      ]
+    },
+    {
+      "path": "src/robust_mm/encoders/text_encoder.py",
+      "edition": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "original_path": "src/robust_mm/encoders/text_encoder.py",
+      "parent_sha256": "df6ea05ee3e24818e4852077d4c06da0702d077128715e1d4df8c04823cf7f1c",
+      "sha256": "df6ea05ee3e24818e4852077d4c06da0702d077128715e1d4df8c04823cf7f1c",
+      "kind": "exact Git bytes",
+      "transformation": "unchanged",
+      "git_blob": "0a54cccc6de951a3eb81fe9b409b6361bf2b5cf7",
+      "included_modules": [],
+      "unpackaged_modules": [],
+      "external_imports": [
+        "tokenizers",
+        "torch",
+        "transformers"
+      ],
+      "standard_library_imports": [
+        "__future__",
+        "collections.abc",
+        "hashlib",
+        "json"
+      ]
+    },
+    {
+      "path": "scripts/prepare_fashion.py",
+      "edition": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "original_path": "scripts/prepare_fashion.py",
+      "parent_sha256": "962eec27b03e021d716a4ed6513ebc6d6548830d014c59738c20398f214dc8eb",
+      "sha256": "962eec27b03e021d716a4ed6513ebc6d6548830d014c59738c20398f214dc8eb",
+      "kind": "exact Git bytes",
+      "transformation": "unchanged",
+      "git_blob": "5f0b4b4005b7bde6f2ede2c86b6fdb818fcf73bb",
+      "included_modules": [
+        "robust_mm.data.fashion"
+      ],
+      "unpackaged_modules": [],
+      "external_imports": [],
+      "standard_library_imports": [
+        "__future__",
+        "argparse",
+        "pathlib"
+      ]
+    },
+    {
+      "path": "scripts/prepare_mmimdb.py",
+      "edition": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "original_path": "scripts/prepare_mmimdb.py",
+      "parent_sha256": "9a27b8fc297bcccf4d490e0ad8afe5fe7d0cb088db7f869acaf74f8fba82af63",
+      "sha256": "9a27b8fc297bcccf4d490e0ad8afe5fe7d0cb088db7f869acaf74f8fba82af63",
+      "kind": "exact Git bytes",
+      "transformation": "unchanged",
+      "git_blob": "5f57442e941806a0c602afa8bc8e33955008244d",
+      "included_modules": [
+        "robust_mm.data.mmimdb"
+      ],
+      "unpackaged_modules": [],
+      "external_imports": [],
+      "standard_library_imports": [
+        "__future__",
+        "argparse",
+        "pathlib"
+      ]
+    },
+    {
+      "path": "scripts/prepare_n24news.py",
+      "edition": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "original_path": "scripts/prepare_n24news.py",
+      "parent_sha256": "c6dab08743528b953ea80560551368ca6851e59601ded44988aace4be8fe9a8d",
+      "sha256": "c6dab08743528b953ea80560551368ca6851e59601ded44988aace4be8fe9a8d",
+      "kind": "exact Git bytes",
+      "transformation": "unchanged",
+      "git_blob": "32ae3bc22cae7c766e314831f482e4716818e16e",
+      "included_modules": [
+        "robust_mm.data.n24news"
+      ],
+      "unpackaged_modules": [],
+      "external_imports": [],
+      "standard_library_imports": [
+        "__future__",
+        "argparse",
+        "json",
+        "pathlib"
+      ]
+    },
+    {
+      "path": "scripts/build_corruption_manifests.py",
+      "edition": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "original_path": "scripts/build_corruption_manifests.py",
+      "parent_sha256": "c0506496fdb718da44f8c2b22847ea952dd95eeb3033bee9eea080c9e2058a75",
+      "sha256": "c0506496fdb718da44f8c2b22847ea952dd95eeb3033bee9eea080c9e2058a75",
+      "kind": "exact Git bytes",
+      "transformation": "unchanged",
+      "git_blob": "95192ee756e404b329f2a86210fd1221809755c7",
+      "included_modules": [
+        "robust_mm.data.conflict",
+        "robust_mm.data.corruption_manifest",
+        "robust_mm.data.fashion",
+        "robust_mm.data.mmimdb",
+        "robust_mm.data.n24news"
+      ],
+      "unpackaged_modules": [],
+      "external_imports": [],
+      "standard_library_imports": [
+        "__future__",
+        "argparse",
+        "concurrent.futures",
+        "csv",
+        "hashlib",
+        "json",
+        "os",
+        "pathlib",
+        "socket",
+        "sys",
+        "tempfile",
+        "time",
+        "typing"
+      ]
+    },
+    {
+      "path": "scripts/extract_embeddings.py",
+      "edition": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "original_path": "scripts/extract_embeddings.py",
+      "parent_sha256": "187e8e2b08ab2361e9290e6d031568fd09083236c6fb0523281c640bd842b53c",
+      "sha256": "187e8e2b08ab2361e9290e6d031568fd09083236c6fb0523281c640bd842b53c",
+      "kind": "exact Git bytes",
+      "transformation": "unchanged",
+      "git_blob": "3ae11f613a7b0be4c45124e5cc16c0405bb3a5f6",
+      "included_modules": [
+        "robust_mm.config.paths",
+        "robust_mm.data.corruption_manifest",
+        "robust_mm.data.fashion",
+        "robust_mm.data.mmimdb",
+        "robust_mm.data.n24news",
+        "robust_mm.encoders.extract",
+        "robust_mm.encoders.image_encoder",
+        "robust_mm.encoders.text_encoder"
+      ],
+      "unpackaged_modules": [],
+      "external_imports": [
+        "torch"
+      ],
+      "standard_library_imports": [
+        "__future__",
+        "argparse",
+        "json",
+        "pathlib",
+        "typing"
+      ]
+    },
+    {
+      "path": "configs/models/distilbert.yaml",
+      "edition": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "original_path": "configs/models/distilbert.yaml",
+      "parent_sha256": "090420e0abe20f67839879c274709c8556a38a68b7e0bfbc1873a85199ac49e8",
+      "sha256": "090420e0abe20f67839879c274709c8556a38a68b7e0bfbc1873a85199ac49e8",
+      "kind": "exact Git bytes",
+      "transformation": "unchanged",
+      "git_blob": "837438280107f4a22942f8f047274ac5350956db"
+    },
+    {
+      "path": "configs/models/resnet50.yaml",
+      "edition": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "original_path": "configs/models/resnet50.yaml",
+      "parent_sha256": "f98251b4278fe16aaa45006b32a273d7a687abf9c7c4f158c770e3051274dc50",
+      "sha256": "f98251b4278fe16aaa45006b32a273d7a687abf9c7c4f158c770e3051274dc50",
+      "kind": "exact Git bytes",
+      "transformation": "unchanged",
+      "git_blob": "7bec5f4c249beeab6509e9930355963b764cbe14"
+    },
+    {
+      "path": "configs/corruptions/image.yaml",
+      "edition": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "original_path": "configs/corruptions/image.yaml",
+      "parent_sha256": "3980eb35cc425a1f9dc8fea732c0b7a4f99ff805f53e6602fe0fae2f2053041d",
+      "sha256": "3980eb35cc425a1f9dc8fea732c0b7a4f99ff805f53e6602fe0fae2f2053041d",
+      "kind": "exact Git bytes",
+      "transformation": "unchanged",
+      "git_blob": "22b4665d12b43c6415ebbe7f95584b5027a0e4da"
+    },
+    {
+      "path": "configs/corruptions/text.yaml",
+      "edition": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "original_path": "configs/corruptions/text.yaml",
+      "parent_sha256": "9f0625d744abf88665c84179994e643298ace943b02029ceda91fed98e4e293c",
+      "sha256": "9f0625d744abf88665c84179994e643298ace943b02029ceda91fed98e4e293c",
+      "kind": "exact Git bytes",
+      "transformation": "unchanged",
+      "git_blob": "83ded7b2a80a45cb39b5fafa45163828c7c038b9"
+    },
+    {
+      "path": "configs/experiments/training_regimes.yaml",
+      "edition": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "original_path": "configs/experiments/training_regimes.yaml",
+      "parent_sha256": "35f03aa69f4e7c9be5e6557b62f5f06dff8fbc098331a95c898d0c21181f4b1c",
+      "sha256": "35f03aa69f4e7c9be5e6557b62f5f06dff8fbc098331a95c898d0c21181f4b1c",
+      "kind": "exact Git bytes",
+      "transformation": "unchanged",
+      "git_blob": "883c6aa400f92fc0ee809c7bb8f754f912879766"
+    },
+    {
+      "path": "tests/data/test_fashion_split.py",
+      "edition": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "original_path": "tests/data/test_fashion_split.py",
+      "parent_sha256": "7c7a490b0a81165e5f32905d0a946580180239634b769f7b4aa33448611e1767",
+      "sha256": "7c7a490b0a81165e5f32905d0a946580180239634b769f7b4aa33448611e1767",
+      "kind": "exact Git bytes",
+      "transformation": "unchanged",
+      "git_blob": "298ee48a565a5833fac2605a3680760b37d980af",
+      "included_modules": [],
+      "unpackaged_modules": [],
+      "external_imports": [],
+      "standard_library_imports": [
+        "__future__",
+        "collections",
+        "csv",
+        "hashlib",
+        "json",
+        "pathlib"
+      ]
+    },
+    {
+      "path": "tests/data/test_mmimdb_split.py",
+      "edition": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "original_path": "tests/data/test_mmimdb_split.py",
+      "parent_sha256": "a1d4f04b2a2bd6250351843f97db8f3ffb07e08294d3a8a1c786bcee462af349",
+      "sha256": "a1d4f04b2a2bd6250351843f97db8f3ffb07e08294d3a8a1c786bcee462af349",
+      "kind": "exact Git bytes",
+      "transformation": "unchanged",
+      "git_blob": "93123fd9fc4e9f22bbe761aad62509320754d0a9",
+      "included_modules": [],
+      "unpackaged_modules": [],
+      "external_imports": [],
+      "standard_library_imports": [
+        "__future__",
+        "collections",
+        "csv",
+        "functools",
+        "hashlib",
+        "io",
+        "json",
+        "pathlib"
+      ]
+    },
+    {
+      "path": "results/final_training_resources/packet060a_production.py",
+      "edition": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "original_path": "results/final_training_resources/packet060a_production.py",
+      "parent_sha256": "5350c68c7aa573d51ba7ba4d728c1f5753c052d44a324b6210bfd6840d22e4c1",
+      "sha256": "5350c68c7aa573d51ba7ba4d728c1f5753c052d44a324b6210bfd6840d22e4c1",
+      "kind": "exact Git bytes",
+      "transformation": "unchanged",
+      "git_blob": "257834afd044f63b6fcd324fd6859c1ca88efa14",
+      "included_modules": [
+        "robust_mm.config.paths",
+        "robust_mm.data.conflict",
+        "robust_mm.data.corruption_manifest",
+        "robust_mm.data.n24news",
+        "robust_mm.data.schema",
+        "robust_mm.encoders.cache",
+        "robust_mm.encoders.extract",
+        "robust_mm.encoders.image_encoder",
+        "robust_mm.encoders.text_encoder",
+        "robust_mm.training.regimes",
+        "robust_mm.training.roles"
+      ],
+      "unpackaged_modules": [],
+      "external_imports": [
+        "pyarrow.parquet",
+        "torch",
+        "torchvision",
+        "transformers"
+      ],
+      "standard_library_imports": [
+        "__future__",
+        "argparse",
+        "csv",
+        "gc",
+        "hashlib",
+        "json",
+        "os",
+        "pathlib",
+        "platform",
+        "shutil",
+        "sys",
+        "time",
+        "typing",
+        "uuid",
+        "zipfile"
+      ]
+    },
+    {
+      "path": "notebooks/n24news_grouping.py",
+      "edition": "verified local authoring notebook",
+      "original_path": "notebooks/09_n24news_manifest_freeze.ipynb",
+      "parent_sha256": "11944d22e60323cc41030edd984f621814096abe8875b4c97832feec6670ec8b",
+      "sha256": "8e2242f9eb1ed43d362cbe9a0d76f735e20fb7250bd378f7735e107dee5a521a",
+      "kind": "code-cell derivative",
+      "transformation": "Code cell index 3, exact named lines/definitions in cell order; discard notebook metadata, outputs, file I/O and other cells.",
+      "retained_definitions": [
+        {
+          "symbol": "from __future__ import annotations",
+          "first_line": 1,
+          "last_line": 1,
+          "sha256": "a6284e6d3d43bdfbf0da732945adb2b4f31147c92bea47aee100d7f556c22d00"
+        },
+        {
+          "symbol": "from collections import Counter, defaultdict",
+          "first_line": 3,
+          "last_line": 3,
+          "sha256": "3a5fc4081a4e93b1d3e349cd5b706edc3a2e5c344ebea58306446b61cc464040"
+        },
+        {
+          "symbol": "from hashlib import sha256",
+          "first_line": 4,
+          "last_line": 4,
+          "sha256": "c13181fa063aaae12b3bc3151251ad478fee8acabffe20296e33498602027556"
+        },
+        {
+          "symbol": "import json",
+          "first_line": 7,
+          "last_line": 7,
+          "sha256": "ff3e4d4dcf7250cae8d622d77c9a6d69aefcf4ab04ef9920218fafe93c0f1991"
+        },
+        {
+          "symbol": "import unicodedata",
+          "first_line": 12,
+          "last_line": 12,
+          "sha256": "4053cb52cd3f99d83e74644fbdfa1a0aa0394308bb725e0e81e968b8d02ee29a"
+        },
+        {
+          "symbol": "HARD_RELATION_TYPES",
+          "first_line": 20,
+          "last_line": 25,
+          "sha256": "f192604be095530306baa394400952f4080916251020835d9a708d35d3bece1a"
+        },
+        {
+          "symbol": "TARGET_PROPORTIONS",
+          "first_line": 34,
+          "last_line": 34,
+          "sha256": "54fd7d989dce6f154bfd36dae56e9c0e838040a16d73070a8ca83f6436ffa347"
+        },
+        {
+          "symbol": "canonical_json_bytes",
+          "first_line": 37,
+          "last_line": 44,
+          "sha256": "c761e0cbd8d43fadd71aca6443e8131803fd7dfeb7824525d83d19b12b31594a"
+        },
+        {
+          "symbol": "canonical_sha256",
+          "first_line": 47,
+          "last_line": 48,
+          "sha256": "e365e99d8bdb093b9e4f14a2e0d8db4de4d7e12b716e29fa80c1020f358740fb"
+        },
+        {
+          "symbol": "frozen_normalize_text",
+          "first_line": 71,
+          "last_line": 77,
+          "sha256": "c98d70003f6e1c40ae5b4a5e20b469faca7cff23b8032f404555df0f8fceb895"
+        },
+        {
+          "symbol": "build_label_map",
+          "first_line": 80,
+          "last_line": 90,
+          "sha256": "3dfdf31f851aa7d48698697365247c1d2933c22f20cc6105798cd94967f6d1cb"
+        },
+        {
+          "symbol": "_UnionFind",
+          "first_line": 100,
+          "last_line": 120,
+          "sha256": "b7bded22d92b2b45fa886d25d39507c34a6a23e34dc821e7c5d62d07f00f883b"
+        },
+        {
+          "symbol": "_nonempty_string",
+          "first_line": 123,
+          "last_line": 124,
+          "sha256": "11bd6a09c6adf212dc8901f35d5bfe2041d2db1bbbfb3f041c18d62679a78a26"
+        },
+        {
+          "symbol": "_eligible_equality_key",
+          "first_line": 127,
+          "last_line": 157,
+          "sha256": "bec1e1c86ea489f1373177d8f038978ed39d80ef0cb1e8f8e19ee5fce3509f66"
+        },
+        {
+          "symbol": "build_hard_components",
+          "first_line": 160,
+          "last_line": 257,
+          "sha256": "baddf190a9aeb83cc19199803cb6acba7a8ca550f96288c3db6ff6caf86b7a16"
+        },
+        {
+          "symbol": "validate_project_split",
+          "first_line": 320,
+          "last_line": 399,
+          "sha256": "575f70943e371d9c304c9a23f82880d47901981c109416dd2a84662ebfdcf65a"
+        }
+      ],
+      "included_modules": [],
+      "unpackaged_modules": [],
+      "external_imports": [],
+      "standard_library_imports": [
+        "__future__",
+        "collections",
+        "hashlib",
+        "json",
+        "unicodedata"
+      ]
+    },
+    {
+      "path": "notebooks/n24news_assignment.py",
+      "edition": "verified local authoring notebook",
+      "original_path": "notebooks/09_n24news_manifest_freeze.ipynb",
+      "parent_sha256": "11944d22e60323cc41030edd984f621814096abe8875b4c97832feec6670ec8b",
+      "sha256": "afcf263165fd65efeb66f1221dfb376d41782856ad79656cecb2b47421f4ed38",
+      "kind": "code-cell derivative",
+      "transformation": "Code cell index 3, exact named lines/definitions in cell order; discard notebook metadata, outputs, file I/O and other cells.",
+      "retained_definitions": [
+        {
+          "symbol": "from __future__ import annotations",
+          "first_line": 1,
+          "last_line": 1,
+          "sha256": "a6284e6d3d43bdfbf0da732945adb2b4f31147c92bea47aee100d7f556c22d00"
+        },
+        {
+          "symbol": "import numpy as np",
+          "first_line": 15,
+          "last_line": 15,
+          "sha256": "6f11581db2b4487aaaf6eb8704a9acbe89cddd1ccde4652211c1a838bc70efde"
+        },
+        {
+          "symbol": "import sklearn",
+          "first_line": 16,
+          "last_line": 16,
+          "sha256": "2900ac9684a59f53d7b41cae45beb843bbf825177984afc35861b92f2dc21e54"
+        },
+        {
+          "symbol": "from sklearn.model_selection import StratifiedGroupKFold",
+          "first_line": 17,
+          "last_line": 17,
+          "sha256": "2c4800f142e9648b468e0d08ca9baaec29bedc66720ef35f91c78e13b00d1b98"
+        },
+        {
+          "symbol": "assign_project_split",
+          "first_line": 292,
+          "last_line": 317,
+          "sha256": "2fd7e204ea4f90f9f759be70846559bc9b23fd1cd910a81d7be5df44b3406448"
+        }
+      ],
+      "included_modules": [],
+      "unpackaged_modules": [],
+      "external_imports": [
+        "numpy",
+        "sklearn",
+        "sklearn.model_selection"
+      ],
+      "standard_library_imports": [
+        "__future__"
+      ]
+    }
+  ],
+  "prior_source_index": "source_bindings.json",
+  "prior_entrypoint_imports": {
+    "results/final_h1_h3/packet062b/packet062b_training.py": {
+      "included_modules": [
+        "robust_mm.config.loader",
+        "robust_mm.config.schema",
+        "robust_mm.encoders.cache",
+        "robust_mm.training.regimes",
+        "robust_mm.training.roles",
+        "robust_mm.training.trainer"
+      ],
+      "unpackaged_modules": [
+        "robust_mm.models.early_fusion",
+        "robust_mm.models.gmu",
+        "robust_mm.models.late_fusion",
+        "robust_mm.training.run_registry"
+      ],
+      "external_imports": [
+        "numpy",
+        "pandas",
+        "pyarrow.parquet",
+        "torch"
+      ],
+      "standard_library_imports": [
+        "__future__",
+        "argparse",
+        "contextlib",
+        "dataclasses",
+        "datetime",
+        "hashlib",
+        "importlib.util",
+        "json",
+        "math",
+        "os",
+        "pathlib",
+        "platform",
+        "random",
+        "socket",
+        "subprocess",
+        "sys",
+        "time",
+        "typing",
+        "uuid"
+      ]
+    },
+    "results/final_h1_h3/packet062b/packet062b_validation.py": {
+      "included_modules": [
+        "robust_mm.data.schema"
+      ],
+      "unpackaged_modules": [
+        "robust_mm.evaluation.contribution"
+      ],
+      "external_imports": [
+        "pandas",
+        "torch"
+      ],
+      "standard_library_imports": [
+        "__future__",
+        "argparse",
+        "datetime",
+        "gc",
+        "hashlib",
+        "importlib.util",
+        "json",
+        "math",
+        "os",
+        "pathlib",
+        "sys",
+        "tempfile",
+        "time",
+        "types",
+        "typing"
+      ]
+    },
+    "results/final_h1_h3/packet062b/packet062b_heldout.py": {
+      "included_modules": [
+        "robust_mm.data.schema"
+      ],
+      "unpackaged_modules": [
+        "robust_mm.evaluation.contribution"
+      ],
+      "external_imports": [
+        "pandas",
+        "torch"
+      ],
+      "standard_library_imports": [
+        "__future__",
+        "argparse",
+        "datetime",
+        "gc",
+        "hashlib",
+        "importlib.util",
+        "json",
+        "math",
+        "os",
+        "pathlib",
+        "sys",
+        "tempfile",
+        "types",
+        "typing"
+      ]
+    },
+    "results/final_h1_h3/packet062b/packet062b_cache_production.py": {
+      "included_modules": [
+        "robust_mm.config.paths",
+        "robust_mm.data.conflict",
+        "robust_mm.data.corruption_manifest",
+        "robust_mm.data.fashion",
+        "robust_mm.data.mmimdb",
+        "robust_mm.data.schema",
+        "robust_mm.encoders.cache",
+        "robust_mm.encoders.extract",
+        "robust_mm.encoders.image_encoder",
+        "robust_mm.encoders.text_encoder",
+        "robust_mm.training.roles"
+      ],
+      "unpackaged_modules": [],
+      "external_imports": [
+        "PIL",
+        "numpy",
+        "pyarrow.parquet",
+        "torch",
+        "torchvision",
+        "transformers"
+      ],
+      "standard_library_imports": [
+        "__future__",
+        "argparse",
+        "gc",
+        "hashlib",
+        "importlib.util",
+        "json",
+        "os",
+        "pathlib",
+        "platform",
+        "shutil",
+        "sys",
+        "time",
+        "typing",
+        "uuid"
+      ]
+    },
+    "src/robust_mm/training/trainer.py": {
+      "included_modules": [
+        "robust_mm.config.schema",
+        "robust_mm.evaluation.task_metrics",
+        "robust_mm.training.checkpoints",
+        "robust_mm.training.roles"
+      ],
+      "unpackaged_modules": [
+        "robust_mm.training.run_registry"
+      ],
+      "external_imports": [
+        "numpy",
+        "pandas",
+        "torch"
+      ],
+      "standard_library_imports": [
+        "__future__",
+        "collections.abc",
+        "dataclasses",
+        "hashlib",
+        "json",
+        "os",
+        "pathlib",
+        "random",
+        "types",
+        "typing",
+        "uuid"
+      ]
+    },
+    "src/robust_mm/training/checkpoints.py": {
+      "included_modules": [
+        "robust_mm.config.loader",
+        "robust_mm.config.schema"
+      ],
+      "unpackaged_modules": [
+        "robust_mm.training.run_registry"
+      ],
+      "external_imports": [
+        "numpy",
+        "torch"
+      ],
+      "standard_library_imports": [
+        "__future__",
+        "collections.abc",
+        "dataclasses",
+        "json",
+        "math",
+        "os",
+        "pathlib",
+        "random",
+        "re",
+        "typing",
+        "uuid"
+      ]
+    },
+    "src/robust_mm/training/roles.py": {
+      "included_modules": [],
+      "unpackaged_modules": [],
+      "external_imports": [],
+      "standard_library_imports": [
+        "__future__",
+        "collections",
+        "collections.abc",
+        "dataclasses",
+        "fractions",
+        "hashlib",
+        "json",
+        "os",
+        "pathlib",
+        "re",
+        "types",
+        "typing",
+        "uuid"
+      ]
+    },
+    "src/robust_mm/training/regimes.py": {
+      "included_modules": [
+        "robust_mm.config.paths",
+        "robust_mm.data.image_corruptions",
+        "robust_mm.data.text_corruptions"
+      ],
+      "unpackaged_modules": [],
+      "external_imports": [
+        "yaml"
+      ],
+      "standard_library_imports": [
+        "__future__",
+        "copy",
+        "dataclasses",
+        "functools",
+        "hashlib",
+        "json",
+        "pathlib",
+        "typing"
+      ]
+    },
+    "src/robust_mm/evaluation/task_metrics.py": {
+      "included_modules": [],
+      "unpackaged_modules": [],
+      "external_imports": [
+        "numpy",
+        "sklearn.metrics"
+      ],
+      "standard_library_imports": [
+        "__future__",
+        "collections.abc",
+        "dataclasses",
+        "types",
+        "typing"
+      ]
+    }
+  },
+  "dynamic_imports": {
+    "cache_driver": {
+      "entry": "results/final_h1_h3/packet062b/packet062b_cache_production.py",
+      "included_file_import": [
+        "results/final_training_resources/packet060a_production.py"
+      ]
+    },
+    "training_driver": {
+      "entry": "results/final_h1_h3/packet062b/packet062b_training.py",
+      "included_file_import": [
+        "results/final_h1_h3/packet062b/packet062b_cache_production.py"
+      ]
+    },
+    "validation_driver": {
+      "entry": "results/final_h1_h3/packet062b/packet062b_validation.py",
+      "included_file_import": [
+        "results/final_h1_h3/packet062b/packet062b_training.py"
+      ],
+      "outside_file_import": [
+        "results/stress_tests/packet049_validation_driver.py"
+      ]
+    },
+    "test_driver": {
+      "entry": "results/final_h1_h3/packet062b/packet062b_heldout.py",
+      "included_file_import": [
+        "results/final_h1_h3/packet062b/packet062b_validation.py"
+      ],
+      "outside_file_import": [
+        "results/stress_tests/packet049_validation_driver.py"
+      ]
+    }
+  },
+  "loaded_protocol_files": {
+    "image_corruptions.py": "configs/corruptions/image.yaml",
+    "text_corruptions.py": "configs/corruptions/text.yaml",
+    "regimes.py": "configs/experiments/training_regimes.yaml"
+  },
+  "encoder_configuration_descriptions": {
+    "src/robust_mm/encoders/image_encoder.py": "configs/models/resnet50.yaml",
+    "src/robust_mm/encoders/text_encoder.py": "configs/models/distilbert.yaml"
+  },
+  "dataset_contracts": {
+    "fashion": {
+      "ordered_output_labels": [
+        "Accessory Gift Set",
+        "Baby Dolls",
+        "Backpacks",
+        "Bangle",
+        "Basketballs",
+        "Bath Robe",
+        "Beauty Accessory",
+        "Belts",
+        "Blazers",
+        "Body Lotion",
+        "Body Wash and Scrub",
+        "Booties",
+        "Boxers",
+        "Bra",
+        "Bracelet",
+        "Briefs",
+        "Camisoles",
+        "Capris",
+        "Caps",
+        "Casual Shoes",
+        "Churidar",
+        "Clothing Set",
+        "Clutches",
+        "Compact",
+        "Concealer",
+        "Cufflinks",
+        "Cushion Covers",
+        "Deodorant",
+        "Dresses",
+        "Duffel Bag",
+        "Dupatta",
+        "Earrings",
+        "Eye Cream",
+        "Eyeshadow",
+        "Face Moisturisers",
+        "Face Scrub and Exfoliator",
+        "Face Serum and Gel",
+        "Face Wash and Cleanser",
+        "Flats",
+        "Flip Flops",
+        "Footballs",
+        "Formal Shoes",
+        "Foundation and Primer",
+        "Fragrance Gift Set",
+        "Free Gifts",
+        "Gloves",
+        "Hair Accessory",
+        "Hair Colour",
+        "Handbags",
+        "Hat",
+        "Headband",
+        "Heels",
+        "Highlighter and Blush",
+        "Innerwear Vests",
+        "Ipad",
+        "Jackets",
+        "Jeans",
+        "Jeggings",
+        "Jewellery Set",
+        "Jumpsuit",
+        "Kajal and Eyeliner",
+        "Key chain",
+        "Kurta Sets",
+        "Kurtas",
+        "Kurtis",
+        "Laptop Bag",
+        "Leggings",
+        "Lehenga Choli",
+        "Lip Care",
+        "Lip Gloss",
+        "Lip Liner",
+        "Lip Plumper",
+        "Lipstick",
+        "Lounge Pants",
+        "Lounge Shorts",
+        "Lounge Tshirts",
+        "Makeup Remover",
+        "Mascara",
+        "Mask and Peel",
+        "Mens Grooming Kit",
+        "Messenger Bag",
+        "Mobile Pouch",
+        "Mufflers",
+        "Nail Essentials",
+        "Nail Polish",
+        "Necklace and Chains",
+        "Nehru Jackets",
+        "Night suits",
+        "Nightdress",
+        "Patiala",
+        "Pendant",
+        "Perfume and Body Mist",
+        "Rain Jacket",
+        "Rain Trousers",
+        "Ring",
+        "Robe",
+        "Rompers",
+        "Rucksacks",
+        "Salwar",
+        "Salwar and Dupatta",
+        "Sandals",
+        "Sarees",
+        "Scarves",
+        "Shapewear",
+        "Shirts",
+        "Shoe Accessories",
+        "Shoe Laces",
+        "Shorts",
+        "Shrug",
+        "Skirts",
+        "Socks",
+        "Sports Sandals",
+        "Sports Shoes",
+        "Stockings",
+        "Stoles",
+        "Sunglasses",
+        "Sunscreen",
+        "Suspenders",
+        "Sweaters",
+        "Sweatshirts",
+        "Swimwear",
+        "Tablet Sleeve",
+        "Ties",
+        "Ties and Cufflinks",
+        "Tights",
+        "Toner",
+        "Tops",
+        "Track Pants",
+        "Tracksuits",
+        "Travel Accessory",
+        "Trolley Bag",
+        "Trousers",
+        "Trunk",
+        "Tshirts",
+        "Tunics",
+        "Umbrellas",
+        "Waist Pouch",
+        "Waistcoat",
+        "Wallets",
+        "Watches",
+        "Water Bottle",
+        "Wristbands"
+      ],
+      "output_width": 142,
+      "label_space_identity": "c1b66a2e6fa14732213acc31c8dcccaaadd43cfd58d5896764c801ce3e4bdf0c",
+      "outer_split_counts": {
+        "train": 31997,
+        "validation": 8889,
+        "test": 3555
+      },
+      "training_role_counts": {
+        "head_fit": 22398,
+        "temperature_fit": 3200,
+        "gate_fit": 6399
+      },
+      "training_role_manifest_sha256": "753197b41fe7fe059377d75d3fb89f7087f9f231c71e3a4f3749b5840692805f",
+      "output_label_sources": [
+        {
+          "parent": "data/processed/fashion/label_map.json",
+          "sha256": "e41df3daa6efd2a6c1e3a1559a10219051f26ffebb21236aa38854c8b2f8ee08",
+          "fields": [
+            "labels"
+          ],
+          "authentication": "Ordered indices reproduce the canonical mapping digest pinned by the original trainer."
+        }
+      ],
+      "count_and_identity_sources": [
+        {
+          "parent": "tests/data/test_fashion_split.py",
+          "sha256": "7c7a490b0a81165e5f32905d0a946580180239634b769f7b4aa33448611e1767",
+          "fields": [
+            "EXPECTED_COUNTS"
+          ]
+        },
+        {
+          "parent": "results/final_h1_h3/packet062b/packet062b_training.py",
+          "sha256": "af18b39da66c7d9472ae39a3f197e1ae26dbae25641876c98c727df811278f8e",
+          "fields": [
+            "LABEL_IDENTITIES",
+            "ROLE_CONTRACTS"
+          ]
+        }
+      ]
+    },
+    "mmimdb": {
+      "ordered_output_labels": [
+        "Drama",
+        "Comedy",
+        "Romance",
+        "Thriller",
+        "Crime",
+        "Action",
+        "Adventure",
+        "Horror",
+        "Documentary",
+        "Mystery",
+        "Sci-Fi",
+        "Fantasy",
+        "Family",
+        "Biography",
+        "War",
+        "History",
+        "Music",
+        "Animation",
+        "Musical",
+        "Western",
+        "Sport",
+        "Short",
+        "Film-Noir"
+      ],
+      "output_width": 23,
+      "label_space_identity": "400c1215146944d412fd5999f9b259788318dcdef3a462afdf6cc0dbbae024ec",
+      "outer_split_counts": {
+        "train": 15552,
+        "validation": 2608,
+        "test": 7799
+      },
+      "training_role_counts": {
+        "head_fit": 10887,
+        "temperature_fit": 1555,
+        "gate_fit": 3110
+      },
+      "training_role_manifest_sha256": "f3f7f1f530dec072cdfb7710e40c818c0a22fbfc682f7969d6577b39897baa94",
+      "output_label_sources": [
+        {
+          "parent": "tests/data/test_mmimdb_split.py",
+          "sha256": "a1d4f04b2a2bd6250351843f97db8f3ffb07e08294d3a8a1c786bcee462af349",
+          "fields": [
+            "EXPECTED_VOCABULARY"
+          ]
+        },
+        {
+          "parent": "src/robust_mm/data/conflict.py",
+          "sha256": "c68106bd94e8d33b7fe3e1ff4b665338e2e48d0875d0fb8abc2d5f6f7c5b4ed2",
+          "fields": [
+            "MMIMDB_MODELLING_RAW_INDICES"
+          ]
+        },
+        {
+          "parent": "src/robust_mm/evaluation/task_metrics.py",
+          "sha256": "e94c4b0e837fef4121cdaa13d44420c2f3c1d6fdd0082fa34853cac9d3a5186b",
+          "fields": [
+            "MMIMDB_MODELING_LABELS",
+            "MMIMDB_MODELING_LABEL_SPACE_IDENTITY"
+          ]
+        }
+      ],
+      "count_and_identity_sources": [
+        {
+          "parent": "tests/data/test_mmimdb_split.py",
+          "sha256": "a1d4f04b2a2bd6250351843f97db8f3ffb07e08294d3a8a1c786bcee462af349",
+          "fields": [
+            "PROJECT_COUNTS"
+          ]
+        },
+        {
+          "parent": "results/final_h1_h3/packet062b/packet062b_training.py",
+          "sha256": "af18b39da66c7d9472ae39a3f197e1ae26dbae25641876c98c727df811278f8e",
+          "fields": [
+            "LABEL_IDENTITIES",
+            "ROLE_CONTRACTS"
+          ]
+        }
+      ]
+    },
+    "n24news": {
+      "ordered_output_labels": [
+        "Art & Design",
+        "Automobiles",
+        "Books",
+        "Dance",
+        "Economy",
+        "Education",
+        "Fashion & Style",
+        "Food",
+        "Global Business",
+        "Health",
+        "Media",
+        "Movies",
+        "Music",
+        "Opinion",
+        "Real Estate",
+        "Science",
+        "Sports",
+        "Style",
+        "Technology",
+        "Television",
+        "Theater",
+        "Travel",
+        "Well",
+        "Your Money"
+      ],
+      "output_width": 24,
+      "label_space_identity": "e86a42f8f2a371a3f629ccc15d1e00732ab59821ce2af55b583d2ec836401ea8",
+      "outer_split_counts": {
+        "train": 49047,
+        "validation": 6092,
+        "test": 6096
+      },
+      "training_role_counts": {
+        "head_fit": 34333,
+        "temperature_fit": 4905,
+        "gate_fit": 9809
+      },
+      "training_role_manifest_sha256": "646537075b7c244e15a7c6b7ce013cac89352882eadadb906168a6c555939e93",
+      "output_label_sources": [
+        {
+          "parent": "src/robust_mm/evaluation/task_metrics.py",
+          "sha256": "e94c4b0e837fef4121cdaa13d44420c2f3c1d6fdd0082fa34853cac9d3a5186b",
+          "fields": [
+            "N24NEWS_LABELS",
+            "N24NEWS_LABEL_SPACE_IDENTITY"
+          ]
+        }
+      ],
+      "count_and_identity_sources": [
+        {
+          "parent": "src/robust_mm/data/n24news.py",
+          "sha256": "4c73f394c05ad9f2819b924c4409716ff8c3a415afa94f5444b52d7e74adbc98",
+          "fields": [
+            "_CANONICAL_SPLIT_COUNTS"
+          ]
+        },
+        {
+          "parent": "results/final_h1_h3/packet062b/packet062b_training.py",
+          "sha256": "af18b39da66c7d9472ae39a3f197e1ae26dbae25641876c98c727df811278f8e",
+          "fields": [
+            "LABEL_IDENTITIES",
+            "ROLE_CONTRACTS"
+          ]
+        }
+      ]
+    }
+  },
+  "projection_note": "Derived dataset-level values only. Parent file hashes, label-space identities and role-manifest identities have distinct meanings. Label positions are zero-based. No product rows or role assignments are included."
+}

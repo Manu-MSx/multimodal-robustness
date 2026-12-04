@@ -1,0 +1,1734 @@
+{
+  "author": "Mritunjay Singh, Warsaw University of Technology",
+  "revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+  "scope": "Historical source inspection. Every source addition listed here is byte-identical to its Git blob. The earlier input index retains its original inventory date. Static imports include lazy and optional branches. Literal path references include contract tests and sources used only to issue historical receipts.",
+  "inputs": [
+    {
+      "source_path": "src/robust_mm/models/__init__.py",
+      "git_revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "git_blob": "f02a7dacf89514ae1bcb9c979e34b49c6c4f787f",
+      "sha256": "4b16974246f86ffb978228a7bd75e88a2193f886ade6fdda662503a94c91f449",
+      "bytes": "48",
+      "role": "ordinary heads, package and shared producer dependencies"
+    },
+    {
+      "source_path": "src/robust_mm/models/early_fusion.py",
+      "git_revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "git_blob": "ff08df9c317ff6ef4db189118eec7f655ea2c35a",
+      "sha256": "a6de364a61398e73670914d52c6cff5c5abd0c422c1cc95cf9d86c2de6c12d09",
+      "bytes": "18353",
+      "role": "ordinary heads, package and shared producer dependencies"
+    },
+    {
+      "source_path": "src/robust_mm/models/late_fusion.py",
+      "git_revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "git_blob": "aeec71fb18ec54657dcbecdc9d3d29979a763b0e",
+      "sha256": "b4bbd7aa4fa89e0ad30d6f4357baa3365263efe7341a46df498dbaa5775452dd",
+      "bytes": "16231",
+      "role": "ordinary heads, package and shared producer dependencies"
+    },
+    {
+      "source_path": "src/robust_mm/models/gmu.py",
+      "git_revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "git_blob": "5787f0b4484426081a610c18dc7861f0632d3d1e",
+      "sha256": "4907b52897a42acfbadd5ec8a9169b237390caafdf96c1b6d5e8b5317177de11",
+      "bytes": "20477",
+      "role": "ordinary heads, package and shared producer dependencies"
+    },
+    {
+      "source_path": "src/robust_mm/models/unimodal.py",
+      "git_revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "git_blob": "33ba22e827effd8626103fce6a9e42879c068c2c",
+      "sha256": "a4f45df77067b68cadf8cb1605e89a133cf4268965aa9a8f1fd7624c9a82ec7d",
+      "bytes": "15710",
+      "role": "ordinary heads, package and shared producer dependencies"
+    },
+    {
+      "source_path": "src/robust_mm/models/entropy_weighted.py",
+      "git_revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "git_blob": "0f361c8ad0df2370024cfd785075b90f25551bf4",
+      "sha256": "c77c0fa9a9ab19ef4ad76c0157a9a5970ed6aaf9a7a4d0432adea556f38f7046",
+      "bytes": "15481",
+      "role": "ordinary heads, package and shared producer dependencies"
+    },
+    {
+      "source_path": "src/robust_mm/models/adaptive_features.py",
+      "git_revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "git_blob": "25da50dccc6519622455922bd7adf07202c7620d",
+      "sha256": "c783a78a0c15a023d41b5f404ff41dae81512821da7660b6a22fc6c9136ebaed",
+      "bytes": "20971",
+      "role": "ordinary heads, package and shared producer dependencies"
+    },
+    {
+      "source_path": "src/robust_mm/training/__init__.py",
+      "git_revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "git_blob": "a0baef68bdf8279c97000ede04a4d852ba4d6e81",
+      "sha256": "b010d86ada8af1f9295baa7cac05059765c6b72000eb9163c920e0de464fdbc6",
+      "bytes": "42",
+      "role": "run context, config fingerprints and storage paths"
+    },
+    {
+      "source_path": "src/robust_mm/training/run_registry.py",
+      "git_revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "git_blob": "3402b460cb91db1c7382a5e60e007ef4b695de9a",
+      "sha256": "755df93241f6ae053e619740cfc215ebb73fddb7c82cbf98d96e4fab685e694f",
+      "bytes": "17639",
+      "role": "run context, config fingerprints and storage paths"
+    },
+    {
+      "source_path": "src/robust_mm/evaluation/__init__.py",
+      "git_revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "git_blob": "de270e56eb30719fabaea5d7ceabe6e6b3501edf",
+      "sha256": "cdc1915de18eb46c19dea4bf8b3bc92433c0db0a32cd4e2ad5144b07216d8aff",
+      "bytes": "67",
+      "role": "removal, scoring, producer reliability and generic stress summaries"
+    },
+    {
+      "source_path": "src/robust_mm/evaluation/contribution.py",
+      "git_revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "git_blob": "732a2700d615951f5e373bab144dc6e8b83c4218",
+      "sha256": "9564f615f7a8efcafb3513005e578d33aa54a19e527c198f64c23ba4017d036d",
+      "bytes": "19367",
+      "role": "removal, scoring, producer reliability and generic stress summaries"
+    },
+    {
+      "source_path": "src/robust_mm/evaluation/robustness.py",
+      "git_revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "git_blob": "83da51fae60e0d874e22dc772d589068c831733c",
+      "sha256": "a7e8bc7bd4ad20435eb2cd7a43cef8d954fa2261a3637520f55000b3ebaa84e9",
+      "bytes": "16244",
+      "role": "removal, scoring, producer reliability and generic stress summaries"
+    },
+    {
+      "source_path": "src/robust_mm/evaluation/calibration.py",
+      "git_revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "git_blob": "a121bf9db44b7175bf9079b64db315989c9945bd",
+      "sha256": "0d0654713fccb05d2ddc8d643e7862f5e542b638a72bcf4accdd9fc9eba7fa1d",
+      "bytes": "23449",
+      "role": "removal, scoring, producer reliability and generic stress summaries"
+    },
+    {
+      "source_path": "results/stress_tests/packet049_validation_driver.py",
+      "git_revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "git_blob": "f73a2db25ecada6d8b9d7404dc1acf40fb9ac6d5",
+      "sha256": "18df615a5c4ba1d00edfb770bf94a42be22ccf95c77c4e1355c8473a4fadfaa0",
+      "bytes": "83019",
+      "role": "condition composition and inference helpers borrowed by final drivers"
+    },
+    {
+      "source_path": "results/final_seed_producers/packet059b_production.py",
+      "git_revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "git_blob": "37a01c90bedeff19caf1884fa7013c7962e87d2c",
+      "sha256": "e12d700efb3470296abbc4ec397afb6c20a6809a988d5843d4a48a92ffca85a6",
+      "bytes": "62234",
+      "role": "joint clean Late checkpoint producer reused in H1"
+    },
+    {
+      "source_path": "configs/models/early_fusion.yaml",
+      "git_revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "git_blob": "2fc20e8c2d477065239bdbab74058fe8bcf03513",
+      "sha256": "5da9deb434f35ad19d3d9c9ab81e20a5e62022f4cdecfec9995409ffa1e86276",
+      "bytes": "1469",
+      "role": "model-level YAML"
+    },
+    {
+      "source_path": "configs/models/late_fusion.yaml",
+      "git_revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "git_blob": "6e8fc8f139dbb6e862faa99114e3171f4adc28e1",
+      "sha256": "cd7c07d4cb1bf0961a4ab892ec8d6812382b158757056f4ede66a60f7a0faa3e",
+      "bytes": "1263",
+      "role": "model-level YAML"
+    },
+    {
+      "source_path": "configs/models/gmu.yaml",
+      "git_revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "git_blob": "6eb0638e1c33ceedb15812577f92768c5c8c7628",
+      "sha256": "9f228387c619c8181d86105d62e5477b5e2d412d38696a27b4f1753ad9dc8612",
+      "bytes": "1468",
+      "role": "model-level YAML"
+    },
+    {
+      "source_path": "configs/models/unimodal.yaml",
+      "git_revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "git_blob": "eb427e3979f57b16225a3bc8086af820d97ebec9",
+      "sha256": "60f235acfff0ef875441c422d9a46a1b48bcef13b518c75d8fff476507cbdcbe",
+      "bytes": "910",
+      "role": "model-level YAML"
+    },
+    {
+      "source_path": "configs/models/entropy_weighted.yaml",
+      "git_revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "git_blob": "98d29b555c56ffe257a2c657ddfe503b5d3518e2",
+      "sha256": "fd87f9fc4073d9bbf9be7653e6fa31f549dcbd9d5ba1ac193dc940bc6d47837f",
+      "bytes": "1516",
+      "role": "model-level YAML"
+    },
+    {
+      "source_path": "configs/experiments/clean_fusion_fashion_early_fusion.yaml",
+      "git_revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "git_blob": "588445c7aadbd27fa1fa800bc7c24896f7477725",
+      "sha256": "5566cde661a79bb89c880b3321e973acd092ecfb9f1c6396efa19c0b18654583",
+      "bytes": "392",
+      "role": "base fitting templates, overridden for final contexts"
+    },
+    {
+      "source_path": "configs/experiments/clean_fusion_fashion_late_fusion.yaml",
+      "git_revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "git_blob": "a07a23caa840a34a9a631411c971f285a2395905",
+      "sha256": "3a0e57f8f88375586551d8b482a0afb8baefc158640564df0e3ea599061803e5",
+      "bytes": "391",
+      "role": "base fitting templates, overridden for final contexts"
+    },
+    {
+      "source_path": "configs/experiments/clean_fusion_fashion_gmu.yaml",
+      "git_revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "git_blob": "d1568b305a8d53e51b48d65adc066f5bca418ff7",
+      "sha256": "9aecb7e54613ec1d44ce0daf57e4071b4c7a56f935c1b78dfec74408702b97d7",
+      "bytes": "383",
+      "role": "base fitting templates, overridden for final contexts"
+    },
+    {
+      "source_path": "configs/experiments/clean_fusion_mmimdb_early_fusion.yaml",
+      "git_revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "git_blob": "78ddc7e8a9cb9e20e2e9de94d53f48aaa636effc",
+      "sha256": "1d3311b6623790229865470c60d09b753164cba321ebe0ee2aad1ec26a7d2dbf",
+      "bytes": "390",
+      "role": "base fitting templates, overridden for final contexts"
+    },
+    {
+      "source_path": "configs/experiments/clean_fusion_mmimdb_late_fusion.yaml",
+      "git_revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "git_blob": "90a5709146d6f00e79b7e5222ea69f0b69fbacc8",
+      "sha256": "53f01e02a00bd1050d368324d1071b6cebfe0f5a9d80c7bc8f3ad08b220a3628",
+      "bytes": "389",
+      "role": "base fitting templates, overridden for final contexts"
+    },
+    {
+      "source_path": "configs/experiments/clean_fusion_mmimdb_gmu.yaml",
+      "git_revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "git_blob": "ef4788f131aacbdfd756d7db1973e252b8dbb0f1",
+      "sha256": "bd770054a18b97c90af3fe9761bb8cb3440db87007f052cef26cdd3a85ae1e1f",
+      "bytes": "381",
+      "role": "base fitting templates, overridden for final contexts"
+    },
+    {
+      "source_path": "configs/experiments/clean_fusion_n24news_early_fusion.yaml",
+      "git_revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "git_blob": "1ff0836c05feea952ff0143114b0edfc787ad58f",
+      "sha256": "16fea839a7a005459e16999edab65337fc95a7533338294b9ea57969b630d7e8",
+      "bytes": "1231",
+      "role": "base fitting templates, overridden for final contexts"
+    },
+    {
+      "source_path": "configs/experiments/clean_fusion_n24news_late_fusion.yaml",
+      "git_revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "git_blob": "93a9d98282471bd2c6dd8171dbbbfd1dbc289f6b",
+      "sha256": "21cc6d080ad320499003894ed349a6c724c3719aa8b9c30df423481e3d53e707",
+      "bytes": "1230",
+      "role": "base fitting templates, overridden for final contexts"
+    },
+    {
+      "source_path": "configs/experiments/clean_fusion_n24news_gmu.yaml",
+      "git_revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "git_blob": "add508f108d9ddfd373ea197bb0a03339be55dfb",
+      "sha256": "03c1a97b6b85403b1d73aa879fdfecb1bbc0abf6056baacdf8ad462213760345",
+      "bytes": "1222",
+      "role": "base fitting templates, overridden for final contexts"
+    },
+    {
+      "source_path": "configs/experiments/regime_fusion_fashion_robust_mixed_quality.yaml",
+      "git_revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "git_blob": "5c6f4d146bdbc5f6524408611a818bb37bb5a0d0",
+      "sha256": "17d3c10fb6bcc0abce7a895ad8045944a17d45ce8721969fa7daaa1de727c21b",
+      "bytes": "469",
+      "role": "base fitting templates, overridden for final contexts"
+    },
+    {
+      "source_path": "configs/experiments/regime_fusion_mmimdb_robust_mixed_quality.yaml",
+      "git_revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "git_blob": "2a9289468f86f91295f9f3fd382278a5d0a28e44",
+      "sha256": "32bd45fad0391a0ca7e7ae4ab58150b8aa3af5a8cdd832b654c6ece3a84d73dc",
+      "bytes": "466",
+      "role": "base fitting templates, overridden for final contexts"
+    },
+    {
+      "source_path": "configs/experiments/regime_fusion_n24news_robust_mixed_quality.yaml",
+      "git_revision": "214e6e6c89f2c33782a8a7dc5056752be596dd2b",
+      "git_blob": "1b58d113fc066a816a094779457e0fe5c9ba9132",
+      "sha256": "c04c018b37e1e9c1740d63dbb48cc699407eda59d61445b88d61e6c2ea668004",
+      "bytes": "1308",
+      "role": "base fitting templates, overridden for final contexts"
+    }
+  ],
+  "file_dependencies": [
+    {
+      "path": "notebooks/n24news_assignment.py",
+      "internal_imports": [],
+      "external_import_roots": [
+        "numpy",
+        "sklearn"
+      ],
+      "literal_source_and_config_references": []
+    },
+    {
+      "path": "notebooks/n24news_grouping.py",
+      "internal_imports": [],
+      "external_import_roots": [],
+      "literal_source_and_config_references": []
+    },
+    {
+      "path": "results/final_h1_h3/packet062b/packet062b_cache_production.py",
+      "internal_imports": [
+        {
+          "module": "robust_mm.config.paths",
+          "path": "src/robust_mm/config/paths.py",
+          "available": true,
+          "git_sha256": "4ec2e81b6e5a5924dd1a7101c3b4cddb94d0e569b30d636a4d1e82217b4979f7"
+        },
+        {
+          "module": "robust_mm.data.conflict",
+          "path": "src/robust_mm/data/conflict.py",
+          "available": true,
+          "git_sha256": "c68106bd94e8d33b7fe3e1ff4b665338e2e48d0875d0fb8abc2d5f6f7c5b4ed2"
+        },
+        {
+          "module": "robust_mm.data.corruption_manifest",
+          "path": "src/robust_mm/data/corruption_manifest.py",
+          "available": true,
+          "git_sha256": "dd643658c388afef561cc47e6df992dc4b3f66f6e7985ec581d4b2549554698e"
+        },
+        {
+          "module": "robust_mm.data.fashion",
+          "path": "src/robust_mm/data/fashion.py",
+          "available": true,
+          "git_sha256": "ae252a39bfc98cb85cd3ad45d7b047302df9b26bb85dd6c3c62e731033ad53d0"
+        },
+        {
+          "module": "robust_mm.data.mmimdb",
+          "path": "src/robust_mm/data/mmimdb.py",
+          "available": true,
+          "git_sha256": "18d3750c5a3e0c0714d2dfb6f506cdd538e462e1c61eafdfc061f92c60e59a90"
+        },
+        {
+          "module": "robust_mm.data.schema",
+          "path": "src/robust_mm/data/schema.py",
+          "available": true,
+          "git_sha256": "833608134eb6a2897581b6f5b54c907ac01ab2d1fca9daad2c616b141949ace0"
+        },
+        {
+          "module": "robust_mm.encoders.cache",
+          "path": "src/robust_mm/encoders/cache.py",
+          "available": true,
+          "git_sha256": "b093cdbb89b8139f08bf6535ca3ae60817168186f5ca51816968bdd169381fb8"
+        },
+        {
+          "module": "robust_mm.encoders.extract",
+          "path": "src/robust_mm/encoders/extract.py",
+          "available": true,
+          "git_sha256": "6cad9d376b56e3fba9c9e8e1fbe0151e7596e047fc073cdfecac455a06da2394"
+        },
+        {
+          "module": "robust_mm.encoders.image_encoder",
+          "path": "src/robust_mm/encoders/image_encoder.py",
+          "available": true,
+          "git_sha256": "fdb57c07c1bae2bd70ddd6634a50f9d035d22517c9e7cdf8ef885837f1cdad69"
+        },
+        {
+          "module": "robust_mm.encoders.text_encoder",
+          "path": "src/robust_mm/encoders/text_encoder.py",
+          "available": true,
+          "git_sha256": "df6ea05ee3e24818e4852077d4c06da0702d077128715e1d4df8c04823cf7f1c"
+        },
+        {
+          "module": "robust_mm.training.roles",
+          "path": "src/robust_mm/training/roles.py",
+          "available": true,
+          "git_sha256": "6dbf0dc9a34f6920911b574f4374dde94aa6dbbd2a465f941b52c7b674eeeba4"
+        }
+      ],
+      "external_import_roots": [
+        "PIL",
+        "numpy",
+        "pyarrow",
+        "torch",
+        "torchvision",
+        "transformers"
+      ],
+      "literal_source_and_config_references": [
+        {
+          "path": "results/final_training_resources/packet060a_production.py",
+          "included": true
+        }
+      ]
+    },
+    {
+      "path": "results/final_h1_h3/packet062b/packet062b_heldout.py",
+      "internal_imports": [
+        {
+          "module": "robust_mm.data.schema",
+          "path": "src/robust_mm/data/schema.py",
+          "available": true,
+          "git_sha256": "833608134eb6a2897581b6f5b54c907ac01ab2d1fca9daad2c616b141949ace0"
+        },
+        {
+          "module": "robust_mm.evaluation.contribution",
+          "path": "src/robust_mm/evaluation/contribution.py",
+          "available": true,
+          "git_sha256": "9564f615f7a8efcafb3513005e578d33aa54a19e527c198f64c23ba4017d036d"
+        }
+      ],
+      "external_import_roots": [
+        "pandas",
+        "torch"
+      ],
+      "literal_source_and_config_references": [
+        {
+          "path": "results/stress_tests/packet049_validation_driver.py",
+          "included": true
+        },
+        {
+          "path": "tests/evaluation/test_packet062b_heldout.py",
+          "included": false
+        }
+      ]
+    },
+    {
+      "path": "results/final_h1_h3/packet062b/packet062b_training.py",
+      "internal_imports": [
+        {
+          "module": "robust_mm.config.loader",
+          "path": "src/robust_mm/config/loader.py",
+          "available": true,
+          "git_sha256": "8b0fdef288b6825d5dad6f6a34b45681457c15628725a4ece48fc4863251bab9"
+        },
+        {
+          "module": "robust_mm.config.schema",
+          "path": "src/robust_mm/config/schema.py",
+          "available": true,
+          "git_sha256": "256579aa7128e151f3acadfc65be2097733b48c1b03ba74b47e5da30d3e58bff"
+        },
+        {
+          "module": "robust_mm.encoders.cache",
+          "path": "src/robust_mm/encoders/cache.py",
+          "available": true,
+          "git_sha256": "b093cdbb89b8139f08bf6535ca3ae60817168186f5ca51816968bdd169381fb8"
+        },
+        {
+          "module": "robust_mm.models.early_fusion",
+          "path": "src/robust_mm/models/early_fusion.py",
+          "available": true,
+          "git_sha256": "a6de364a61398e73670914d52c6cff5c5abd0c422c1cc95cf9d86c2de6c12d09"
+        },
+        {
+          "module": "robust_mm.models.gmu",
+          "path": "src/robust_mm/models/gmu.py",
+          "available": true,
+          "git_sha256": "4907b52897a42acfbadd5ec8a9169b237390caafdf96c1b6d5e8b5317177de11"
+        },
+        {
+          "module": "robust_mm.models.late_fusion",
+          "path": "src/robust_mm/models/late_fusion.py",
+          "available": true,
+          "git_sha256": "b4bbd7aa4fa89e0ad30d6f4357baa3365263efe7341a46df498dbaa5775452dd"
+        },
+        {
+          "module": "robust_mm.training.regimes",
+          "path": "src/robust_mm/training/regimes.py",
+          "available": true,
+          "git_sha256": "492d9a280906554e9d09b40fbe718b7de782f56e8abe2981f898813d426e4545"
+        },
+        {
+          "module": "robust_mm.training.roles",
+          "path": "src/robust_mm/training/roles.py",
+          "available": true,
+          "git_sha256": "6dbf0dc9a34f6920911b574f4374dde94aa6dbbd2a465f941b52c7b674eeeba4"
+        },
+        {
+          "module": "robust_mm.training.run_registry",
+          "path": "src/robust_mm/training/run_registry.py",
+          "available": true,
+          "git_sha256": "755df93241f6ae053e619740cfc215ebb73fddb7c82cbf98d96e4fab685e694f"
+        },
+        {
+          "module": "robust_mm.training.trainer",
+          "path": "src/robust_mm/training/trainer.py",
+          "available": true,
+          "git_sha256": "8a0967104aa8f27fe1e75b9ae06f505f6f83b6aabfe64ec5add3479c06d6ed24"
+        }
+      ],
+      "external_import_roots": [
+        "numpy",
+        "pandas",
+        "pyarrow",
+        "torch"
+      ],
+      "literal_source_and_config_references": [
+        {
+          "path": "configs/experiments/training_regimes.yaml",
+          "included": true
+        },
+        {
+          "path": "configs/models/early_fusion.yaml",
+          "included": true
+        },
+        {
+          "path": "configs/models/gmu.yaml",
+          "included": true
+        },
+        {
+          "path": "configs/models/late_fusion.yaml",
+          "included": true
+        },
+        {
+          "path": "results/final_h1_h3/packet062b/packet062b_cache_production.py",
+          "included": true
+        },
+        {
+          "path": "results/final_h1_h3/packet062b/packet062b_training.py",
+          "included": true
+        },
+        {
+          "path": "results/final_h1_h3/packet062b/training/source_snapshots/packet062b_training_v1_accepted_pilot.py",
+          "included": false
+        },
+        {
+          "path": "results/final_seed_producers/packet059b_production.py",
+          "included": true
+        },
+        {
+          "path": "results/final_training_resources/packet060a_production.py",
+          "included": true
+        },
+        {
+          "path": "src/robust_mm/config/loader.py",
+          "included": true
+        },
+        {
+          "path": "src/robust_mm/config/schema.py",
+          "included": true
+        },
+        {
+          "path": "src/robust_mm/encoders/cache.py",
+          "included": true
+        },
+        {
+          "path": "src/robust_mm/evaluation/task_metrics.py",
+          "included": true
+        },
+        {
+          "path": "src/robust_mm/models/early_fusion.py",
+          "included": true
+        },
+        {
+          "path": "src/robust_mm/models/gmu.py",
+          "included": true
+        },
+        {
+          "path": "src/robust_mm/models/late_fusion.py",
+          "included": true
+        },
+        {
+          "path": "src/robust_mm/models/unimodal.py",
+          "included": true
+        },
+        {
+          "path": "src/robust_mm/training/checkpoints.py",
+          "included": true
+        },
+        {
+          "path": "src/robust_mm/training/regimes.py",
+          "included": true
+        },
+        {
+          "path": "src/robust_mm/training/roles.py",
+          "included": true
+        },
+        {
+          "path": "src/robust_mm/training/run_registry.py",
+          "included": true
+        },
+        {
+          "path": "src/robust_mm/training/trainer.py",
+          "included": true
+        }
+      ]
+    },
+    {
+      "path": "results/final_h1_h3/packet062b/packet062b_validation.py",
+      "internal_imports": [
+        {
+          "module": "robust_mm.data.schema",
+          "path": "src/robust_mm/data/schema.py",
+          "available": true,
+          "git_sha256": "833608134eb6a2897581b6f5b54c907ac01ab2d1fca9daad2c616b141949ace0"
+        },
+        {
+          "module": "robust_mm.evaluation.contribution",
+          "path": "src/robust_mm/evaluation/contribution.py",
+          "available": true,
+          "git_sha256": "9564f615f7a8efcafb3513005e578d33aa54a19e527c198f64c23ba4017d036d"
+        }
+      ],
+      "external_import_roots": [
+        "pandas",
+        "torch"
+      ],
+      "literal_source_and_config_references": [
+        {
+          "path": "results/stress_tests/packet049_validation_driver.py",
+          "included": true
+        },
+        {
+          "path": "tests/evaluation/test_packet062b_validation.py",
+          "included": false
+        }
+      ]
+    },
+    {
+      "path": "results/final_seed_producers/packet059b_production.py",
+      "internal_imports": [
+        {
+          "module": "robust_mm.config.loader",
+          "path": "src/robust_mm/config/loader.py",
+          "available": true,
+          "git_sha256": "8b0fdef288b6825d5dad6f6a34b45681457c15628725a4ece48fc4863251bab9"
+        },
+        {
+          "module": "robust_mm.encoders.cache",
+          "path": "src/robust_mm/encoders/cache.py",
+          "available": true,
+          "git_sha256": "b093cdbb89b8139f08bf6535ca3ae60817168186f5ca51816968bdd169381fb8"
+        },
+        {
+          "module": "robust_mm.evaluation.calibration",
+          "path": "src/robust_mm/evaluation/calibration.py",
+          "available": true,
+          "git_sha256": "0d0654713fccb05d2ddc8d643e7862f5e542b638a72bcf4accdd9fc9eba7fa1d"
+        },
+        {
+          "module": "robust_mm.models.adaptive_features",
+          "path": "src/robust_mm/models/adaptive_features.py",
+          "available": true,
+          "git_sha256": "c783a78a0c15a023d41b5f404ff41dae81512821da7660b6a22fc6c9136ebaed"
+        },
+        {
+          "module": "robust_mm.models.late_fusion",
+          "path": "src/robust_mm/models/late_fusion.py",
+          "available": true,
+          "git_sha256": "b4bbd7aa4fa89e0ad30d6f4357baa3365263efe7341a46df498dbaa5775452dd"
+        },
+        {
+          "module": "robust_mm.training.roles",
+          "path": "src/robust_mm/training/roles.py",
+          "available": true,
+          "git_sha256": "6dbf0dc9a34f6920911b574f4374dde94aa6dbbd2a465f941b52c7b674eeeba4"
+        },
+        {
+          "module": "robust_mm.training.run_registry",
+          "path": "src/robust_mm/training/run_registry.py",
+          "available": true,
+          "git_sha256": "755df93241f6ae053e619740cfc215ebb73fddb7c82cbf98d96e4fab685e694f"
+        },
+        {
+          "module": "robust_mm.training.trainer",
+          "path": "src/robust_mm/training/trainer.py",
+          "available": true,
+          "git_sha256": "8a0967104aa8f27fe1e75b9ae06f505f6f83b6aabfe64ec5add3479c06d6ed24"
+        }
+      ],
+      "external_import_roots": [
+        "pandas",
+        "pyarrow",
+        "torch"
+      ],
+      "literal_source_and_config_references": [
+        {
+          "path": "configs/models/late_fusion.yaml",
+          "included": true
+        }
+      ]
+    },
+    {
+      "path": "results/final_training_resources/packet060a_production.py",
+      "internal_imports": [
+        {
+          "module": "robust_mm.config.paths",
+          "path": "src/robust_mm/config/paths.py",
+          "available": true,
+          "git_sha256": "4ec2e81b6e5a5924dd1a7101c3b4cddb94d0e569b30d636a4d1e82217b4979f7"
+        },
+        {
+          "module": "robust_mm.data.conflict",
+          "path": "src/robust_mm/data/conflict.py",
+          "available": true,
+          "git_sha256": "c68106bd94e8d33b7fe3e1ff4b665338e2e48d0875d0fb8abc2d5f6f7c5b4ed2"
+        },
+        {
+          "module": "robust_mm.data.corruption_manifest",
+          "path": "src/robust_mm/data/corruption_manifest.py",
+          "available": true,
+          "git_sha256": "dd643658c388afef561cc47e6df992dc4b3f66f6e7985ec581d4b2549554698e"
+        },
+        {
+          "module": "robust_mm.data.n24news",
+          "path": "src/robust_mm/data/n24news.py",
+          "available": true,
+          "git_sha256": "4c73f394c05ad9f2819b924c4409716ff8c3a415afa94f5444b52d7e74adbc98"
+        },
+        {
+          "module": "robust_mm.data.schema",
+          "path": "src/robust_mm/data/schema.py",
+          "available": true,
+          "git_sha256": "833608134eb6a2897581b6f5b54c907ac01ab2d1fca9daad2c616b141949ace0"
+        },
+        {
+          "module": "robust_mm.encoders.cache",
+          "path": "src/robust_mm/encoders/cache.py",
+          "available": true,
+          "git_sha256": "b093cdbb89b8139f08bf6535ca3ae60817168186f5ca51816968bdd169381fb8"
+        },
+        {
+          "module": "robust_mm.encoders.extract",
+          "path": "src/robust_mm/encoders/extract.py",
+          "available": true,
+          "git_sha256": "6cad9d376b56e3fba9c9e8e1fbe0151e7596e047fc073cdfecac455a06da2394"
+        },
+        {
+          "module": "robust_mm.encoders.image_encoder",
+          "path": "src/robust_mm/encoders/image_encoder.py",
+          "available": true,
+          "git_sha256": "fdb57c07c1bae2bd70ddd6634a50f9d035d22517c9e7cdf8ef885837f1cdad69"
+        },
+        {
+          "module": "robust_mm.encoders.text_encoder",
+          "path": "src/robust_mm/encoders/text_encoder.py",
+          "available": true,
+          "git_sha256": "df6ea05ee3e24818e4852077d4c06da0702d077128715e1d4df8c04823cf7f1c"
+        },
+        {
+          "module": "robust_mm.training.regimes",
+          "path": "src/robust_mm/training/regimes.py",
+          "available": true,
+          "git_sha256": "492d9a280906554e9d09b40fbe718b7de782f56e8abe2981f898813d426e4545"
+        },
+        {
+          "module": "robust_mm.training.roles",
+          "path": "src/robust_mm/training/roles.py",
+          "available": true,
+          "git_sha256": "6dbf0dc9a34f6920911b574f4374dde94aa6dbbd2a465f941b52c7b674eeeba4"
+        }
+      ],
+      "external_import_roots": [
+        "pyarrow",
+        "torch",
+        "torchvision",
+        "transformers"
+      ],
+      "literal_source_and_config_references": [
+        {
+          "path": "configs/experiments/final_matrix.yaml",
+          "included": true
+        }
+      ]
+    },
+    {
+      "path": "results/stress_tests/packet049_validation_driver.py",
+      "internal_imports": [
+        {
+          "module": "robust_mm.data.corruption_manifest",
+          "path": "src/robust_mm/data/corruption_manifest.py",
+          "available": true,
+          "git_sha256": "dd643658c388afef561cc47e6df992dc4b3f66f6e7985ec581d4b2549554698e"
+        },
+        {
+          "module": "robust_mm.encoders.cache",
+          "path": "src/robust_mm/encoders/cache.py",
+          "available": true,
+          "git_sha256": "b093cdbb89b8139f08bf6535ca3ae60817168186f5ca51816968bdd169381fb8"
+        },
+        {
+          "module": "robust_mm.evaluation.calibration",
+          "path": "src/robust_mm/evaluation/calibration.py",
+          "available": true,
+          "git_sha256": "0d0654713fccb05d2ddc8d643e7862f5e542b638a72bcf4accdd9fc9eba7fa1d"
+        },
+        {
+          "module": "robust_mm.evaluation.robustness",
+          "path": "src/robust_mm/evaluation/robustness.py",
+          "available": true,
+          "git_sha256": "a7e8bc7bd4ad20435eb2cd7a43cef8d954fa2261a3637520f55000b3ebaa84e9"
+        },
+        {
+          "module": "robust_mm.evaluation.task_metrics",
+          "path": "src/robust_mm/evaluation/task_metrics.py",
+          "available": true,
+          "git_sha256": "e94c4b0e837fef4121cdaa13d44420c2f3c1d6fdd0082fa34853cac9d3a5186b"
+        },
+        {
+          "module": "robust_mm.models.early_fusion",
+          "path": "src/robust_mm/models/early_fusion.py",
+          "available": true,
+          "git_sha256": "a6de364a61398e73670914d52c6cff5c5abd0c422c1cc95cf9d86c2de6c12d09"
+        },
+        {
+          "module": "robust_mm.models.entropy_weighted",
+          "path": "src/robust_mm/models/entropy_weighted.py",
+          "available": true,
+          "git_sha256": "c77c0fa9a9ab19ef4ad76c0157a9a5970ed6aaf9a7a4d0432adea556f38f7046"
+        },
+        {
+          "module": "robust_mm.models.gmu",
+          "path": "src/robust_mm/models/gmu.py",
+          "available": true,
+          "git_sha256": "4907b52897a42acfbadd5ec8a9169b237390caafdf96c1b6d5e8b5317177de11"
+        },
+        {
+          "module": "robust_mm.models.late_fusion",
+          "path": "src/robust_mm/models/late_fusion.py",
+          "available": true,
+          "git_sha256": "b4bbd7aa4fa89e0ad30d6f4357baa3365263efe7341a46df498dbaa5775452dd"
+        }
+      ],
+      "external_import_roots": [
+        "matplotlib",
+        "numpy",
+        "pandas",
+        "psutil",
+        "torch"
+      ],
+      "literal_source_and_config_references": [
+        {
+          "path": "configs/models/early_fusion.yaml",
+          "included": true
+        },
+        {
+          "path": "configs/models/entropy_weighted.yaml",
+          "included": true
+        },
+        {
+          "path": "configs/models/gmu.yaml",
+          "included": true
+        },
+        {
+          "path": "configs/models/late_fusion.yaml",
+          "included": true
+        }
+      ]
+    },
+    {
+      "path": "scripts/build_corruption_manifests.py",
+      "internal_imports": [
+        {
+          "module": "robust_mm.data.conflict",
+          "path": "src/robust_mm/data/conflict.py",
+          "available": true,
+          "git_sha256": "c68106bd94e8d33b7fe3e1ff4b665338e2e48d0875d0fb8abc2d5f6f7c5b4ed2"
+        },
+        {
+          "module": "robust_mm.data.corruption_manifest",
+          "path": "src/robust_mm/data/corruption_manifest.py",
+          "available": true,
+          "git_sha256": "dd643658c388afef561cc47e6df992dc4b3f66f6e7985ec581d4b2549554698e"
+        },
+        {
+          "module": "robust_mm.data.fashion",
+          "path": "src/robust_mm/data/fashion.py",
+          "available": true,
+          "git_sha256": "ae252a39bfc98cb85cd3ad45d7b047302df9b26bb85dd6c3c62e731033ad53d0"
+        },
+        {
+          "module": "robust_mm.data.mmimdb",
+          "path": "src/robust_mm/data/mmimdb.py",
+          "available": true,
+          "git_sha256": "18d3750c5a3e0c0714d2dfb6f506cdd538e462e1c61eafdfc061f92c60e59a90"
+        },
+        {
+          "module": "robust_mm.data.n24news",
+          "path": "src/robust_mm/data/n24news.py",
+          "available": true,
+          "git_sha256": "4c73f394c05ad9f2819b924c4409716ff8c3a415afa94f5444b52d7e74adbc98"
+        }
+      ],
+      "external_import_roots": [],
+      "literal_source_and_config_references": []
+    },
+    {
+      "path": "scripts/extract_embeddings.py",
+      "internal_imports": [
+        {
+          "module": "robust_mm.config.paths",
+          "path": "src/robust_mm/config/paths.py",
+          "available": true,
+          "git_sha256": "4ec2e81b6e5a5924dd1a7101c3b4cddb94d0e569b30d636a4d1e82217b4979f7"
+        },
+        {
+          "module": "robust_mm.data.corruption_manifest",
+          "path": "src/robust_mm/data/corruption_manifest.py",
+          "available": true,
+          "git_sha256": "dd643658c388afef561cc47e6df992dc4b3f66f6e7985ec581d4b2549554698e"
+        },
+        {
+          "module": "robust_mm.data.fashion",
+          "path": "src/robust_mm/data/fashion.py",
+          "available": true,
+          "git_sha256": "ae252a39bfc98cb85cd3ad45d7b047302df9b26bb85dd6c3c62e731033ad53d0"
+        },
+        {
+          "module": "robust_mm.data.mmimdb",
+          "path": "src/robust_mm/data/mmimdb.py",
+          "available": true,
+          "git_sha256": "18d3750c5a3e0c0714d2dfb6f506cdd538e462e1c61eafdfc061f92c60e59a90"
+        },
+        {
+          "module": "robust_mm.data.n24news",
+          "path": "src/robust_mm/data/n24news.py",
+          "available": true,
+          "git_sha256": "4c73f394c05ad9f2819b924c4409716ff8c3a415afa94f5444b52d7e74adbc98"
+        },
+        {
+          "module": "robust_mm.encoders.extract",
+          "path": "src/robust_mm/encoders/extract.py",
+          "available": true,
+          "git_sha256": "6cad9d376b56e3fba9c9e8e1fbe0151e7596e047fc073cdfecac455a06da2394"
+        },
+        {
+          "module": "robust_mm.encoders.image_encoder",
+          "path": "src/robust_mm/encoders/image_encoder.py",
+          "available": true,
+          "git_sha256": "fdb57c07c1bae2bd70ddd6634a50f9d035d22517c9e7cdf8ef885837f1cdad69"
+        },
+        {
+          "module": "robust_mm.encoders.text_encoder",
+          "path": "src/robust_mm/encoders/text_encoder.py",
+          "available": true,
+          "git_sha256": "df6ea05ee3e24818e4852077d4c06da0702d077128715e1d4df8c04823cf7f1c"
+        }
+      ],
+      "external_import_roots": [
+        "torch"
+      ],
+      "literal_source_and_config_references": []
+    },
+    {
+      "path": "scripts/prepare_fashion.py",
+      "internal_imports": [
+        {
+          "module": "robust_mm.data.fashion",
+          "path": "src/robust_mm/data/fashion.py",
+          "available": true,
+          "git_sha256": "ae252a39bfc98cb85cd3ad45d7b047302df9b26bb85dd6c3c62e731033ad53d0"
+        }
+      ],
+      "external_import_roots": [],
+      "literal_source_and_config_references": []
+    },
+    {
+      "path": "scripts/prepare_mmimdb.py",
+      "internal_imports": [
+        {
+          "module": "robust_mm.data.mmimdb",
+          "path": "src/robust_mm/data/mmimdb.py",
+          "available": true,
+          "git_sha256": "18d3750c5a3e0c0714d2dfb6f506cdd538e462e1c61eafdfc061f92c60e59a90"
+        }
+      ],
+      "external_import_roots": [],
+      "literal_source_and_config_references": []
+    },
+    {
+      "path": "scripts/prepare_n24news.py",
+      "internal_imports": [
+        {
+          "module": "robust_mm.data.n24news",
+          "path": "src/robust_mm/data/n24news.py",
+          "available": true,
+          "git_sha256": "4c73f394c05ad9f2819b924c4409716ff8c3a415afa94f5444b52d7e74adbc98"
+        }
+      ],
+      "external_import_roots": [],
+      "literal_source_and_config_references": []
+    },
+    {
+      "path": "src/robust_mm/__init__.py",
+      "internal_imports": [],
+      "external_import_roots": [],
+      "literal_source_and_config_references": []
+    },
+    {
+      "path": "src/robust_mm/config/__init__.py",
+      "internal_imports": [],
+      "external_import_roots": [],
+      "literal_source_and_config_references": []
+    },
+    {
+      "path": "src/robust_mm/config/loader.py",
+      "internal_imports": [
+        {
+          "module": "robust_mm.config.schema",
+          "path": "src/robust_mm/config/schema.py",
+          "available": true,
+          "git_sha256": "256579aa7128e151f3acadfc65be2097733b48c1b03ba74b47e5da30d3e58bff"
+        }
+      ],
+      "external_import_roots": [
+        "yaml"
+      ],
+      "literal_source_and_config_references": []
+    },
+    {
+      "path": "src/robust_mm/config/paths.py",
+      "internal_imports": [],
+      "external_import_roots": [],
+      "literal_source_and_config_references": []
+    },
+    {
+      "path": "src/robust_mm/config/schema.py",
+      "internal_imports": [],
+      "external_import_roots": [],
+      "literal_source_and_config_references": []
+    },
+    {
+      "path": "src/robust_mm/data/__init__.py",
+      "internal_imports": [],
+      "external_import_roots": [],
+      "literal_source_and_config_references": []
+    },
+    {
+      "path": "src/robust_mm/data/conflict.py",
+      "internal_imports": [
+        {
+          "module": "robust_mm.data.schema",
+          "path": "src/robust_mm/data/schema.py",
+          "available": true,
+          "git_sha256": "833608134eb6a2897581b6f5b54c907ac01ab2d1fca9daad2c616b141949ace0"
+        }
+      ],
+      "external_import_roots": [],
+      "literal_source_and_config_references": []
+    },
+    {
+      "path": "src/robust_mm/data/corruption_manifest.py",
+      "internal_imports": [
+        {
+          "module": "robust_mm.data.conflict",
+          "path": "src/robust_mm/data/conflict.py",
+          "available": true,
+          "git_sha256": "c68106bd94e8d33b7fe3e1ff4b665338e2e48d0875d0fb8abc2d5f6f7c5b4ed2"
+        },
+        {
+          "module": "robust_mm.data.image_corruptions",
+          "path": "src/robust_mm/data/image_corruptions.py",
+          "available": true,
+          "git_sha256": "1265c89b89c7d2f10790dc959d9b80ef3c9090004c2c80ae67dcb8c2706ca4ae"
+        },
+        {
+          "module": "robust_mm.data.text_corruptions",
+          "path": "src/robust_mm/data/text_corruptions.py",
+          "available": true,
+          "git_sha256": "2cd43980709afafebf02472715c095e3a9606935101fe6a199423707c00be5ab"
+        }
+      ],
+      "external_import_roots": [],
+      "literal_source_and_config_references": []
+    },
+    {
+      "path": "src/robust_mm/data/fashion.py",
+      "internal_imports": [
+        {
+          "module": "robust_mm.config.paths",
+          "path": "src/robust_mm/config/paths.py",
+          "available": true,
+          "git_sha256": "4ec2e81b6e5a5924dd1a7101c3b4cddb94d0e569b30d636a4d1e82217b4979f7"
+        },
+        {
+          "module": "robust_mm.data.schema",
+          "path": "src/robust_mm/data/schema.py",
+          "available": true,
+          "git_sha256": "833608134eb6a2897581b6f5b54c907ac01ab2d1fca9daad2c616b141949ace0"
+        },
+        {
+          "module": "robust_mm.data.transforms",
+          "path": "src/robust_mm/data/transforms.py",
+          "available": true,
+          "git_sha256": "e0accb33ae468a47bbb7d1e47d4a26441fe79d4086e6d49029b43bcde98a603a"
+        }
+      ],
+      "external_import_roots": [
+        "PIL",
+        "pyarrow"
+      ],
+      "literal_source_and_config_references": []
+    },
+    {
+      "path": "src/robust_mm/data/image_corruptions.py",
+      "internal_imports": [
+        {
+          "module": "robust_mm.config.paths",
+          "path": "src/robust_mm/config/paths.py",
+          "available": true,
+          "git_sha256": "4ec2e81b6e5a5924dd1a7101c3b4cddb94d0e569b30d636a4d1e82217b4979f7"
+        }
+      ],
+      "external_import_roots": [
+        "PIL",
+        "numpy",
+        "torch",
+        "yaml"
+      ],
+      "literal_source_and_config_references": []
+    },
+    {
+      "path": "src/robust_mm/data/missingness.py",
+      "internal_imports": [],
+      "external_import_roots": [
+        "torch"
+      ],
+      "literal_source_and_config_references": []
+    },
+    {
+      "path": "src/robust_mm/data/mmimdb.py",
+      "internal_imports": [
+        {
+          "module": "robust_mm.config.paths",
+          "path": "src/robust_mm/config/paths.py",
+          "available": true,
+          "git_sha256": "4ec2e81b6e5a5924dd1a7101c3b4cddb94d0e569b30d636a4d1e82217b4979f7"
+        },
+        {
+          "module": "robust_mm.data.schema",
+          "path": "src/robust_mm/data/schema.py",
+          "available": true,
+          "git_sha256": "833608134eb6a2897581b6f5b54c907ac01ab2d1fca9daad2c616b141949ace0"
+        },
+        {
+          "module": "robust_mm.data.transforms",
+          "path": "src/robust_mm/data/transforms.py",
+          "available": true,
+          "git_sha256": "e0accb33ae468a47bbb7d1e47d4a26441fe79d4086e6d49029b43bcde98a603a"
+        }
+      ],
+      "external_import_roots": [
+        "PIL",
+        "pyarrow"
+      ],
+      "literal_source_and_config_references": []
+    },
+    {
+      "path": "src/robust_mm/data/n24news.py",
+      "internal_imports": [
+        {
+          "module": "robust_mm.config.paths",
+          "path": "src/robust_mm/config/paths.py",
+          "available": true,
+          "git_sha256": "4ec2e81b6e5a5924dd1a7101c3b4cddb94d0e569b30d636a4d1e82217b4979f7"
+        },
+        {
+          "module": "robust_mm.data.schema",
+          "path": "src/robust_mm/data/schema.py",
+          "available": true,
+          "git_sha256": "833608134eb6a2897581b6f5b54c907ac01ab2d1fca9daad2c616b141949ace0"
+        },
+        {
+          "module": "robust_mm.data.transforms",
+          "path": "src/robust_mm/data/transforms.py",
+          "available": true,
+          "git_sha256": "e0accb33ae468a47bbb7d1e47d4a26441fe79d4086e6d49029b43bcde98a603a"
+        }
+      ],
+      "external_import_roots": [
+        "PIL",
+        "pyarrow"
+      ],
+      "literal_source_and_config_references": []
+    },
+    {
+      "path": "src/robust_mm/data/registry.py",
+      "internal_imports": [
+        {
+          "module": "robust_mm.data.schema",
+          "path": "src/robust_mm/data/schema.py",
+          "available": true,
+          "git_sha256": "833608134eb6a2897581b6f5b54c907ac01ab2d1fca9daad2c616b141949ace0"
+        }
+      ],
+      "external_import_roots": [],
+      "literal_source_and_config_references": []
+    },
+    {
+      "path": "src/robust_mm/data/schema.py",
+      "internal_imports": [],
+      "external_import_roots": [
+        "torch"
+      ],
+      "literal_source_and_config_references": []
+    },
+    {
+      "path": "src/robust_mm/data/text_corruptions.py",
+      "internal_imports": [
+        {
+          "module": "robust_mm.config.paths",
+          "path": "src/robust_mm/config/paths.py",
+          "available": true,
+          "git_sha256": "4ec2e81b6e5a5924dd1a7101c3b4cddb94d0e569b30d636a4d1e82217b4979f7"
+        }
+      ],
+      "external_import_roots": [
+        "numpy",
+        "yaml"
+      ],
+      "literal_source_and_config_references": []
+    },
+    {
+      "path": "src/robust_mm/data/transforms.py",
+      "internal_imports": [],
+      "external_import_roots": [
+        "PIL",
+        "torchvision"
+      ],
+      "literal_source_and_config_references": []
+    },
+    {
+      "path": "src/robust_mm/encoders/__init__.py",
+      "internal_imports": [],
+      "external_import_roots": [],
+      "literal_source_and_config_references": []
+    },
+    {
+      "path": "src/robust_mm/encoders/cache.py",
+      "internal_imports": [
+        {
+          "module": "robust_mm.config.paths",
+          "path": "src/robust_mm/config/paths.py",
+          "available": true,
+          "git_sha256": "4ec2e81b6e5a5924dd1a7101c3b4cddb94d0e569b30d636a4d1e82217b4979f7"
+        }
+      ],
+      "external_import_roots": [
+        "torch"
+      ],
+      "literal_source_and_config_references": []
+    },
+    {
+      "path": "src/robust_mm/encoders/extract.py",
+      "internal_imports": [
+        {
+          "module": "robust_mm.config.paths",
+          "path": "src/robust_mm/config/paths.py",
+          "available": true,
+          "git_sha256": "4ec2e81b6e5a5924dd1a7101c3b4cddb94d0e569b30d636a4d1e82217b4979f7"
+        },
+        {
+          "module": "robust_mm.data.corruption_manifest",
+          "path": "src/robust_mm/data/corruption_manifest.py",
+          "available": true,
+          "git_sha256": "dd643658c388afef561cc47e6df992dc4b3f66f6e7985ec581d4b2549554698e"
+        },
+        {
+          "module": "robust_mm.data.image_corruptions",
+          "path": "src/robust_mm/data/image_corruptions.py",
+          "available": true,
+          "git_sha256": "1265c89b89c7d2f10790dc959d9b80ef3c9090004c2c80ae67dcb8c2706ca4ae"
+        },
+        {
+          "module": "robust_mm.data.schema",
+          "path": "src/robust_mm/data/schema.py",
+          "available": true,
+          "git_sha256": "833608134eb6a2897581b6f5b54c907ac01ab2d1fca9daad2c616b141949ace0"
+        },
+        {
+          "module": "robust_mm.data.text_corruptions",
+          "path": "src/robust_mm/data/text_corruptions.py",
+          "available": true,
+          "git_sha256": "2cd43980709afafebf02472715c095e3a9606935101fe6a199423707c00be5ab"
+        },
+        {
+          "module": "robust_mm.data.transforms",
+          "path": "src/robust_mm/data/transforms.py",
+          "available": true,
+          "git_sha256": "e0accb33ae468a47bbb7d1e47d4a26441fe79d4086e6d49029b43bcde98a603a"
+        },
+        {
+          "module": "robust_mm.encoders.cache",
+          "path": "src/robust_mm/encoders/cache.py",
+          "available": true,
+          "git_sha256": "b093cdbb89b8139f08bf6535ca3ae60817168186f5ca51816968bdd169381fb8"
+        }
+      ],
+      "external_import_roots": [
+        "PIL",
+        "torch"
+      ],
+      "literal_source_and_config_references": []
+    },
+    {
+      "path": "src/robust_mm/encoders/image_encoder.py",
+      "internal_imports": [
+        {
+          "module": "robust_mm.data.transforms",
+          "path": "src/robust_mm/data/transforms.py",
+          "available": true,
+          "git_sha256": "e0accb33ae468a47bbb7d1e47d4a26441fe79d4086e6d49029b43bcde98a603a"
+        }
+      ],
+      "external_import_roots": [
+        "torch",
+        "torchvision"
+      ],
+      "literal_source_and_config_references": []
+    },
+    {
+      "path": "src/robust_mm/encoders/text_encoder.py",
+      "internal_imports": [],
+      "external_import_roots": [
+        "tokenizers",
+        "torch",
+        "transformers"
+      ],
+      "literal_source_and_config_references": []
+    },
+    {
+      "path": "src/robust_mm/evaluation/__init__.py",
+      "internal_imports": [],
+      "external_import_roots": [],
+      "literal_source_and_config_references": []
+    },
+    {
+      "path": "src/robust_mm/evaluation/calibration.py",
+      "internal_imports": [
+        {
+          "module": "robust_mm.data.schema",
+          "path": "src/robust_mm/data/schema.py",
+          "available": true,
+          "git_sha256": "833608134eb6a2897581b6f5b54c907ac01ab2d1fca9daad2c616b141949ace0"
+        },
+        {
+          "module": "robust_mm.models.unimodal",
+          "path": "src/robust_mm/models/unimodal.py",
+          "available": true,
+          "git_sha256": "a4f45df77067b68cadf8cb1605e89a133cf4268965aa9a8f1fd7624c9a82ec7d"
+        },
+        {
+          "module": "robust_mm.training.roles",
+          "path": "src/robust_mm/training/roles.py",
+          "available": true,
+          "git_sha256": "6dbf0dc9a34f6920911b574f4374dde94aa6dbbd2a465f941b52c7b674eeeba4"
+        }
+      ],
+      "external_import_roots": [
+        "torch"
+      ],
+      "literal_source_and_config_references": []
+    },
+    {
+      "path": "src/robust_mm/evaluation/contribution.py",
+      "internal_imports": [
+        {
+          "module": "robust_mm.data.schema",
+          "path": "src/robust_mm/data/schema.py",
+          "available": true,
+          "git_sha256": "833608134eb6a2897581b6f5b54c907ac01ab2d1fca9daad2c616b141949ace0"
+        }
+      ],
+      "external_import_roots": [
+        "torch"
+      ],
+      "literal_source_and_config_references": []
+    },
+    {
+      "path": "src/robust_mm/evaluation/robustness.py",
+      "internal_imports": [
+        {
+          "module": "robust_mm.data.corruption_manifest",
+          "path": "src/robust_mm/data/corruption_manifest.py",
+          "available": true,
+          "git_sha256": "dd643658c388afef561cc47e6df992dc4b3f66f6e7985ec581d4b2549554698e"
+        }
+      ],
+      "external_import_roots": [],
+      "literal_source_and_config_references": []
+    },
+    {
+      "path": "src/robust_mm/evaluation/task_metrics.py",
+      "internal_imports": [],
+      "external_import_roots": [
+        "numpy",
+        "sklearn"
+      ],
+      "literal_source_and_config_references": []
+    },
+    {
+      "path": "src/robust_mm/models/__init__.py",
+      "internal_imports": [],
+      "external_import_roots": [],
+      "literal_source_and_config_references": []
+    },
+    {
+      "path": "src/robust_mm/models/adaptive_features.py",
+      "internal_imports": [
+        {
+          "module": "robust_mm.evaluation",
+          "path": "src/robust_mm/evaluation/__init__.py",
+          "available": true,
+          "git_sha256": "cdc1915de18eb46c19dea4bf8b3bc92433c0db0a32cd4e2ad5144b07216d8aff"
+        },
+        {
+          "module": "robust_mm.evaluation.calibration",
+          "path": "src/robust_mm/evaluation/calibration.py",
+          "available": true,
+          "git_sha256": "0d0654713fccb05d2ddc8d643e7862f5e542b638a72bcf4accdd9fc9eba7fa1d"
+        }
+      ],
+      "external_import_roots": [
+        "torch"
+      ],
+      "literal_source_and_config_references": []
+    },
+    {
+      "path": "src/robust_mm/models/early_fusion.py",
+      "internal_imports": [
+        {
+          "module": "robust_mm.data.missingness",
+          "path": "src/robust_mm/data/missingness.py",
+          "available": true,
+          "git_sha256": "6c4eac926d97acdbf27b5bdaee1ddefe62f34133ba01390db14f78f58ca0f1fa"
+        },
+        {
+          "module": "robust_mm.data.schema",
+          "path": "src/robust_mm/data/schema.py",
+          "available": true,
+          "git_sha256": "833608134eb6a2897581b6f5b54c907ac01ab2d1fca9daad2c616b141949ace0"
+        },
+        {
+          "module": "robust_mm.encoders.image_encoder",
+          "path": "src/robust_mm/encoders/image_encoder.py",
+          "available": true,
+          "git_sha256": "fdb57c07c1bae2bd70ddd6634a50f9d035d22517c9e7cdf8ef885837f1cdad69"
+        },
+        {
+          "module": "robust_mm.encoders.text_encoder",
+          "path": "src/robust_mm/encoders/text_encoder.py",
+          "available": true,
+          "git_sha256": "df6ea05ee3e24818e4852077d4c06da0702d077128715e1d4df8c04823cf7f1c"
+        },
+        {
+          "module": "robust_mm.evaluation.task_metrics",
+          "path": "src/robust_mm/evaluation/task_metrics.py",
+          "available": true,
+          "git_sha256": "e94c4b0e837fef4121cdaa13d44420c2f3c1d6fdd0082fa34853cac9d3a5186b"
+        }
+      ],
+      "external_import_roots": [
+        "torch",
+        "yaml"
+      ],
+      "literal_source_and_config_references": []
+    },
+    {
+      "path": "src/robust_mm/models/entropy_weighted.py",
+      "internal_imports": [
+        {
+          "module": "robust_mm.data.schema",
+          "path": "src/robust_mm/data/schema.py",
+          "available": true,
+          "git_sha256": "833608134eb6a2897581b6f5b54c907ac01ab2d1fca9daad2c616b141949ace0"
+        },
+        {
+          "module": "robust_mm.evaluation.calibration",
+          "path": "src/robust_mm/evaluation/calibration.py",
+          "available": true,
+          "git_sha256": "0d0654713fccb05d2ddc8d643e7862f5e542b638a72bcf4accdd9fc9eba7fa1d"
+        },
+        {
+          "module": "robust_mm.models.unimodal",
+          "path": "src/robust_mm/models/unimodal.py",
+          "available": true,
+          "git_sha256": "a4f45df77067b68cadf8cb1605e89a133cf4268965aa9a8f1fd7624c9a82ec7d"
+        }
+      ],
+      "external_import_roots": [
+        "torch",
+        "yaml"
+      ],
+      "literal_source_and_config_references": []
+    },
+    {
+      "path": "src/robust_mm/models/gmu.py",
+      "internal_imports": [
+        {
+          "module": "robust_mm.data.missingness",
+          "path": "src/robust_mm/data/missingness.py",
+          "available": true,
+          "git_sha256": "6c4eac926d97acdbf27b5bdaee1ddefe62f34133ba01390db14f78f58ca0f1fa"
+        },
+        {
+          "module": "robust_mm.data.schema",
+          "path": "src/robust_mm/data/schema.py",
+          "available": true,
+          "git_sha256": "833608134eb6a2897581b6f5b54c907ac01ab2d1fca9daad2c616b141949ace0"
+        },
+        {
+          "module": "robust_mm.models.unimodal",
+          "path": "src/robust_mm/models/unimodal.py",
+          "available": true,
+          "git_sha256": "a4f45df77067b68cadf8cb1605e89a133cf4268965aa9a8f1fd7624c9a82ec7d"
+        }
+      ],
+      "external_import_roots": [
+        "torch",
+        "yaml"
+      ],
+      "literal_source_and_config_references": []
+    },
+    {
+      "path": "src/robust_mm/models/late_fusion.py",
+      "internal_imports": [
+        {
+          "module": "robust_mm.data.schema",
+          "path": "src/robust_mm/data/schema.py",
+          "available": true,
+          "git_sha256": "833608134eb6a2897581b6f5b54c907ac01ab2d1fca9daad2c616b141949ace0"
+        },
+        {
+          "module": "robust_mm.models.unimodal",
+          "path": "src/robust_mm/models/unimodal.py",
+          "available": true,
+          "git_sha256": "a4f45df77067b68cadf8cb1605e89a133cf4268965aa9a8f1fd7624c9a82ec7d"
+        }
+      ],
+      "external_import_roots": [
+        "torch",
+        "yaml"
+      ],
+      "literal_source_and_config_references": []
+    },
+    {
+      "path": "src/robust_mm/models/unimodal.py",
+      "internal_imports": [
+        {
+          "module": "robust_mm.data.schema",
+          "path": "src/robust_mm/data/schema.py",
+          "available": true,
+          "git_sha256": "833608134eb6a2897581b6f5b54c907ac01ab2d1fca9daad2c616b141949ace0"
+        },
+        {
+          "module": "robust_mm.encoders.image_encoder",
+          "path": "src/robust_mm/encoders/image_encoder.py",
+          "available": true,
+          "git_sha256": "fdb57c07c1bae2bd70ddd6634a50f9d035d22517c9e7cdf8ef885837f1cdad69"
+        },
+        {
+          "module": "robust_mm.encoders.text_encoder",
+          "path": "src/robust_mm/encoders/text_encoder.py",
+          "available": true,
+          "git_sha256": "df6ea05ee3e24818e4852077d4c06da0702d077128715e1d4df8c04823cf7f1c"
+        },
+        {
+          "module": "robust_mm.evaluation.task_metrics",
+          "path": "src/robust_mm/evaluation/task_metrics.py",
+          "available": true,
+          "git_sha256": "e94c4b0e837fef4121cdaa13d44420c2f3c1d6fdd0082fa34853cac9d3a5186b"
+        }
+      ],
+      "external_import_roots": [
+        "torch",
+        "yaml"
+      ],
+      "literal_source_and_config_references": []
+    },
+    {
+      "path": "src/robust_mm/training/__init__.py",
+      "internal_imports": [],
+      "external_import_roots": [],
+      "literal_source_and_config_references": []
+    },
+    {
+      "path": "src/robust_mm/training/checkpoints.py",
+      "internal_imports": [
+        {
+          "module": "robust_mm.config.loader",
+          "path": "src/robust_mm/config/loader.py",
+          "available": true,
+          "git_sha256": "8b0fdef288b6825d5dad6f6a34b45681457c15628725a4ece48fc4863251bab9"
+        },
+        {
+          "module": "robust_mm.config.schema",
+          "path": "src/robust_mm/config/schema.py",
+          "available": true,
+          "git_sha256": "256579aa7128e151f3acadfc65be2097733b48c1b03ba74b47e5da30d3e58bff"
+        },
+        {
+          "module": "robust_mm.training.run_registry",
+          "path": "src/robust_mm/training/run_registry.py",
+          "available": true,
+          "git_sha256": "755df93241f6ae053e619740cfc215ebb73fddb7c82cbf98d96e4fab685e694f"
+        }
+      ],
+      "external_import_roots": [
+        "numpy",
+        "torch"
+      ],
+      "literal_source_and_config_references": []
+    },
+    {
+      "path": "src/robust_mm/training/regimes.py",
+      "internal_imports": [
+        {
+          "module": "robust_mm.config.paths",
+          "path": "src/robust_mm/config/paths.py",
+          "available": true,
+          "git_sha256": "4ec2e81b6e5a5924dd1a7101c3b4cddb94d0e569b30d636a4d1e82217b4979f7"
+        },
+        {
+          "module": "robust_mm.data.image_corruptions",
+          "path": "src/robust_mm/data/image_corruptions.py",
+          "available": true,
+          "git_sha256": "1265c89b89c7d2f10790dc959d9b80ef3c9090004c2c80ae67dcb8c2706ca4ae"
+        },
+        {
+          "module": "robust_mm.data.text_corruptions",
+          "path": "src/robust_mm/data/text_corruptions.py",
+          "available": true,
+          "git_sha256": "2cd43980709afafebf02472715c095e3a9606935101fe6a199423707c00be5ab"
+        }
+      ],
+      "external_import_roots": [
+        "yaml"
+      ],
+      "literal_source_and_config_references": []
+    },
+    {
+      "path": "src/robust_mm/training/roles.py",
+      "internal_imports": [],
+      "external_import_roots": [],
+      "literal_source_and_config_references": []
+    },
+    {
+      "path": "src/robust_mm/training/run_registry.py",
+      "internal_imports": [
+        {
+          "module": "robust_mm.config.loader",
+          "path": "src/robust_mm/config/loader.py",
+          "available": true,
+          "git_sha256": "8b0fdef288b6825d5dad6f6a34b45681457c15628725a4ece48fc4863251bab9"
+        },
+        {
+          "module": "robust_mm.config.paths",
+          "path": "src/robust_mm/config/paths.py",
+          "available": true,
+          "git_sha256": "4ec2e81b6e5a5924dd1a7101c3b4cddb94d0e569b30d636a4d1e82217b4979f7"
+        },
+        {
+          "module": "robust_mm.config.schema",
+          "path": "src/robust_mm/config/schema.py",
+          "available": true,
+          "git_sha256": "256579aa7128e151f3acadfc65be2097733b48c1b03ba74b47e5da30d3e58bff"
+        }
+      ],
+      "external_import_roots": [
+        "yaml"
+      ],
+      "literal_source_and_config_references": []
+    },
+    {
+      "path": "src/robust_mm/training/trainer.py",
+      "internal_imports": [
+        {
+          "module": "robust_mm.config.schema",
+          "path": "src/robust_mm/config/schema.py",
+          "available": true,
+          "git_sha256": "256579aa7128e151f3acadfc65be2097733b48c1b03ba74b47e5da30d3e58bff"
+        },
+        {
+          "module": "robust_mm.evaluation.task_metrics",
+          "path": "src/robust_mm/evaluation/task_metrics.py",
+          "available": true,
+          "git_sha256": "e94c4b0e837fef4121cdaa13d44420c2f3c1d6fdd0082fa34853cac9d3a5186b"
+        },
+        {
+          "module": "robust_mm.training.checkpoints",
+          "path": "src/robust_mm/training/checkpoints.py",
+          "available": true,
+          "git_sha256": "3d88d0f7401d18d8f742e6d5e604b3ea08763948b58478c761540c849c3a681b"
+        },
+        {
+          "module": "robust_mm.training.roles",
+          "path": "src/robust_mm/training/roles.py",
+          "available": true,
+          "git_sha256": "6dbf0dc9a34f6920911b574f4374dde94aa6dbbd2a465f941b52c7b674eeeba4"
+        },
+        {
+          "module": "robust_mm.training.run_registry",
+          "path": "src/robust_mm/training/run_registry.py",
+          "available": true,
+          "git_sha256": "755df93241f6ae053e619740cfc215ebb73fddb7c82cbf98d96e4fab685e694f"
+        }
+      ],
+      "external_import_roots": [
+        "numpy",
+        "pandas",
+        "torch"
+      ],
+      "literal_source_and_config_references": []
+    },
+    {
+      "path": "tests/data/test_fashion_split.py",
+      "internal_imports": [],
+      "external_import_roots": [],
+      "literal_source_and_config_references": []
+    },
+    {
+      "path": "tests/data/test_mmimdb_split.py",
+      "internal_imports": [],
+      "external_import_roots": [],
+      "literal_source_and_config_references": []
+    }
+  ],
+  "dynamic_and_source_contract_edges": {
+    "training canonicalization": [
+      "results/final_h1_h3/packet062b/packet062b_training.py",
+      "results/final_h1_h3/packet062b/packet062b_cache_production.py"
+    ],
+    "cache preparation": [
+      "results/final_h1_h3/packet062b/packet062b_cache_production.py",
+      "results/final_training_resources/packet060a_production.py"
+    ],
+    "validation construction": [
+      "results/final_h1_h3/packet062b/packet062b_validation.py",
+      "results/final_h1_h3/packet062b/packet062b_training.py"
+    ],
+    "validation stress helper": [
+      "results/final_h1_h3/packet062b/packet062b_validation.py",
+      "results/stress_tests/packet049_validation_driver.py"
+    ],
+    "test selection helper": [
+      "results/final_h1_h3/packet062b/packet062b_heldout.py",
+      "results/final_h1_h3/packet062b/packet062b_validation.py"
+    ],
+    "test stress helper": [
+      "results/final_h1_h3/packet062b/packet062b_heldout.py",
+      "results/stress_tests/packet049_validation_driver.py"
+    ],
+    "trainer source contract (file identity)": [
+      "results/final_h1_h3/packet062b/packet062b_training.py",
+      "results/final_seed_producers/packet059b_production.py"
+    ]
+  },
+  "settings": {
+    "clean fits": "configs/experiments/clean_fusion_{dataset}_{architecture}.yaml",
+    "robust fits": "configs/experiments/regime_fusion_{dataset}_robust_mixed_quality.yaml",
+    "clean Late reuse": "configs/experiments/clean_fusion_{dataset}_late_fusion.yaml",
+    "models": "configs/models/{early_fusion,late_fusion,gmu}.yaml",
+    "datasets": [
+      "fashion",
+      "mmimdb",
+      "n24news"
+    ],
+    "final_seeds": [
+      101,
+      211,
+      307,
+      401,
+      503
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+alignment_intervention: false
+alignment_lambda: 0.0
+batch_size: 64
+checkpoint_policy:
+  last_every_epochs: 1
+  periodic_every_epochs: 5
+  save_best: true
+corruption_manifest: null
+dataset: fashion
+epochs: 20
+fitting_role: head_fit
+label_map_artifact_sha256: null
+label_map_identity_sha256: null
+learning_rate: 0.0001
+model_name: unimodal_text
+optimizer: adamw
+population_artifact_sha256: null
+population_identity_sha256: null
+processed_logical_sha256: null
+processed_protocol_sha256: null
+project_split_artifact_sha256: null
+project_split_identity_sha256: null
+projection_dim: 256
+raw_manifest_sha256: null
+role_manifest: results/runs/role_manifests/fashion_production_roles_v1.json
+role_manifest_sha256: 753197b41fe7fe059377d75d3fb89f7087f9f231c71e3a4f3749b5840692805f
+scheduler: cosine
+seed: 17
+split_manifest: manifests/splits/fashion_split.csv
+training_regime: clean

@@ -1,0 +1,225 @@
+schema:
+  name: packet060_final_principal_matrix
+  version: 1
+state: frozen
+owner: PACKET_060
+authority:
+  path: thesis_task_packets_2026-08-30/packets/PACKET_060_freeze_the_final_principal_experiment_matrix.md
+  sha256: 2e361838383759f615094130fe1203f6ffa8fc9a9c8306e7b77711f8c6b0ce1b
+freeze_manifest: research_data/source_manifest/final_experiment_freeze.json
+
+final_seeds:
+  identity: final-principal-seeds-v1
+  ordered_values: [101, 211, 307, 401, 503]
+  sha256: c7fd75e87e24459ce91b55a50c8a2e7a4c0ce3c0986dc8e80126d69e52a29750
+  substitution_forbidden: true
+  development_seed_fallback_forbidden: [17, 23, 42]
+
+stress_suite:
+  identity: packet049-canonical-stress-matrix-v1
+  definition_sha256: bfdddcab05133832fc05319f87f835643518914debf304269024305c35c81952
+  ordered_conditions:
+    - clean
+    - missing_image
+    - missing_text
+    - gaussian_noise_mild
+    - gaussian_noise_medium
+    - gaussian_noise_severe
+    - gaussian_blur_mild
+    - gaussian_blur_medium
+    - gaussian_blur_severe
+    - jpeg_mild
+    - jpeg_medium
+    - jpeg_severe
+    - token_deletion_mild
+    - token_deletion_medium
+    - token_deletion_severe
+    - truncation_mild
+    - truncation_medium
+    - truncation_severe
+    - wrong_image
+    - wrong_text
+    - combined_medium
+
+adaptive_contract:
+  architecture: full_adaptive_fusion
+  feature_schema_id: adaptive-gate-features-v1
+  feature_schema_sha256: a8a560d0b21ea4990ae8843fa5dd4b336cd96739618673e529483919976a569f
+  feature_width: 5
+  ordered_features: [r_image, r_text, predictive_disagreement, m_image, m_text]
+  feature_mask: full
+  feature_mask_sha256: 51ae8fa57e226e9ed544401c355688643cfe03d912333b4d2d7ffcbb912d30f0
+  packet056_authority_sha256: 2af9a634750467367825ba203fdbda24827dfed0faf9da63ab26827aab737fac
+  developmental_manifest_fallback_forbidden:
+    path: results/runs/packet056_adaptive_feature_producers.json
+    sha256: 6525e06406e33cfd2cfa64d0856d5150b6fb1cb922b9ad0685e548f2f61111f0
+  final_seed_producer_manifest:
+    path: results/final_seed_producers/final_seed_adaptive_feature_producers.json
+    sha256: 5c8313111497013fc67b238e0451ae3da93e5e701c4cb67c5a27eab410e5ee59
+    rows_required: 30
+    exact_dataset_seed_lookup: true
+    identical_pair_for_adaptive_and_comparator: true
+  missing_semantics: zero-with-authoritative-availability-v1
+  gate:
+    topology: Linear(5,32,bias=True)-ReLU-Linear(32,2,bias=True)
+    availability_normalization: masked_softmax_over_available_modalities
+  classifier:
+    topology: Linear(512,256,bias=True)-ReLU-Linear(256,C,bias=True)
+
+shared_training_contract:
+  fitting_role: gate_fit
+  upstream_pathway_fitting_role: head_fit
+  upstream_temperature_fitting_role: temperature_fit
+  batch_protocol: packet057-gate-fit-batches-v1
+  batch_size: 64
+  validation_batch_size: 256
+  optimizer: {name: AdamW, learning_rate: 0.0001, weight_decay: 0.01, betas: [0.9, 0.999], eps: 1.0e-8, amsgrad: false}
+  scheduler: {name: CosineAnnealingLR, t_max: 20, eta_min: 0.0}
+  max_epochs: 20
+  patience: 5
+  min_delta: 0.0
+  improvement_rule: metric > best_metric + 0.0
+  checkpoint_cadence_epochs: [5, 10, 15, 20]
+  drop_last: false
+  mixed_precision: false
+  mmimdb_threshold:
+    grid: [0.3, 0.4, 0.5, 0.6, 0.7]
+    selection_split: validation
+    metric: macro_f1
+    exact_tie: earliest_grid_value
+    bind_to_best_epoch: true
+
+datasets:
+  fashion:
+    task: multiclass
+    primary_metric: macro_f1
+    selected_regime: modality_dropout
+    adaptive_validation_score: 0.9080207465480314
+    principal_comparator:
+      architecture: Late
+      implementation: matched_late
+      protocol_variant: h4-matched-control-v1
+      validation_score: 0.9203675727636519
+      trainable_fusion_component: false
+    secondary_early_reference:
+      status: developmental_descriptive_only
+      adds_confirmatory_holm_comparison: false
+    arms:
+      - id: adaptive_full
+        learned: true
+        seeds: [101, 211, 307, 401, 503]
+      - id: matched_late
+        learned: false
+        seeds: [101, 211, 307, 401, 503]
+  mmimdb:
+    task: multilabel
+    primary_metric: macro_f1
+    selected_regime: modality_dropout
+    adaptive_validation_score: 0.9108320088227516
+    principal_comparator:
+      architecture: Early
+      implementation: matched_early
+      protocol_variant: h4-matched-control-v1
+      validation_score: 0.9022916740063299
+      trainable_fusion_component: true
+    secondary_early_reference:
+      status: same_as_principal
+      adds_confirmatory_holm_comparison: false
+    arms:
+      - id: adaptive_full
+        learned: true
+        seeds: [101, 211, 307, 401, 503]
+      - id: matched_early
+        learned: true
+        seeds: [101, 211, 307, 401, 503]
+  n24news:
+    task: multiclass
+    primary_metric: macro_f1
+    selected_regime: robust_mixed_quality
+    adaptive_validation_score: 0.8662109579189914
+    principal_comparator:
+      architecture: GMU
+      implementation: matched_gmu
+      protocol_variant: h4-matched-control-v1
+      validation_score: 0.8656923174017425
+      trainable_fusion_component: true
+    secondary_early_reference:
+      status: developmental_descriptive_only
+      adds_confirmatory_holm_comparison: false
+    arms:
+      - id: adaptive_full
+        learned: true
+        seeds: [101, 211, 307, 401, 503]
+      - id: matched_gmu
+        learned: true
+        seeds: [101, 211, 307, 401, 503]
+
+matrix_counts:
+  dataset_arm_templates: 6
+  arm_seed_contexts: 30
+  learned_fusion_contexts: 25
+  deterministic_fusion_contexts: 5
+  conditions_per_context: 21
+  held_out_atomic_cells_reserved_for_packet061: 630
+  execute_in_packet060: 0
+
+required_outputs_per_context:
+  - clean_and_stress_metrics
+  - ordered_sample_ids
+  - per_sample_predictions
+  - representation_or_fusion_trace_required_by_architecture
+  - frozen_scientific_identity
+  - checkpoint_and_threshold_identity_where_applicable
+
+principal_endpoints:
+  h1:
+    harm: mean_retention_over_exact_17_asymmetric_cells
+    mitigation: robust_mixed_minus_clean_trained_mean_retention_over_20_non_clean_cells
+    margins: {harm: 0.05, mitigation: 0.02}
+    confirmatory_family_size: 6
+  h3:
+    endpoint: mean_of_five_high_severity_condition_specific_utilisation_values_minus_clean
+    five_cells: [gaussian_noise_severe, gaussian_blur_severe, jpeg_severe, token_deletion_severe, truncation_severe]
+    margin: 0.10
+    confirmatory_family_size: 6
+  h4:
+    comparison: adaptive_full_minus_one_validation_selected_matched_comparator_per_dataset
+    robustness_endpoint: mean_retention_over_20_non_clean_cells
+    robustness_margin: 0.02
+    clean_non_inferiority_margin: -0.01
+    confirmatory_family_size: 3
+  primary_inference: paired_seed_t_over_five_matched_seeds
+  multiplicity: Holm_within_predeclared_families_6_6_3
+  secondary_bootstrap:
+    resamples: 2000
+    unit: paired_test_sample
+    confirmatory_gate: false
+
+preserved_existing_evidence:
+  packet047b:
+    use: H1_and_full_baseline_regime_descriptive_comparison
+    audit_sha256: 8323a3640e24d863bc9ab507c6f4c71c7507c93c2aa00e66ee84d6f875094d57
+    summary_sha256: 22aa8b9cd4087309adda9eb14e8132ff45da06520f4926466bdeaedda5fe30cd
+    exit_code: 0
+    matrix: 72/72
+  packet055:
+    use: H3_alignment_utilisation_existing_evidence
+    rerun_in_packet060: false
+  packet059a:
+    use: validation_only_H4_selection
+    h4_evidence_sha256: 57bf5a17c906f5dc865493417cdd60d769a18b57ecadda5964886c0a914ec96d
+
+confirmation_jobs:
+  partial_fine_tuning:
+    status: separate_flagged_confirmation_only
+    principal_replacement: false
+    packet060_execution: forbidden
+    packet061_execution: forbidden_unless_separately_authorized
+
+safety:
+  held_out_test_accessed: false
+  training_started: false
+  inference_started: false
+  packet061_started: false
+  packet062_started: false
+  selection_uses_test: false

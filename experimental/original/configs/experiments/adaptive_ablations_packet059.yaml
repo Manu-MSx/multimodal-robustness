@@ -1,0 +1,52 @@
+schema:
+  name: packet059_adaptive_ablations
+  version: 1
+authority:
+  packet059_sha256: c77f6b93ff0e2e6feb2fd1d661d0446be3810ac6ecb8c3288bd4540ec71e7b31
+  packet056_schema_id: adaptive-gate-features-v1
+  packet056_schema_sha256: a8a560d0b21ea4990ae8843fa5dd4b336cd96739618673e529483919976a569f
+  producer_manifest_sha256: 6525e06406e33cfd2cfa64d0856d5150b6fb1cb922b9ad0685e548f2f61111f0
+matrix:
+  datasets: [fashion, mmimdb, n24news]
+  regimes: [clean, modality_dropout, robust_mixed_quality]
+  seeds: [17, 23, 42]
+  masks:
+    availability_only: 1fedbc0af7765ac4dcc3a7f889545def6e9ed68f5a473a35d1e804b5bf83205e
+    availability_reliability: 9cbfdf5c31f08cf24625267063784ebccdf5147728ee62fd022da75b627c9ed8
+    full: 51ae8fa57e226e9ed544401c355688643cfe03d912333b4d2d7ffcbb912d30f0
+  expected_contexts: 81
+  reused_full_contexts: 27
+  new_learned_contexts: 54
+features:
+  width: 5
+  order: [r_image, r_text, predictive_disagreement, m_image, m_text]
+  replacement: 0.0
+training:
+  role: gate_fit
+  batch_size: 64
+  drop_last: false
+  optimizer: AdamW
+  learning_rate: 0.0001
+  weight_decay: 0.01
+  scheduler: CosineAnnealingLR
+  t_max: 20
+  warmup: none
+  max_epochs: 20
+  early_stopping_metric: macro_f1
+  patience: 5
+  strict_improvement: true
+  periodic_checkpoint_epochs: [5, 10, 15, 20]
+mmimdb_threshold:
+  split: validation
+  grid: [0.3, 0.4, 0.5, 0.6, 0.7]
+  tie_break: earliest
+  bind_to_same_epoch_best_checkpoint: true
+evaluation:
+  validation_first: true
+  held_out_locked_until_freeze: true
+  conditions: 21
+  primary_metric: macro_f1
+safety:
+  packet060_started: false
+  packet061_started: false
+  matched_baseline_required_after_packet059: true

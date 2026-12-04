@@ -1,0 +1,46 @@
+schema:
+  name: packet059a_matched_baseline_controls
+  version: 1
+authority:
+  packet059a_sha256: 3008213d7ba802edde4cfc5355cc60dba11d05a4cfdfd7ab76ca478bd0892291
+  protocol_variant: h4-matched-control-v1
+  packet056_producer_manifest_sha256: 6525e06406e33cfd2cfa64d0856d5150b6fb1cb922b9ad0685e548f2f61111f0
+matrix:
+  datasets: [fashion, mmimdb, n24news]
+  regimes: [clean, modality_dropout, robust_mixed_quality]
+  seeds: [17, 23, 42]
+  learned_architectures: [matched_early, matched_gmu]
+  deterministic_architectures: [matched_late, matched_entropy]
+  learned_contexts: 54
+  deterministic_contexts: 18
+  adaptive_contexts_reused: 27
+training:
+  role: gate_fit
+  batch_size: 64
+  drop_last: false
+  optimizer: AdamW
+  learning_rate: 0.0001
+  weight_decay: 0.01
+  scheduler: CosineAnnealingLR
+  t_max: 20
+  max_epochs: 20
+  patience: 5
+  strict_improvement: true
+  periodic_checkpoint_epochs: [5, 10, 15, 20]
+mmimdb_threshold:
+  split: validation
+  grid: [0.3, 0.4, 0.5, 0.6, 0.7]
+  tie_break: earliest
+  bind_to_same_epoch_best_checkpoint: true
+evaluation:
+  split: validation
+  conditions: 21
+  corruption_seed: 42
+  held_out_test_access: forbidden
+h4:
+  score: mean_seed_of_mean_20_non_clean_within_seed_retention
+  selection_owner: PACKET_060
+  principal_candidates: [Early, Late, GMU, Entropy]
+  principal_count_per_dataset: 1
+  early_secondary_reference: true
+  early_secondary_confirmatory_holm_comparison: false

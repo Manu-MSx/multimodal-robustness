@@ -4,7 +4,7 @@
 
 How well can an image–text classifier predict when an input is missing, damaged or paired with the wrong example? This thesis studies that question across Fashion product classification, MM-IMDb genre prediction and N24News news classification.
 
-This repository includes the aggregate measurements and code behind ten studies, two reproducible figures and four optional CPU examples of fusion models. Start with the numbers below or use the study index to follow a particular question.
+The offline readers reproduce results from stored measurements across ten studies. Two figures can be regenerated, and four optional CPU examples illustrate fusion with invented inputs. The experimental sources show how data preparation, fitting, model selection and evaluation were carried out. A full historical run also requires the matching software environment, controlled inputs and model states.
 
 ## Start with the reported numbers
 
@@ -15,6 +15,15 @@ python -I -S -B replay.py
 ```
 
 The output begins with an integrity check, then gives the original paired-effect summaries, the five-seed clean reference panel, the alignment schedule checks and the Fashion encoder comparison. The [command guide](docs/reproduction.md#command-guide) lists the inputs, calculations and optional environments for each route.
+
+## Follow an experiment from inputs to results
+
+| What you want to do | Where to start |
+|---|---|
+| Inspect how the original study prepared inputs and fitted models | [Inputs, splits, encoders and caches](experimental/original/INPUTS_AND_FEATURES.md) · [H1/H3 training, selection and evaluation](experimental/original/README.md) · [Model constructors and stress evaluation](experimental/original/MODELS_AND_EVALUATION.md) |
+| Trace alignment, Adaptive Fusion or a follow-up study | [Original H2 and H4 implementations and matched controls](experimental/original/H2_H4_WORKFLOWS.md) · [Follow-up runners and selection manifests](experimental/revisions/README.md) |
+| Check a design or examine a model on CPU | [Offline H1/H3 design check](experimental/original/README.md#check-the-fit-and-evaluation-design) · [Synthetic fusion examples](docs/scientific-interfaces.md) |
+| Assess a historical rerun | [Required assets, software versions and source gaps](docs/reproduction.md#resource-and-source-boundaries) |
 
 ## Find a study
 

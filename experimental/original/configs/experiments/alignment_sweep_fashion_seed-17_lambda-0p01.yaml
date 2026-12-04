@@ -1,0 +1,22 @@
+dataset: fashion
+split_manifest: manifests/splits/fashion_split.csv
+model_name: early_fusion
+projection_dim: 256
+seed: 17
+optimizer: adamw
+scheduler: cosine
+epochs: 20
+batch_size: 256
+learning_rate: 0.0001
+training_regime: clean
+alignment_intervention: true
+alignment_lambda: 0.01
+corruption_manifest: null
+fitting_role: head_fit
+role_manifest: results/runs/role_manifests/fashion_production_roles_v1.json
+role_manifest_sha256: 753197b41fe7fe059377d75d3fb89f7087f9f231c71e3a4f3749b5840692805f
+checkpoint_policy:
+  last_every_epochs: 1
+  save_best: true
+  periodic_every_epochs: 5
+

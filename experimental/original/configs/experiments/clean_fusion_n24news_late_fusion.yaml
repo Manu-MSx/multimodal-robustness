@@ -1,0 +1,28 @@
+dataset: n24news
+split_manifest: manifests/splits/n24news_project_split.csv
+model_name: late_fusion
+projection_dim: 256
+seed: 17
+optimizer: adamw
+scheduler: cosine
+epochs: 20
+batch_size: 64
+learning_rate: 0.0001
+training_regime: clean
+alignment_intervention: false
+alignment_lambda: 0
+corruption_manifest: null
+raw_manifest_sha256: bfbdf8c6aa9c90586fccd99bdb85cb8a7decc5a7491f0b4ff135f31fa39751a7
+population_artifact_sha256: 69d0278e264278c2406629bee6022f2e9a2b3ac2a5193d03ce2b72f635361ad8
+population_identity_sha256: e33ce7de5d07f000a12f14f94585715b9ea5db9590626427b8af9b02d1139025
+project_split_artifact_sha256: 3668ca841c469959437357adde268f7e32eb1526d90cca6fa169f5fa6383f6d4
+project_split_identity_sha256: 62295d4020c52332f3682e717d9459805ace7eb3b000f2ba3ecc6fd9e94b8ca9
+label_map_artifact_sha256: 0c5ab55aeabbc64fbc1fb1ad50f86dd4a200416b96b77ef981a79836b2e262e6
+label_map_identity_sha256: e86a42f8f2a371a3f629ccc15d1e00732ab59821ce2af55b583d2ec836401ea8
+processed_logical_sha256: 4b5d1d0706c77175c0c76d5c5696669490b415554c09c279490194aa0ce88952
+processed_protocol_sha256: c1dd1712b312c31d69ccfc7763627ec1be510cab3434f76c395e3752e93d69dc
+checkpoint_policy:
+  last_every_epochs: 1
+  save_best: true
+  periodic_every_epochs: 5
+
